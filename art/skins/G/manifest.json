@@ -150,6 +150,40 @@
    "hero-walk-b1.webp",
    "hero-walk-b2.webp"
   ],
+  "f_hero_right": [
+   "hero-f-right.webp"
+  ],
+  "f_hero_left": [
+   "hero-f-left.webp"
+  ],
+  "f_hero_walk_r": [
+   "hero-f-walk-r1.webp",
+   "hero-f-walk-r2.webp"
+  ],
+  "f_hero_walk_l": [
+   "hero-f-walk-l1.webp",
+   "hero-f-walk-l2.webp"
+  ],
+  "f_hero_front": [
+   "hero-f-front.webp"
+  ],
+  "f_hero_walk": [
+   "hero-f-walk-f1.webp",
+   "hero-f-walk-f2.webp"
+  ],
+  "f_hero_back": [
+   "hero-f-back.webp"
+  ],
+  "f_hero_walk_b": [
+   "hero-f-walk-b1.webp",
+   "hero-f-walk-b2.webp"
+  ],
+  "ui6_face_m": [
+   "ui6-face-m.webp"
+  ],
+  "ui6_face_f": [
+   "ui6-face-f.webp"
+  ],
   "ui6_polaroid": [
    "ui6-polaroid.webp"
   ],
@@ -264,6 +298,9 @@
   ],
   "pzg_hero": [
    "pzg-hero.webp"
+  ],
+  "f_pzg_hero": [
+   "pzg-hero-f.webp"
   ],
   "pzi_mouse": [
    "pzi-mouse.webp"
