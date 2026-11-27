@@ -798,6 +798,50 @@
   ],
   "ui6_hublock": [
    "ui6-hublock.webp"
+  ],
+  "wmap": [
+   "w-map.webp"
+  ],
+  "wico_alpine": [
+   "w-ico-alpine.webp"
+  ],
+  "wico_coast": [
+   "w-ico-coast.webp"
+  ],
+  "wico_desert": [
+   "w-ico-desert.webp"
+  ],
+  "wico_rainforest": [
+   "w-ico-rainforest.webp"
+  ],
+  "wico_savanna": [
+   "w-ico-savanna.webp"
+  ],
+  "wico_taiga": [
+   "w-ico-taiga.webp"
+  ],
+  "wico_temperate_forest": [
+   "w-ico-temperate_forest.webp"
+  ],
+  "wico_tundra": [
+   "w-ico-tundra.webp"
+  ],
+  "wico_wetland": [
+   "w-ico-wetland.webp"
+  ],
+  "ui6_wround": [
+   "ui6-wround.webp"
+  ],
+  "wcloud": [
+   "w-cloud1.webp",
+   "w-cloud2.webp",
+   "w-cloud3.webp"
+  ],
+  "cut_plane": [
+   "cut-plane.webp"
+  ],
+  "cut_plane2": [
+   "cut-plane2.webp"
   ]
  },
  "weights": {
@@ -1008,7 +1052,64 @@
   "walk": "isle-walk.png",
   "sea": "#7da6ce",
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "clouds": [
+   "isle-cl0.webp",
+   "isle-cl1.webp",
+   "isle-cl2.webp",
+   "isle-cl3.webp"
+  ],
+  "nbs": {
+   "alpine": "isle-nb-alpine.webp",
+   "taiga": "isle-nb-taiga.webp",
+   "desert": "isle-nb-desert.webp",
+   "savanna": "isle-nb-savanna.webp",
+   "rainforest": "isle-nb-rainforest.webp",
+   "wetland": "isle-nb-wetland.webp"
+  }
+ },
+ "world": {
+  "ar": 1.4783,
+  "top": 48,
+  "sea": "#7a9bbb",
+  "pos": {
+   "tundra": [
+    0.382,
+    0.148
+   ],
+   "taiga": [
+    0.368,
+    0.224
+   ],
+   "temperate_forest": [
+    0.426,
+    0.333
+   ],
+   "alpine": [
+    0.176,
+    0.343
+   ],
+   "desert": [
+    0.191,
+    0.583
+   ],
+   "savanna": [
+    0.721,
+    0.593
+   ],
+   "rainforest": [
+    0.838,
+    0.67
+   ],
+   "wetland": [
+    0.691,
+    0.811
+   ],
+   "coast": [
+    0.735,
+    0.376
+   ]
+  }
  },
  "font": "Jua"
 }

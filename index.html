@@ -668,37 +668,37 @@
   html.skx body:has(#app.playMode) .modal .mh h2 { font:400 18px/1 var(--fsk2); color:#fff3e2; }
   html.skx body:has(#app.playMode) .modal .mh .x { position:absolute; right:-14px; top:-2px; width:34px; height:34px; border:0; border-image:none; background:var(--ui6-pnclose) center/contain no-repeat; color:transparent; font-size:0; }
   html.skx body:has(#app.playMode) .modal .mb { border:0; border-image:none; background:none; padding:4px 0 0; }
-  html.skx body:has(#app.playMode) .sheet { background:none; border-style:solid; border-width:15.6px 24px 24px; border-image:var(--ui6-pnconf) 34 54 54 fill / 15.6px 24px 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font-family:var(--fsk2); padding:6px 4px 0; }
-  html.skx body:has(#app.playMode) .sheet p { color:#4a2a1a; font-size:15px; line-height:1.55; }
-  html.skx body:has(#app.playMode) .sheet h2 { font:400 18px/1.3 var(--fsk2) !important; color:#4a2a1a; margin:0 0 2px !important; } /* 제목도 Jua(멈춤 창 h2는 인라인 16px 굵게라 !important) */
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) { background:none; border-style:solid; border-width:15.6px 24px 24px; border-image:var(--ui6-pnconf) 34 54 54 fill / 15.6px 24px 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font-family:var(--fsk2); padding:6px 4px 0; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) p { color:#4a2a1a; font-size:15px; line-height:1.55; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) h2 { font:400 18px/1.3 var(--fsk2) !important; color:#4a2a1a; margin:0 0 2px !important; } /* 제목도 Jua(멈춤 창 h2는 인라인 16px 굵게라 !important) */
   /* 탐험 준비 창 G(11-20 A 종이 칸): 제목 띠 없음 · 둥근 닫기 + 크림 X · 칸 = 퍼즐 아이템 버튼 종이(pzg-ibtn) · 개수 = 갈색 배지 · 고른 칸 = 테라코타 테 · 효과 = 옅은 테라코타 바탕 · −/+ = 보조 버튼 */
-  html.skx body:has(#app.playMode) .sheet > .sh { border:0 !important; border-image:none !important; background:none !important; margin:0 0 4px !important; padding:0 40px 0 0 !important; min-height:0 !important; font:400 19px/1.3 var(--fsk2) !important; color:#4a2a1a !important; }
-  html.skx body:has(#app.playMode) .sheet .sx, html.skx body:has(#app.playMode) .modal .mh .x { border:0 !important; border-image:none !important; background:var(--ui6-pnclose) center/contain no-repeat !important; color:transparent !important; font-size:0 !important; box-shadow:none !important; }
-  html.skx body:has(#app.playMode) .sheet .sx { position:absolute; right:6px; top:1px; width:34px; height:34px; } /* 가운데 = 제목 줄 가운데(11-20 실측) */
-  html.skx body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x)::before, html.skx body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x)::after { content:''; position:absolute; left:50%; top:50%; width:14px; height:2.5px; margin:-1.25px 0 0 -7px; border-radius:2px; background:#fff3e2; transform:rotate(45deg); } /* 닫기 조각엔 X가 없어 CSS로 그림 */
-  html.skx body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x)::after { transform:rotate(-45deg); }
-  html.skx body:has(#app.playMode) .sheet .plabel { font:400 13px var(--fsk2); color:#8a6a52; }
-  html.skx body:has(#app.playMode) .sheet .snk { border:0 !important; border-image:none !important; border-radius:14px !important; background:url(art/skins/G/pzg-ibtn.webp) center/100% 100% no-repeat !important; box-shadow:none !important; }
-  html.skx body:has(#app.playMode) .sheet .snk.on { box-shadow:0 0 0 3px #d1704c !important; transform:translateY(-1px); }
-  html.skx body:has(#app.playMode) .sheet .snk.lock { opacity:.5; }
-  html.skx body:has(#app.playMode) .sheet .snk .sb { font:400 12px var(--fsk2) !important; color:#4a2a1a !important; }
-  html.skx body:has(#app.playMode) .sheet .snk .sn { top:-6px !important; right:-6px !important; min-width:20px; height:20px; padding:0 5px; border-radius:10px; background:#5a301a; color:#fff3e2 !important; font:400 11px/20px var(--fsk2) !important; text-align:center; box-shadow:0 1px 2px rgba(30,16,8,.3); }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) > .sh { border:0 !important; border-image:none !important; background:none !important; margin:0 0 4px !important; padding:0 40px 0 0 !important; min-height:0 !important; font:400 19px/1.3 var(--fsk2) !important; color:#4a2a1a !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sx, html.skx body:has(#app.playMode) .modal .mh .x { border:0 !important; border-image:none !important; background:var(--ui6-pnclose) center/contain no-repeat !important; color:transparent !important; font-size:0 !important; box-shadow:none !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sx { position:absolute; right:6px; top:1px; width:34px; height:34px; } /* 가운데 = 제목 줄 가운데(11-20 실측) */
+  html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::before, html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::after { content:''; position:absolute; left:50%; top:50%; width:14px; height:2.5px; margin:-1.25px 0 0 -7px; border-radius:2px; background:#fff3e2; transform:rotate(45deg); } /* 닫기 조각엔 X가 없어 CSS로 그림 */
+  html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::after { transform:rotate(-45deg); }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .plabel { font:400 13px var(--fsk2); color:#8a6a52; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk { border:0 !important; border-image:none !important; border-radius:14px !important; background:url(art/skins/G/pzg-ibtn.webp) center/100% 100% no-repeat !important; box-shadow:none !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk.on { box-shadow:0 0 0 3px #d1704c !important; transform:translateY(-1px); }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk.lock { opacity:.5; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk .sb { font:400 12px var(--fsk2) !important; color:#4a2a1a !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk .sn { top:-6px !important; right:-6px !important; min-width:20px; height:20px; padding:0 5px; border-radius:10px; background:#5a301a; color:#fff3e2 !important; font:400 11px/20px var(--fsk2) !important; text-align:center; box-shadow:0 1px 2px rgba(30,16,8,.3); }
   html.skx #s3 .exmeet .row img.uiart.gic { width:20px !important; height:20px !important; vertical-align:-5px; object-fit:contain; } /* 만남 먹이 · 경계 줄 G 아이콘(11-20) */
   html.skx #s3 .exmeet .stitems .chip .cic img.uiart.gic { width:30px !important; height:30px !important; object-fit:contain; display:block; margin:-1px auto 0; } /* 만남 아이템 칩 G 아이콘(11-20) */
-  html.skx body:has(#app.playMode) .sheet .snk .se img.uiart.gic { width:30px !important; height:30px !important; object-fit:contain; display:block; }
-  html.skx body:has(#app.playMode) .sheet .eff { background:rgba(209,112,76,.09) !important; border:0 !important; border-image:none !important; border-radius:10px !important; font:400 13px/1.5 var(--fsk2); color:#4a2a1a; box-shadow:none !important; }
-  html.skx body:has(#app.playMode) .sheet .eff .hi { color:#c0583a !important; }
-  html.skx body:has(#app.playMode) .sheet .stepper .chip { border-style:solid !important; border-width:0 16px !important; border-image:var(--ui6-bsub) 0 50 fill / 0 16px stretch !important; background:none !important; width:auto; min-width:48px; height:34px; padding:0; color:#5a301a; font:400 18px var(--fsk2); box-shadow:none !important; border-radius:0 !important; }
-  html.skx body:has(#app.playMode) .sheet .stepper b { font:400 16px var(--fsk2); color:#4a2a1a; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .snk .se img.uiart.gic { width:30px !important; height:30px !important; object-fit:contain; display:block; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .eff { background:rgba(209,112,76,.09) !important; border:0 !important; border-image:none !important; border-radius:10px !important; font:400 13px/1.5 var(--fsk2); color:#4a2a1a; box-shadow:none !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .eff .hi { color:#c0583a !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .stepper .chip { border-style:solid !important; border-width:0 16px !important; border-image:var(--ui6-bsub) 0 50 fill / 0 16px stretch !important; background:none !important; width:auto; min-width:48px; height:34px; padding:0; color:#5a301a; font:400 18px var(--fsk2); box-shadow:none !important; border-radius:0 !important; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .stepper b { font:400 16px var(--fsk2); color:#4a2a1a; }
   /* 준비 창 세로 간격(11-20 점검: 도구 칸 → 출발 0px였음). 제목 → 첫 묶음 12 · 묶음 사이 16 · 이름 → 칸 8 · 효과 상자 12 · 마지막 줄 → 출발 20 · 출발 → 판 바닥 24(판 테두리) */
-  html.skx body:has(#app.playMode) .sheet > .sh + .plabel { margin-top:12px; }
-  html.skx body:has(#app.playMode) .sheet .plabel { margin-top:16px; line-height:16px; }
-  html.skx body:has(#app.playMode) .sheet .sgrid { margin-top:8px; }
-  html.skx body:has(#app.playMode) .sheet .eff { margin-top:12px; }
-  html.skx body:has(#app.playMode) .sheet :is(.sgrid, .eff) + .btn { margin-top:20px; }
-  html.skx body:has(#app.playMode) :is(.sheet, .modal) .row { gap:8px; }
-  html.skx body:has(#app.playMode) :is(.sheet, .modal) .btn { height:46px; margin:0; padding:0; border-style:solid !important; border-width:0 23px !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; align-items:center; justify-content:center; font:400 15px/1 var(--fsk2); filter:drop-shadow(0 3px 4px rgba(60,32,24,.25)); flex:1 1 0; }
-  html.skx body:has(#app.playMode) :is(.sheet, .modal) .btn:not(.sec) { border-image:var(--ui6-bmain) 0 50 fill / 0 23px stretch !important; color:#fff3e2; } html.skx body:has(#app.playMode) :is(.sheet, .modal) .btn.sec { border-image:var(--ui6-bsub) 0 50 fill / 0 23px stretch !important; color:#5a301a; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) > .sh + .plabel { margin-top:12px; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .plabel { margin-top:16px; line-height:16px; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sgrid { margin-top:8px; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .eff { margin-top:12px; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) :is(.sgrid, .eff) + .btn { margin-top:20px; }
+  html.skx :is(body:has(#app.playMode) :is(.sheet, .modal), .sheet.gprep) .row { gap:8px; }
+  html.skx :is(body:has(#app.playMode) :is(.sheet, .modal), .sheet.gprep) .btn { height:46px; margin:0; padding:0; border-style:solid !important; border-width:0 23px !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; align-items:center; justify-content:center; font:400 15px/1 var(--fsk2); filter:drop-shadow(0 3px 4px rgba(60,32,24,.25)); flex:1 1 0; }
+  html.skx :is(body:has(#app.playMode) :is(.sheet, .modal), .sheet.gprep) .btn:not(.sec) { border-image:var(--ui6-bmain) 0 50 fill / 0 23px stretch !important; color:#fff3e2; } html.skx :is(body:has(#app.playMode) :is(.sheet, .modal), .sheet.gprep) .btn.sec { border-image:var(--ui6-bsub) 0 50 fill / 0 23px stretch !important; color:#5a301a; }
   /* 도감 카드 G(11-21 B안 폴라로이드): 만남 · 결과와 같은 사진(노을 풀밭 pz_bg + 새 그림), 위 테이프 없는 판(ui6_polaroid_plain). 사진 칸 = 판 원본 실측 왼 5.8 · 오 5.6 · 위 10.5 · 높이 60.7% */
   html.skx #s7 .grid4 { row-gap:10px; }
   html.skx #s7 .dexcard { position:relative; aspect-ratio:396/600; height:auto; padding:0; border:0 !important; border-image:none !important; border-radius:0 !important; background:var(--ui6-polaroid_plain) center/100% 100% no-repeat !important; box-shadow:none !important; filter:drop-shadow(0 2px 3px rgba(60,32,24,.22)); }
@@ -820,6 +820,31 @@
   html.skx #hubOv .hubSay::after { border-width:9px; border-top-color:#f6e3c4; top:calc(100% + 19px); } /* 꼬리 = 판 아래 테 밖, 할아버지 쪽 */
   html.skx #hubOv .hubSay .who { position:absolute; left:-12px; top:-38px; height:30px; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font:400 14px/1 var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   .gpface { display:none; } /* 할아버지 얼굴(ui6_gpface): G 이름표에서만 */
+  /* 탐험 탭 G = 세계 지도(11-27, 11-15 구조 A · 배지 A, 시안 prototype/explore-design): 지도 520px 끌기 · 둥근 배지 38(고르면 1.25배 + 테라코타 테) · 잠긴 지역 구름 64×44 · 지역 카드(wcard) */
+  #s1.gworld { padding:0 !important; overflow:hidden; touch-action:none; user-select:none; -webkit-user-select:none; }
+  #s1.gworld .wview { position:absolute; inset:0; overflow:hidden; }
+  #s1.gworld .wlay { position:absolute; left:0; top:0; will-change:transform; }
+  #s1.gworld .wmap { display:block; width:100%; height:100%; pointer-events:none; -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); }
+  #s1.gworld .wpin { position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; padding:0; border:0; background:var(--ui6-wround) center/contain no-repeat; display:grid; place-items:center; filter:drop-shadow(0 2px 3px rgba(60,32,24,.3)); cursor:pointer; transition:transform .15s; }
+  #s1.gworld .wpin img { max-width:22px; max-height:21px; pointer-events:none; }
+  #s1.gworld .wpin.on { transform:scale(1.25); } #s1.gworld .wpin.on::after { content:''; position:absolute; inset:-6px; border-radius:50%; border:3px solid #d1704c; box-shadow:0 0 0 2px #fff6ea; }
+  #s1.gworld .wlock { position:absolute; width:64px; height:44px; margin:-22px 0 0 -32px; padding:0; border:0; background:none; cursor:pointer; }
+  #s1.gworld .wlock img { width:100%; height:100%; object-fit:contain; pointer-events:none; filter:drop-shadow(0 2px 3px rgba(60,32,24,.25)); }
+  #s1.gworld .wcard { position:absolute; left:12px; right:12px; bottom:calc(var(--navH) + 8px); z-index:5; box-sizing:border-box; color:#4a2a1a; font-family:var(--fsk2); }
+  body:has(#s1.gworld.on) .toast.up { bottom:calc(var(--navH) + 189px); } /* 세계 지도: 토스트(아직 갈 수 없다)는 지역 카드(높이 약 169) 위 12px */
+  #s1.gworld .wcard h3 { margin:0; font:400 20px/1.25 var(--fsk2); color:#4a2a1a; }
+  #s1.gworld .wcard p { margin:4px 0 12px; font:400 14px/1.5 var(--fsk2); color:#6e4a34; word-break:keep-all; }
+  #s1.gworld .wcard .btn { position:relative; width:100%; height:52px; margin:0; padding:0; border-style:solid !important; border-width:0 25px !important; border-image:var(--ui6-bmain) 0 50 fill / 0 25px stretch !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font:400 17px/1 var(--fsk2); color:#fff3e2; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); }
+  #s1.gworld .wcard .btn small { font:400 12px/1 var(--fsk2); opacity:.9; }
+  #s1.gworld .wcard { padding:16px 18px 18px; border-radius:16px; background:#fbf6ec; box-shadow:0 8px 24px rgba(30,16,8,.35); } /* 지역 카드 판 = C 탭 시트(11-27 사용자, A 큰 창 · B 확인 창 기각) */
+  /* 준비 시트 일행 장면 G(11-27, 11-15 구조 C · D1 풀밭 상자): 풀밭(pz_bg) 둥근 상자 + 주인공 서기 96 + 파트너 자리(빈 = 점선 원 + 고르기 · 잠김 = ♥3 · 고름 = 동물 그림 + 이름) */
+  .sheet.gprep .pscene { position:relative; height:118px; margin:10px 0 2px; border-radius:14px; background:#a7a35a center 62%/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; gap:22px; padding-bottom:10px; box-sizing:border-box; box-shadow:inset 0 0 0 2px rgba(90,48,26,.15); overflow:hidden; }
+  .sheet.gprep .pscene .phero { height:96px; filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); pointer-events:none; }
+  .sheet.gprep .pslot { position:relative; min-width:64px; height:96px; padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:pointer; }
+  .sheet.gprep .pslot img { filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); }
+  .sheet.gprep .pslot i { margin-top:2px; font:400 12px/1 var(--fsk2); font-style:normal; color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.8); }
+  .sheet.gprep .pslot.empty span, .sheet.gprep .pslot.lock span { width:60px; height:60px; margin-bottom:4px; border-radius:50%; border:2px dashed rgba(255,243,226,.95); background:rgba(90,48,26,.18); display:grid; place-items:center; font:400 13px/1.1 var(--fsk2); color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.7); }
+  .sheet.gprep .pslot.lock span { border-style:solid; border-color:rgba(255,243,226,.5); font-size:12px; }
   /* 탭 공통 틀 G(11-21): 위 한 줄 B안 = 갈색 이름표(Lv · 코인, 관리동 머리 줄 #5a301a) + 갈색 타일 버튼 40(ui6_tile, 망원경 버튼과 같음) + r29 아이콘 24. 하단 탭 E2 = G 돔 컨셉(r2/raw-G-dome) 실측: 바 238×55 #f6d7b9 · 고른 칸 둥근 13 · 안쪽 8 · 선 아이콘 33 · 바닥 12, 색은 위 한 줄과 같은 #5a301a */
   html.skx #hud .ghud { position:absolute; left:12px; right:12px; top:calc(env(safe-area-inset-top) + 12px); display:flex; align-items:center; gap:5px; font-family:var(--fsk2); }
   html.skx #hud .ghud .sp { flex:1; min-width:0; }
@@ -827,6 +852,7 @@
   html.skx #hud .ghud .gb { width:40px; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #hud .ghud .gb img { width:24px; height:24px; }
   html.skx #hud .ghud .gl, html.skx #hud .ghud .gc { padding:0 12px; gap:5px; border-radius:20px; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); }
+  html.skx .donate.gdon { display:flex; align-items:center; gap:6px; height:40px; box-sizing:border-box; padding:0 16px; border:0; border-image:none; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); } html.skx .donate.gdon img { width:20px; height:20px; } /* 후원 받기 G(11-27 D2) = 위 한 줄 Lv · 코인과 같은 갈색 이름표 + 메일 아이콘, 높이 40 · 탭과 12px(11-14) */
   html.skx #hud .ghud .gl { cursor:pointer; } html.skx #hud .ghud .gl b, html.skx #hud .ghud .gc b { font-weight:400; color:#fff3e2; }
   html.skx #hud .ghud .gc.big { padding:0 8px; gap:4px; } /* 코인 6자리 이상: 가운데 빈칸 14px을 넘는 만큼 양옆 여백을 줄임 */
   html.skx #hud .ghud .gc .gcoin { width:22px; height:22px; margin-left:-3px; background:var(--ui6-coin) center/contain no-repeat; }
@@ -916,7 +942,7 @@
   html.skx #modalBox.ghub .labCap { font:400 14px/1.4 var(--fsk2); color:#4a2a1a; margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:#8a6a52; font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:10px; font:400 14px/1.55 var(--fsk2); color:#4a2a1a; word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:#8a6a52; }
 </style>
-  <script type="module" crossorigin src="./assets/index-Cp9umZax.js"></script>
+  <script type="module" crossorigin src="./assets/index-DQ0InncY.js"></script>
 </head>
 <body>
 <div id="app">
