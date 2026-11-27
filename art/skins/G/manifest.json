@@ -1111,5 +1111,16 @@
    ]
   }
  },
+ "cuts": {
+  "intro-1-1": "cut-intro-1-1.webp",
+  "intro-1-2": "cut-intro-1-2.webp",
+  "intro-2-1": "cut-intro-2-1.webp",
+  "intro-3-1": "cut-intro-3-1.webp",
+  "intro-4-1": "cut-intro-4-1.webp",
+  "intro-4-2": "cut-intro-4-2.webp",
+  "intro-5-1": "cut-intro-5-1.webp",
+  "intro-6-1": "cut-intro-6-1.webp",
+  "grandpa-cut": "cut-grandpa-cut.webp"
+ },
  "font": "Jua"
 }

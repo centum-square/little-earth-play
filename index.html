@@ -668,13 +668,13 @@
   html.skx body:has(#app.playMode) .modal .mh h2 { font:400 18px/1 var(--fsk2); color:#fff3e2; }
   html.skx body:has(#app.playMode) .modal .mh .x { position:absolute; right:-14px; top:-2px; width:34px; height:34px; border:0; border-image:none; background:var(--ui6-pnclose) center/contain no-repeat; color:transparent; font-size:0; }
   html.skx body:has(#app.playMode) .modal .mb { border:0; border-image:none; background:none; padding:4px 0 0; }
-  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) { background:none; border-style:solid; border-width:15.6px 24px 24px; border-image:var(--ui6-pnconf) 34 54 54 fill / 15.6px 24px 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font-family:var(--fsk2); padding:6px 4px 0; }
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) { background:none; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font-family:var(--fsk2); padding:0 4px; } /* 확인 창 판 위 테 24px(11-27 위 모서리 고침, 전 15.6 + 안쪽 6) */
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) p { color:#4a2a1a; font-size:15px; line-height:1.55; }
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) h2 { font:400 18px/1.3 var(--fsk2) !important; color:#4a2a1a; margin:0 0 2px !important; } /* 제목도 Jua(멈춤 창 h2는 인라인 16px 굵게라 !important) */
   /* 탐험 준비 창 G(11-20 A 종이 칸): 제목 띠 없음 · 둥근 닫기 + 크림 X · 칸 = 퍼즐 아이템 버튼 종이(pzg-ibtn) · 개수 = 갈색 배지 · 고른 칸 = 테라코타 테 · 효과 = 옅은 테라코타 바탕 · −/+ = 보조 버튼 */
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) > .sh { border:0 !important; border-image:none !important; background:none !important; margin:0 0 4px !important; padding:0 40px 0 0 !important; min-height:0 !important; font:400 19px/1.3 var(--fsk2) !important; color:#4a2a1a !important; }
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sx, html.skx body:has(#app.playMode) .modal .mh .x { border:0 !important; border-image:none !important; background:var(--ui6-pnclose) center/contain no-repeat !important; color:transparent !important; font-size:0 !important; box-shadow:none !important; }
-  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sx { position:absolute; right:6px; top:1px; width:34px; height:34px; } /* 가운데 = 제목 줄 가운데(11-20 실측) */
+  html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .sx { position:absolute; right:6px; top:-5px; width:34px; height:34px; } /* 가운데 = 제목 줄 가운데(11-20 실측) */
   html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::before, html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::after { content:''; position:absolute; left:50%; top:50%; width:14px; height:2.5px; margin:-1.25px 0 0 -7px; border-radius:2px; background:#fff3e2; transform:rotate(45deg); } /* 닫기 조각엔 X가 없어 CSS로 그림 */
   html.skx :is(body:has(#app.playMode) :is(.sheet .sx, .modal .mh .x), .sheet.gprep .sx)::after { transform:rotate(-45deg); }
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) .plabel { font:400 13px var(--fsk2); color:#8a6a52; }
@@ -801,8 +801,8 @@
   html.skx body:has(#app.playMode) .bubble { background:none; border-style:solid; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font:400 15px/1.55 var(--fsk2); padding:6px 4px 0; }
   html.skx body:has(#app.playMode) .bubble .who img { width:22px !important; height:22px !important; border-radius:50%; }
   html.skx body:has(#app.playMode) .bubble .nextBtn { height:40px; min-width:96px; margin:8px 0 0 auto; padding:0 6px; border-style:solid; border-width:0 20px; border-image:var(--ui6-bmain) 0 50 fill / 0 20px stretch; border-radius:0; background:none; color:#fff3e2; font:400 14px/1 var(--fsk2); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 3px 4px rgba(60,32,24,.25)); }
-  html.skx body:has(#app.playMode) .bubble { border-width:15.6px 24px 24px; border-image:var(--ui6-pnconf) 34 54 54 fill / 15.6px 24px 24px stretch; padding-top:14px; }
-  html.skx body:has(#app.playMode) .bubble .who { position:absolute; left:-6px; top:-36px; height:30px; margin:0; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font-size:14px; color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
+  html.skx body:has(#app.playMode) .bubble { border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; padding-top:5.6px; }
+  html.skx body:has(#app.playMode) .bubble .who { position:absolute; left:-6px; top:-44.4px; height:30px; margin:0; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font-size:14px; color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   @media (prefers-reduced-motion: reduce) { html.skx .xm-mk { animation:none; } }
   @media (prefers-reduced-motion: reduce) { html.skx #s3 .exmeet .pcard.drop, html.skx #s3 .exmeet .flash.on, html.skx #s3 .exmeet .dim { animation:none; opacity:1; } html.skx #s3 .exmeet .flash.on { opacity:0; } }
   /* 관리동 G(11-21 r28): 평면도 1A(944×2045 = 375×812 비율, app.ts HUB_G) · 할아버지 A 6장 띠(P2 ui5_hubgpw와 같은 순서) · 머리 줄 2C(둥근 뒤로 40 + 가운데 갈색 이름표) ·
@@ -816,9 +816,14 @@
   html.skx #hubOv .hubTop .link { width:40px; height:40px; padding:0; border:0; background:var(--ui6-round) center/contain no-repeat; font-size:0; color:transparent; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); position:relative; }
   html.skx #hubOv .hubTop .link::before { content:'‹'; position:absolute; inset:0; display:grid; place-items:center; padding-bottom:3px; font:400 26px/1 var(--fsk2); color:#5a301a; }
   html.skx #hubOv .hubTop h2 { top:auto; bottom:4px; transform:translateX(-50%); height:32px; padding:0 14px; border-radius:16px; background:#5a301a; font:400 16px/32px var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
-  html.skx #hubOv .hubSay { width:66%; border-style:solid; border-width:15.6px 24px 24px; border-image:var(--ui6-pnconf) 34 54 54 fill / 15.6px 24px 24px stretch; background:none; border-radius:0; padding:10px 2px 0; font:400 14px/1.5 var(--fsk2); word-break:keep-all; color:#4a2a1a; filter:drop-shadow(0 6px 10px rgba(30,16,8,.35)); }
+  /* 컷 틀 G(11-27 A 공통 확인 창 판): 인트로 · 할아버지 등장 · 첫 탐험 탈것 컷. 글 상자 = 확인 창 판(네 변 24) + Jua · [다음] = 공통 주 버튼(높이 50) · 건너뛰기 = 크림 Jua. 시안 prototype/cut-frame-g.html */
+  html.skx #s0 .txt { background:none; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font:400 16px/1.65 var(--fsk2); padding:0 2px; min-height:0; }
+  html.skx #s0 .go .btn { height:50px; margin:0; padding:0; border-style:solid !important; border-width:0 25px !important; border-image:var(--ui6-bmain) 0 50 fill / 0 25px stretch !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; align-items:center; justify-content:center; font:400 16px/1 var(--fsk2); color:var(--skcream); filter:drop-shadow(0 3px 5px rgba(60,32,24,.28)); } /* = 만남 · 결과 주 버튼 */
+  html.skx #s0 .go .btn::before, html.skx #s0 .go .btn::after { display:none; }
+  html.skx #s0 .skipT { font:400 13px var(--fsk2); color:rgba(255,243,226,.8); }
+  html.skx #hubOv .hubSay { width:66%; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; background:none; border-radius:0; padding:1.6px 2px 0; font:400 14px/1.5 var(--fsk2); word-break:keep-all; color:#4a2a1a; filter:drop-shadow(0 6px 10px rgba(30,16,8,.35)); }
   html.skx #hubOv .hubSay::after { border-width:9px; border-top-color:#f6e3c4; top:calc(100% + 19px); } /* 꼬리 = 판 아래 테 밖, 할아버지 쪽 */
-  html.skx #hubOv .hubSay .who { position:absolute; left:-12px; top:-38px; height:30px; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font:400 14px/1 var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
+  html.skx #hubOv .hubSay .who { position:absolute; left:-12px; top:-46.4px; height:30px; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font:400 14px/1 var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   .gpface { display:none; } /* 할아버지 얼굴(ui6_gpface): G 이름표에서만 */
   /* 탐험 탭 G = 세계 지도(11-27, 11-15 구조 A · 배지 A, 시안 prototype/explore-design): 지도 520px 끌기 · 둥근 배지 38(고르면 1.25배 + 테라코타 테) · 잠긴 지역 구름 64×44 · 지역 카드(wcard) */
   #s1.gworld { padding:0 !important; overflow:hidden; touch-action:none; user-select:none; -webkit-user-select:none; }
@@ -942,7 +947,7 @@
   html.skx #modalBox.ghub .labCap { font:400 14px/1.4 var(--fsk2); color:#4a2a1a; margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:#8a6a52; font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:10px; font:400 14px/1.55 var(--fsk2); color:#4a2a1a; word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:#8a6a52; }
 </style>
-  <script type="module" crossorigin src="./assets/index-DQ0InncY.js"></script>
+  <script type="module" crossorigin src="./assets/index-wObMQhDE.js"></script>
 </head>
 <body>
 <div id="app">
