@@ -349,7 +349,7 @@
   /* 시간대 배경 톤(아트 준비 2-4, 2026-10-22): 화면 바탕에만 은은하게 덧칠. 카드·시트·모달은 그대로. 값 = content/slots.ts(show()가 --slot-tint를 바꿈) */
   html, body, .scr:not(.canvas), nav { background-image:linear-gradient(var(--slot-tint),var(--slot-tint)), var(--tex); }
   /* 그림 자리(아트 전 마무리 G): 아이콘 그림은 그 자리 글자 크기를 따라감 · 컷 그림은 칸을 채움 */
-  img.uiart { display:inline-block; vertical-align:-0.2em; object-fit:contain; -webkit-user-drag:none; user-select:none; } #s0 .pic .cutimg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; } .who img.uiart { margin-right:4px; vertical-align:-0.45em; border-radius:50%; }
+  img.uiart { display:inline-block; vertical-align:-0.2em; object-fit:contain; -webkit-user-drag:none; user-select:none; } img.uiart.gem { width:1.2em; height:1.2em; margin:0 .05em; } /* 글자 이모지 → G 아이콘(11-28, art.ts G_EMOJI) */ #s0 .pic .cutimg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; } .who img.uiart { margin-right:4px; vertical-align:-0.45em; border-radius:50%; }
   .slotTag { display:inline-flex; align-items:center; gap:4px; margin:0; padding:4px 12px; background:var(--panel); border:2px solid var(--line); border-radius:var(--r-el); font-family:var(--px11); font-size:12px; color:var(--muted); } .slotTag b { color:var(--ink); }
   h1, h2, h3, h4, .sh, .nm, .name, .title, .rbody h3, .meet h3, .res h2, .fam, .dxh h2 { font-weight:700; }
   .card, .trail, .rcard, .dexcard, .item, .snk, .pick, #s4 .mrow, .partner, .pot, .btn, .chip, .seg button, .avatars button, .avs3 .av b, input.nick, .sheet, .modal, .letter, #s0 .letterIn, .bubble, #lvTip, .lvnext, .xp, .lvx, #s6 .xpbar, #s4 .guide, #sheetBox .guide, .rimg, .donate, .fab, #hud .pill, .dxb .cell, .dxb .row1, .dxh .pic, #s0 .txt, .ib, .nextBtn, .eff { border-color:var(--line); }
@@ -810,6 +810,7 @@
   html.skx #modalOv:has(> .gwin) { background:rgba(20,12,6,.6); backdrop-filter:saturate(.7); }
   html.skx body:has(#app.playMode) #sheetOv, html.skx body:has(#app.playMode) #modalOv { background:rgba(20,12,6,.6); backdrop-filter:saturate(.7); } /* 뒤 장면 .6 어둡게 + 채도 낮춤 */
   /* 할아버지 말풍선 = 확인 창 판 + 왼쪽 위 이름표(짙은 갈색 알약에 얼굴 + 이름, 11-20 B로 정함 · A 제목 띠 기각). 버튼 = 공통 주 버튼 작은 판. 11-27 탭 화면 팁 · 인트로 뒤 할아버지 말풍선도 같은 판(A: 자리 탭 바 위 · 덮개 .28 그대로) */
+  html.skx .toast { border-radius:999px !important; background:rgba(74,52,38,.94); color:#fff3e2; font-family:var(--fsk2); font-size:15px; line-height:20px; padding:6px 16px; box-shadow:0 3px 6px rgba(40,20,8,.3); } /* 토스트 G(11-28 1-3 B안): 짙은 갈색 알약 + Jua 크림 글씨 */
   html.skx .bubble { background:none; border-style:solid; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:#4a2a1a; font:400 15px/1.55 var(--fsk2); padding:6px 4px 0; }
   html.skx .bubble .who img { width:22px !important; height:22px !important; border-radius:50%; }
   html.skx .bubble .nextBtn { height:40px; min-width:96px; margin:8px 0 0 auto; padding:0 6px; border-style:solid; border-width:0 20px; border-image:var(--ui6-bmain) 0 50 fill / 0 20px stretch; border-radius:0; background:none; color:#fff3e2; font:400 14px/1 var(--fsk2); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 3px 4px rgba(60,32,24,.25)); }
@@ -987,7 +988,7 @@
   html.skx #modalBox.ghub .labCap { font:400 14px/1.4 var(--fsk2); color:#4a2a1a; margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:#8a6a52; font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:10px; font:400 14px/1.55 var(--fsk2); color:#4a2a1a; word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:#8a6a52; }
 </style>
-  <script type="module" crossorigin src="./assets/index-BxMILxF6.js"></script>
+  <script type="module" crossorigin src="./assets/index-D4VURoRj.js"></script>
 </head>
 <body>
 <div id="app">

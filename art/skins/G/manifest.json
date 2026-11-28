@@ -779,6 +779,45 @@
   "gwi_trash": [
    "gwi-trash.webp"
   ],
+  "gwi_target": [
+   "gwi-target.webp"
+  ],
+  "gwi_partner": [
+   "gwi-partner.webp"
+  ],
+  "gwi_bug": [
+   "gwi-bug.webp"
+  ],
+  "pzg_beh_startle": [
+   "pzg-beh-startle.webp"
+  ],
+  "pzg_beh_hand": [
+   "pzg-beh-hand.webp"
+  ],
+  "gwi_flee": [
+   "gwi-flee.webp"
+  ],
+  "pzg_beh_dig": [
+   "pzg-beh-dig.webp"
+  ],
+  "pzg_beh_timid": [
+   "pzg-beh-timid.webp"
+  ],
+  "pzg_beh_shake": [
+   "pzg-beh-shake.webp"
+  ],
+  "pzg_beh_stalk": [
+   "pzg-beh-stalk.webp"
+  ],
+  "pzg_beh_glutton": [
+   "pzg-beh-glutton.webp"
+  ],
+  "pzg_beh_morph": [
+   "pzg-beh-morph.webp"
+  ],
+  "gwi_talk": [
+   "gwi-talk.webp"
+  ],
   "gic_snack_grass": [
    "gic-snack-grass.webp"
   ],
@@ -879,6 +918,9 @@
   ],
   "cut_plane2": [
    "cut-plane2.webp"
+  ],
+  "f_cut_plane": [
+   "f-cut-plane.webp"
   ]
  },
  "weights": {
