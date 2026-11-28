@@ -7,6 +7,7 @@
 <!-- 글꼴(2026-10-17 1-5 의견): 기기 기본 한글 글꼴(아이폰 Apple SD 산돌고딕 Neo · 안드로이드 Noto Sans CJK KR · 윈도 맑은 고딕). 내려받는 글꼴 파일 없음 -->
 <style>
   /* 디자인 시스템 B "페인팅 톤"(2026-10-17, 아트 준비 1-4 결정. 전에는 "또렷한 픽셀" 10-14): 종이 바탕 · 갈색 선 · 살짝 둥근 모서리(요소 6 · 카드 8 · 시트 12, 알약·원 모양 없음) · 부드러운 아래 그림자 · 기기 기본 한글 글꼴(10-17 의견으로 Jua·고운돋움 대신). 변수 이름(--px11·--px14)은 코드 호환을 위해 그대로 */
+  html:not(.booted) #app { visibility:hidden; } /* 시작 때 스킨을 받는 동안 옛 화면 대신 바탕만(11-28) */
   :root { color-scheme: light; --slot-tint:transparent; --bg:#f7ecd4; --panel:#fffaf0; --panel2:#f3dfb4; --ink:#3b2a1e; --muted:#8a6a4a; --accent:#e8763a; --good:#4f9a4a; --bad:#d9483b; --line:#7a5233; --coin:#e8a935; --grass:#5aa64a; --sh:0 3px 0 rgba(91,58,34,.4); --sh-p:0 1px 0 rgba(91,58,34,.4); --r-el:6px; --r-card:8px; --r-sheet:12px; --px11:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif; --px14:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
     --tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E"); }
   * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
@@ -588,8 +589,9 @@
   html.skx #s3 .exui .trail.pola .pbs { position:absolute; top:4px; left:4px; right:4px; display:flex; flex-direction:column; align-items:center; gap:2px; } html.skx #s3 .exui .trail.pola .pbs span { font-size:9.5px; line-height:1.2; padding:2px 6px; border-radius:8px; background:rgba(74,42,26,.82); color:var(--skcream); white-space:nowrap; }
   html.skx #s3 .exui .trail.pola .nm { position:absolute; left:8%; right:8%; top:72.5%; margin:0; font-family:var(--fsk2); font-weight:400; font-size:13px; line-height:1.1; text-align:center; white-space:nowrap; overflow:hidden; color:var(--skink); }
   html.skx #s3 .exui .trail.pola .ht { position:absolute; left:7%; right:7%; top:81%; margin:0; font-size:10px; line-height:12.5px; text-align:center; color:var(--skink2); }
+  html.skx #s3 .exui .trails:not(.n4) .trail.pola .pph { height:56%; } html.skx #s3 .exui .trails:not(.n4) .trail.pola .nm { top:68.5%; } html.skx #s3 .exui .trails:not(.n4) .trail.pola .ht { top:77%; line-height:11.5px; } /* 흔적 설명 세 줄도 판 안에(11-28: 54개 중 13개가 세 줄) */
   html.skx #s3 .exui .trail.pola .note, html.skx #s3 .exui .trail.pola .bait { display:none; }
-  html.skx #s3 .exui .trail.pola.picked { outline:3px solid var(--accent); outline-offset:1px; border-radius:12px; } html.skx #s3 .exui .trail.pola.pick { outline:2px dashed var(--skcream); outline-offset:1px; border-radius:12px; }
+  html.skx #s3 .exui .trail.pola.picked { outline:3px solid var(--accent); outline-offset:1px; border-radius:12px; } html.skx #s3 .exui .trail.pola.pick { outline:2px dashed var(--skcream); outline-offset:-2px; border-radius:12px; } /* 이웃 카드 점선과 붙지 않게 안쪽으로(11-28) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
   html.skx #s3 .exui .scopeTile i { position:absolute; right:-7px; bottom:-5px; width:24px; height:24px; background:var(--ui6-badge) center/contain no-repeat; color:var(--skcream); font:400 13px/24px var(--fsk2); font-style:normal; text-align:center; }
@@ -814,6 +816,9 @@
   html.skx :is(.goal .gc, #sheetBox .guide .memo, #sheetBox .guide dl, .sheet.gprep .pslot i, .sheet.gprep .pslot.lock span, #s3 .walk .gotchip) { font-size:13px; }
   html.skx :is(#s4 .guide p, #sheetBox .guide p) { font-size:15px; } html.skx .gp small { font-size:11px; }
   html.skx #letterOv .letter { color:var(--g-ink); } html.skx #letterOv .letter .hdr { color:var(--g-ink2); }
+  html.skx :is(#s3,#s4,#s6) .btn .cnt:has(img.gem) { display:inline-flex; align-items:center; gap:2px; padding:0 7px 0 4px; white-space:nowrap; } html.skx :is(#s3,#s4,#s6) .btn .cnt img.gem { width:14px; height:14px; margin:0; } /* 남은 수 배지 안 선물 그림 + 숫자 한 줄(11-28) */
+  html.skx #s6 .gcw img.gem { width:16px; height:16px; vertical-align:-3px; } /* 결과 친구 하트 그림 = 글씨 키에 맞춤(11-28) */
+  html.skx #lvTip { background:#fbf6ec; color:var(--g-ink); border:0; border-radius:var(--g-r) !important; font:400 15px/1.5 var(--fsk2); box-shadow:0 8px 24px rgba(30,16,8,.35); } html.skx #lvTip::before { border-bottom-color:#fbf6ec; } html.skx #lvTip h4 { font:400 16px var(--fsk2); } html.skx #lvTip .gift { font-size:13px; color:var(--g-ink2); } html.skx #lvTip .x { color:var(--g-ink2); } /* Lv 오름 말풍선 G(11-28): 지역 카드와 같은 크림 판 + Jua */
   html.skx .toast { border-radius:999px !important; background:rgba(74,52,38,.94); color:#fff3e2; font-family:var(--fsk2); font-size:15px; line-height:20px; padding:6px 16px; box-shadow:0 3px 6px rgba(40,20,8,.3); } /* 토스트 G(11-28 1-3 B안): 짙은 갈색 알약 + Jua 크림 글씨 */
   html.skx .bubble { background:none; border-style:solid; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); font:400 15px/1.55 var(--fsk2); padding:6px 4px 0; }
   html.skx .bubble .who img { width:22px !important; height:22px !important; border-radius:50%; }
@@ -826,6 +831,8 @@
      말풍선 3A(공통 판 + 이름표 = 탐험 흐름 할아버지 말풍선과 같은 모양) · 잠긴 방 4A(갈색 .5 + 놋쇠 자물쇠 22) · 서재 5A · 연구실 6A(큰 창 gwin + ghub) */
   html.skx #hubOv.art.g { background:#7a8a3a; }
   html.skx #hubOv.art.g .hubPlan { width:max(100cqw, calc(100cqh * 944 / 2045)); aspect-ratio:944 / 2045; background-image:var(--ui6-hubplan); image-rendering:auto; }
+  html.skx #hubOv.art.g:is([data-slot="2"],[data-slot="3"]) .hubPlan::after { content:''; position:absolute; inset:0; pointer-events:none; z-index:2; }
+  html.skx #hubOv.art.g[data-slot="2"] .hubPlan::after { background:rgba(150,70,30,.18); } html.skx #hubOv.art.g[data-slot="3"] .hubPlan::after { background:rgba(22,28,66,.42); } /* 관리동 시간대(11-28): 저녁 = 주황 · 밤 = 남색 덮개, 낮 · 새벽은 그대로 */
   html.skx #hubOv.art.g .npc { width:34px; height:52px; background-image:var(--ui6-hubgp); image-rendering:auto; filter:drop-shadow(0 2px 2px rgba(30,16,8,.35)); }
   html.skx #hubOv.art.g .room.locked { background:rgba(40,22,10,.5); }
   html.skx #hubOv.art.g .room.locked .lock { width:22px; height:22px; background:var(--ui6-hublock) center/contain no-repeat; image-rendering:auto; filter:drop-shadow(0 2px 2px rgba(20,10,4,.45)); }
@@ -860,7 +867,7 @@
   html.skx #letterOv { align-items:stretch; padding:calc(env(safe-area-inset-top) + 64px) 16px calc(env(safe-area-inset-bottom) + 20px); }
   html.skx #letterOv .lwrap { max-width:none; max-height:none; height:100%; gap:14px; }
   html.skx #letterOv .letter { flex:1 1 auto; min-height:0; background:none; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); padding:0 2px; max-width:none; color:var(--g-ink); font:400 15px/1.75 var(--fsk2); }
-  html.skx #letterOv .letter .hdr { border-bottom:1px dashed #d9bb8b; padding-bottom:10px; margin-bottom:10px; font-size:13px; line-height:22px; color:var(--g-ink); } html.skx #letterOv .letter .hdr .k { color:var(--g-ink2); } html.skx #letterOv .letter .hdr .addr { color:var(--g-ink2); }
+  html.skx #letterOv .letter .hdr { border-bottom:1px dashed #d9bb8b; padding-bottom:10px; margin-bottom:10px; font-size:13px; line-height:22px; color:var(--g-ink); } html.skx #letterOv .letter .hdr .k { margin-right:10px; /* 메일 열기 머리줄과 같은 칸(62 + 10, 11-28) */ color:var(--g-ink2); } html.skx #letterOv .letter .hdr .addr { color:var(--g-ink2); }
   html.skx #letterOv .letter .lbody { scrollbar-width:none; } html.skx #letterOv .letter .lbody::-webkit-scrollbar { display:none; }
   html.skx #letterOv .letter .sign { margin-top:10px; } html.skx #letterOv .letter .gap { height:8px; }
   html.skx #letterOv .letter .ps { border-top-color:#d9bb8b; color:var(--g-ink2); font-size:13px; line-height:1.7; margin-top:10px; padding-top:8px; }
@@ -992,7 +999,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-C9TIOT7L.js"></script>
+  <script type="module" crossorigin src="./assets/index-B7RuIT20.js"></script>
 </head>
 <body>
 <div id="app">
