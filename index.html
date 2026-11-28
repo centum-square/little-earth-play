@@ -610,6 +610,11 @@
   .coinFly .gcoin { display:block; width:20px; height:20px; background:var(--ui6-coin) center/contain no-repeat; } /* G 날아가는 코인(11-21) */
   html.skx :is(#s3,#s4) .exmeet .flash.on.soft { animation-duration:.22s; opacity:0; } html.skx :is(#s3,#s4) .exmeet .pcard.drop.quick { animation-duration:.3s; animation-delay:0s; } /* 이미 친구인 종 = 찰칵 짧게 */
   html.skx :is(#s3,#s4) .exmeet .pph img.spr:not(.art) { image-rendering:pixelated; min-height:60%; }
+  /* 파트너 고르기 쓰다듬기(11-28 r38): 고른 칸 그림이 2.4초 쓰다듬기 그림 + 살짝 기울기, 하트 하나가 떠오름 */
+  .pgrid .snk .se { position:relative; } .pgrid img.gpet { animation:gPet 2.4s ease-in-out; transform-origin:50% 100%; }
+  @keyframes gPet { 0%, 100% { transform:rotate(0); } 15%, 80% { transform:rotate(-6deg); } }
+  .pgrid .gpet-h { position:absolute; right:0; top:0; font-style:normal; color:#c8402a; pointer-events:none; animation:gPetH 1.2s ease-out forwards; } .pgrid .gpet-h img { width:16px; height:16px; }
+  @keyframes gPetH { 0% { transform:translateY(4px) scale(.6); opacity:0; } 30% { opacity:1; } 100% { transform:translateY(-14px) scale(1); opacity:0; } }
   html.skx :is(#s3,#s4) .exmeet .cap { position:absolute; left:8%; right:8%; top:74%; text-align:center; color:var(--skink); } html.skx :is(#s3,#s4) .exmeet .cap b { display:block; font-weight:400; font-size:20px; line-height:1.25; } html.skx :is(#s3,#s4) .exmeet .cap span { font-size:13px; color:var(--skink2); }
   html.skx :is(#s3,#s4) .exmeet .info { position:relative; z-index:1; width:100%; display:flex; flex-direction:column; align-items:center; gap:10px; margin-top:auto; padding-top:28px; } /* 11-20: 사진 바로 아래(45) → 사진과 버튼 사이 가운데(남는 높이를 위아래로 반씩, 버튼 margin-top:auto와 나눔) */
   html.skx :is(#s3,#s4) .exmeet .rows { display:flex; flex-direction:column; gap:6px; width:100%; }
@@ -999,7 +1004,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-CCAikkxs.js"></script>
+  <script type="module" crossorigin src="./assets/index-DfqV2M2K.js"></script>
 </head>
 <body>
 <div id="app">
