@@ -942,179 +942,531 @@
  "animals": {
   "red_fox": [
    "animal-red_fox.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-red_fox-sit.webp",
+    "sleep": "animal-red_fox-sleep.webp",
+    "pet": "animal-red_fox-pet.webp",
+    "startle": "animal-red_fox-startle.webp",
+    "walk1": "animal-red_fox-walk1.webp",
+    "walk2": "animal-red_fox-walk2.webp"
+   }
   ],
   "black_bear": [
    "animal-black_bear.webp",
-   1.64
+   1.64,
+   {
+    "sit": "animal-black_bear-sit.webp",
+    "sleep": "animal-black_bear-sleep.webp",
+    "pet": "animal-black_bear-pet.webp",
+    "startle": "animal-black_bear-startle.webp",
+    "walk1": "animal-black_bear-walk1.webp",
+    "walk2": "animal-black_bear-walk2.webp"
+   }
   ],
   "euro_hedgehog": [
    "animal-euro_hedgehog.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-euro_hedgehog-sit.webp",
+    "sleep": "animal-euro_hedgehog-sleep.webp",
+    "pet": "animal-euro_hedgehog-pet.webp",
+    "startle": "animal-euro_hedgehog-startle.webp",
+    "walk1": "animal-euro_hedgehog-walk1.webp",
+    "walk2": "animal-euro_hedgehog-walk2.webp"
+   }
   ],
   "otter": [
    "animal-otter.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-otter-sit.webp",
+    "sleep": "animal-otter-sleep.webp",
+    "pet": "animal-otter-pet.webp",
+    "startle": "animal-otter-startle.webp",
+    "walk1": "animal-otter-walk1.webp",
+    "walk2": "animal-otter-walk2.webp"
+   }
   ],
   "varied_tit": [
    "animal-varied_tit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-varied_tit-sit.webp",
+    "sleep": "animal-varied_tit-sleep.webp",
+    "pet": "animal-varied_tit-pet.webp",
+    "startle": "animal-varied_tit-startle.webp",
+    "walk1": "animal-varied_tit-walk1.webp",
+    "walk2": "animal-varied_tit-walk2.webp"
+   }
   ],
   "fire_salamander": [
    "animal-fire_salamander.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-fire_salamander-sit.webp",
+    "sleep": "animal-fire_salamander-sleep.webp",
+    "pet": "animal-fire_salamander-pet.webp",
+    "startle": "animal-fire_salamander-startle.webp",
+    "walk1": "animal-fire_salamander-walk1.webp",
+    "walk2": "animal-fire_salamander-walk2.webp"
+   }
   ],
   "raccoon_dog": [
    "animal-raccoon_dog.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-raccoon_dog-sit.webp",
+    "sleep": "animal-raccoon_dog-sleep.webp",
+    "pet": "animal-raccoon_dog-pet.webp",
+    "startle": "animal-raccoon_dog-startle.webp",
+    "walk1": "animal-raccoon_dog-walk1.webp",
+    "walk2": "animal-raccoon_dog-walk2.webp"
+   }
   ],
   "amur_leopard": [
    "animal-amur_leopard.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-amur_leopard-sit.webp",
+    "sleep": "animal-amur_leopard-sleep.webp",
+    "pet": "animal-amur_leopard-pet.webp",
+    "startle": "animal-amur_leopard-startle.webp",
+    "walk1": "animal-amur_leopard-walk1.webp",
+    "walk2": "animal-amur_leopard-walk2.webp"
+   }
   ],
   "amur_tiger": [
    "animal-amur_tiger.webp",
-   1.3
+   1.3,
+   {
+    "sit": "animal-amur_tiger-sit.webp",
+    "sleep": "animal-amur_tiger-sleep.webp",
+    "pet": "animal-amur_tiger-pet.webp",
+    "startle": "animal-amur_tiger-startle.webp",
+    "walk1": "animal-amur_tiger-walk1.webp",
+    "walk2": "animal-amur_tiger-walk2.webp"
+   }
   ],
   "black_woodpecker": [
    "animal-black_woodpecker.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-black_woodpecker-sit.webp",
+    "sleep": "animal-black_woodpecker-sleep.webp",
+    "pet": "animal-black_woodpecker-pet.webp",
+    "startle": "animal-black_woodpecker-startle.webp",
+    "walk1": "animal-black_woodpecker-walk1.webp",
+    "walk2": "animal-black_woodpecker-walk2.webp"
+   }
   ],
   "blue_tit": [
    "animal-blue_tit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-blue_tit-sit.webp",
+    "sleep": "animal-blue_tit-sleep.webp",
+    "pet": "animal-blue_tit-pet.webp",
+    "startle": "animal-blue_tit-startle.webp",
+    "walk1": "animal-blue_tit-walk1.webp",
+    "walk2": "animal-blue_tit-walk2.webp"
+   }
   ],
   "brown_kiwi": [
    "animal-brown_kiwi.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-brown_kiwi-sit.webp",
+    "sleep": "animal-brown_kiwi-sleep.webp",
+    "pet": "animal-brown_kiwi-pet.webp",
+    "startle": "animal-brown_kiwi-startle.webp",
+    "walk1": "animal-brown_kiwi-walk1.webp",
+    "walk2": "animal-brown_kiwi-walk2.webp"
+   }
   ],
   "chipmunk": [
    "animal-chipmunk.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-chipmunk-sit.webp",
+    "sleep": "animal-chipmunk-sleep.webp",
+    "pet": "animal-chipmunk-pet.webp",
+    "startle": "animal-chipmunk-startle.webp",
+    "walk1": "animal-chipmunk-walk1.webp",
+    "walk2": "animal-chipmunk-walk2.webp"
+   }
   ],
   "eagle_owl": [
    "animal-eagle_owl.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-eagle_owl-sit.webp",
+    "sleep": "animal-eagle_owl-sleep.webp",
+    "pet": "animal-eagle_owl-pet.webp",
+    "startle": "animal-eagle_owl-startle.webp",
+    "walk1": "animal-eagle_owl-walk1.webp",
+    "walk2": "animal-eagle_owl-walk2.webp"
+   }
   ],
   "euro_rabbit": [
    "animal-euro_rabbit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-euro_rabbit-sit.webp",
+    "sleep": "animal-euro_rabbit-sleep.webp",
+    "pet": "animal-euro_rabbit-pet.webp",
+    "startle": "animal-euro_rabbit-startle.webp",
+    "walk1": "animal-euro_rabbit-walk1.webp",
+    "walk2": "animal-euro_rabbit-walk2.webp"
+   }
   ],
   "european_hare": [
    "animal-european_hare.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-european_hare-sit.webp",
+    "sleep": "animal-european_hare-sleep.webp",
+    "pet": "animal-european_hare-pet.webp",
+    "startle": "animal-european_hare-startle.webp",
+    "walk1": "animal-european_hare-walk1.webp",
+    "walk2": "animal-european_hare-walk2.webp"
+   }
   ],
   "fire_bellied_toad": [
    "animal-fire_bellied_toad.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-fire_bellied_toad-sit.webp",
+    "sleep": "animal-fire_bellied_toad-sleep.webp",
+    "pet": "animal-fire_bellied_toad-pet.webp",
+    "startle": "animal-fire_bellied_toad-startle.webp",
+    "walk1": "animal-fire_bellied_toad-walk1.webp",
+    "walk2": "animal-fire_bellied_toad-walk2.webp"
+   }
   ],
   "fish_owl": [
    "animal-fish_owl.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-fish_owl-sit.webp",
+    "sleep": "animal-fish_owl-sleep.webp",
+    "pet": "animal-fish_owl-pet.webp",
+    "startle": "animal-fish_owl-startle.webp",
+    "walk1": "animal-fish_owl-walk1.webp",
+    "walk2": "animal-fish_owl-walk2.webp"
+   }
   ],
   "flying_squirrel": [
    "animal-flying_squirrel.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-flying_squirrel-sit.webp",
+    "sleep": "animal-flying_squirrel-sleep.webp",
+    "pet": "animal-flying_squirrel-pet.webp",
+    "startle": "animal-flying_squirrel-startle.webp",
+    "walk1": "animal-flying_squirrel-walk1.webp",
+    "walk2": "animal-flying_squirrel-walk2.webp"
+   }
   ],
   "giant_panda": [
    "animal-giant_panda.webp",
-   1.3
+   1.3,
+   {
+    "sit": "animal-giant_panda-sit.webp",
+    "sleep": "animal-giant_panda-sleep.webp",
+    "pet": "animal-giant_panda-pet.webp",
+    "startle": "animal-giant_panda-startle.webp",
+    "walk1": "animal-giant_panda-walk1.webp",
+    "walk2": "animal-giant_panda-walk2.webp"
+   }
   ],
   "gray_wolf": [
    "animal-gray_wolf.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-gray_wolf-sit.webp",
+    "sleep": "animal-gray_wolf-sleep.webp",
+    "pet": "animal-gray_wolf-pet.webp",
+    "startle": "animal-gray_wolf-startle.webp",
+    "walk1": "animal-gray_wolf-walk1.webp",
+    "walk2": "animal-gray_wolf-walk2.webp"
+   }
   ],
   "green_pigeon": [
    "animal-green_pigeon.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-green_pigeon-sit.webp",
+    "sleep": "animal-green_pigeon-sleep.webp",
+    "pet": "animal-green_pigeon-pet.webp",
+    "startle": "animal-green_pigeon-startle.webp",
+    "walk1": "animal-green_pigeon-walk1.webp",
+    "walk2": "animal-green_pigeon-walk2.webp"
+   }
   ],
   "hummingbird": [
    "animal-hummingbird.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-hummingbird-sit.webp",
+    "sleep": "animal-hummingbird-sleep.webp",
+    "pet": "animal-hummingbird-pet.webp",
+    "startle": "animal-hummingbird-startle.webp",
+    "walk1": "animal-hummingbird-walk1.webp",
+    "walk2": "animal-hummingbird-walk2.webp"
+   }
   ],
   "kingfisher": [
    "animal-kingfisher.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-kingfisher-sit.webp",
+    "sleep": "animal-kingfisher-sleep.webp",
+    "pet": "animal-kingfisher-pet.webp",
+    "startle": "animal-kingfisher-startle.webp",
+    "walk1": "animal-kingfisher-walk1.webp",
+    "walk2": "animal-kingfisher-walk2.webp"
+   }
   ],
   "koala": [
    "animal-koala.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-koala-sit.webp",
+    "sleep": "animal-koala-sleep.webp",
+    "pet": "animal-koala-pet.webp",
+    "startle": "animal-koala-startle.webp",
+    "walk1": "animal-koala-walk1.webp",
+    "walk2": "animal-koala-walk2.webp"
+   }
   ],
   "least_weasel": [
    "animal-least_weasel.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-least_weasel-sit.webp",
+    "sleep": "animal-least_weasel-sleep.webp",
+    "pet": "animal-least_weasel-pet.webp",
+    "startle": "animal-least_weasel-startle.webp",
+    "walk1": "animal-least_weasel-walk1.webp",
+    "walk2": "animal-least_weasel-walk2.webp"
+   }
   ],
   "leopard_cat": [
    "animal-leopard_cat.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-leopard_cat-sit.webp",
+    "sleep": "animal-leopard_cat-sleep.webp",
+    "pet": "animal-leopard_cat-pet.webp",
+    "startle": "animal-leopard_cat-startle.webp",
+    "walk1": "animal-leopard_cat-walk1.webp",
+    "walk2": "animal-leopard_cat-walk2.webp"
+   }
   ],
   "long_eared_owl": [
    "animal-long_eared_owl.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-long_eared_owl-sit.webp",
+    "sleep": "animal-long_eared_owl-sleep.webp",
+    "pet": "animal-long_eared_owl-pet.webp",
+    "startle": "animal-long_eared_owl-startle.webp",
+    "walk1": "animal-long_eared_owl-walk1.webp",
+    "walk2": "animal-long_eared_owl-walk2.webp"
+   }
   ],
   "long_tailed_tit": [
    "animal-long_tailed_tit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-long_tailed_tit-sit.webp",
+    "sleep": "animal-long_tailed_tit-sleep.webp",
+    "pet": "animal-long_tailed_tit-pet.webp",
+    "startle": "animal-long_tailed_tit-startle.webp",
+    "walk1": "animal-long_tailed_tit-walk1.webp",
+    "walk2": "animal-long_tailed_tit-walk2.webp"
+   }
   ],
   "lynx": [
    "animal-lynx.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-lynx-sit.webp",
+    "sleep": "animal-lynx-sleep.webp",
+    "pet": "animal-lynx-pet.webp",
+    "startle": "animal-lynx-startle.webp",
+    "walk1": "animal-lynx-walk1.webp",
+    "walk2": "animal-lynx-walk2.webp"
+   }
   ],
   "marsh_tit": [
    "animal-marsh_tit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-marsh_tit-sit.webp",
+    "sleep": "animal-marsh_tit-sleep.webp",
+    "pet": "animal-marsh_tit-pet.webp",
+    "startle": "animal-marsh_tit-startle.webp",
+    "walk1": "animal-marsh_tit-walk1.webp",
+    "walk2": "animal-marsh_tit-walk2.webp"
+   }
   ],
   "marsican_bear": [
    "animal-marsican_bear.webp",
-   1.3
+   1.3,
+   {
+    "sit": "animal-marsican_bear-sit.webp",
+    "sleep": "animal-marsican_bear-sleep.webp",
+    "pet": "animal-marsican_bear-pet.webp",
+    "startle": "animal-marsican_bear-startle.webp",
+    "walk1": "animal-marsican_bear-walk1.webp",
+    "walk2": "animal-marsican_bear-walk2.webp"
+   }
   ],
   "marten": [
    "animal-marten.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-marten-sit.webp",
+    "sleep": "animal-marten-sleep.webp",
+    "pet": "animal-marten-pet.webp",
+    "startle": "animal-marten-startle.webp",
+    "walk1": "animal-marten-walk1.webp",
+    "walk2": "animal-marten-walk2.webp"
+   }
   ],
   "nuthatch": [
    "animal-nuthatch.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-nuthatch-sit.webp",
+    "sleep": "animal-nuthatch-sleep.webp",
+    "pet": "animal-nuthatch-pet.webp",
+    "startle": "animal-nuthatch-startle.webp",
+    "walk1": "animal-nuthatch-walk1.webp",
+    "walk2": "animal-nuthatch-walk2.webp"
+   }
   ],
   "quokka": [
    "animal-quokka.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-quokka-sit.webp",
+    "sleep": "animal-quokka-sleep.webp",
+    "pet": "animal-quokka-pet.webp",
+    "startle": "animal-quokka-startle.webp",
+    "walk1": "animal-quokka-walk1.webp",
+    "walk2": "animal-quokka-walk2.webp"
+   }
   ],
   "red_deer": [
    "animal-red_deer.webp",
-   1.3
+   1.3,
+   {
+    "sit": "animal-red_deer-sit.webp",
+    "sleep": "animal-red_deer-sleep.webp",
+    "pet": "animal-red_deer-pet.webp",
+    "startle": "animal-red_deer-startle.webp",
+    "walk1": "animal-red_deer-walk1.webp",
+    "walk2": "animal-red_deer-walk2.webp"
+   }
   ],
   "red_panda": [
    "animal-red_panda.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-red_panda-sit.webp",
+    "sleep": "animal-red_panda-sleep.webp",
+    "pet": "animal-red_panda-pet.webp",
+    "startle": "animal-red_panda-startle.webp",
+    "walk1": "animal-red_panda-walk1.webp",
+    "walk2": "animal-red_panda-walk2.webp"
+   }
   ],
   "red_squirrel": [
    "animal-red_squirrel.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-red_squirrel-sit.webp",
+    "sleep": "animal-red_squirrel-sleep.webp",
+    "pet": "animal-red_squirrel-pet.webp",
+    "startle": "animal-red_squirrel-startle.webp",
+    "walk1": "animal-red_squirrel-walk1.webp",
+    "walk2": "animal-red_squirrel-walk2.webp"
+   }
   ],
   "roe_deer": [
    "animal-roe_deer.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-roe_deer-sit.webp",
+    "sleep": "animal-roe_deer-sleep.webp",
+    "pet": "animal-roe_deer-pet.webp",
+    "startle": "animal-roe_deer-startle.webp",
+    "walk1": "animal-roe_deer-walk1.webp",
+    "walk2": "animal-roe_deer-walk2.webp"
+   }
   ],
   "star_nosed_mole": [
    "animal-star_nosed_mole.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-star_nosed_mole-sit.webp",
+    "sleep": "animal-star_nosed_mole-sleep.webp",
+    "pet": "animal-star_nosed_mole-pet.webp",
+    "startle": "animal-star_nosed_mole-startle.webp",
+    "walk1": "animal-star_nosed_mole-walk1.webp",
+    "walk2": "animal-star_nosed_mole-walk2.webp"
+   }
   ],
   "tree_frog": [
    "animal-tree_frog.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-tree_frog-sit.webp",
+    "sleep": "animal-tree_frog-sleep.webp",
+    "pet": "animal-tree_frog-pet.webp",
+    "startle": "animal-tree_frog-startle.webp",
+    "walk1": "animal-tree_frog-walk1.webp",
+    "walk2": "animal-tree_frog-walk2.webp"
+   }
   ],
   "volcano_rabbit": [
    "animal-volcano_rabbit.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-volcano_rabbit-sit.webp",
+    "sleep": "animal-volcano_rabbit-sleep.webp",
+    "pet": "animal-volcano_rabbit-pet.webp",
+    "startle": "animal-volcano_rabbit-startle.webp",
+    "walk1": "animal-volcano_rabbit-walk1.webp",
+    "walk2": "animal-volcano_rabbit-walk2.webp"
+   }
   ],
   "water_deer": [
    "animal-water_deer.webp",
-   0.82
+   0.82,
+   {
+    "sit": "animal-water_deer-sit.webp",
+    "sleep": "animal-water_deer-sleep.webp",
+    "pet": "animal-water_deer-pet.webp",
+    "startle": "animal-water_deer-startle.webp",
+    "walk1": "animal-water_deer-walk1.webp",
+    "walk2": "animal-water_deer-walk2.webp"
+   }
   ],
   "woodpecker": [
    "animal-woodpecker.webp",
-   0.55
+   0.55,
+   {
+    "sit": "animal-woodpecker-sit.webp",
+    "sleep": "animal-woodpecker-sleep.webp",
+    "pet": "animal-woodpecker-pet.webp",
+    "startle": "animal-woodpecker-startle.webp",
+    "walk1": "animal-woodpecker-walk1.webp",
+    "walk2": "animal-woodpecker-walk2.webp"
+   }
   ]
  },
  "hero": "hero-right.webp",
