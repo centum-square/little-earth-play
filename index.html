@@ -591,6 +591,9 @@
   html.skx #s3 .exui .trail.pola .ht { position:absolute; left:7%; right:7%; top:81%; margin:0; font-size:10px; line-height:12.5px; text-align:center; color:var(--skink2); }
   html.skx #s3 .exui .trails:not(.n4) .trail.pola .pph { height:56%; } html.skx #s3 .exui .trails:not(.n4) .trail.pola .nm { top:68.5%; } html.skx #s3 .exui .trails:not(.n4) .trail.pola .ht { top:77%; line-height:11.5px; } /* 흔적 설명 세 줄도 판 안에(11-28: 54개 중 13개가 세 줄) */
   html.skx #s3 .exui .trail.pola .note, html.skx #s3 .exui .trail.pola .bait { display:none; }
+  /* 11-29 폴리싱 3차 P4 흔적 카드 A: 사진 칸 = 지도 조각 대신 옅은 풀밭 종이(가운데 밝게) + 흔적 가운데. 지도 조각은 덜 그려진 곳이 잘려 들어갔음. 사진 칸을 글 자리만큼 줄여 드러나던 판의 회색 칸 아래쪽(56~71%)은 판 종이색으로 덮음 */
+  html.skx #s3 .exui .trail.pola::before { content:''; position:absolute; left:6%; right:6%; top:60%; height:12%; background:#fae6c5; }
+  html.skx #s3 .exui .trail.pola .pph { background:radial-gradient(ellipse at 50% 55%, rgba(255,249,236,.92) 0 32%, rgba(255,249,236,.62) 75%), url(art/skins/G/g-grass.webp) center/140px !important; box-shadow:inset 0 0 0 1px rgba(90,48,26,.12); align-items:center; padding-bottom:0; }
   html.skx #s3 .exui .trail.pola.picked { outline:3px solid var(--accent); outline-offset:1px; border-radius:12px; } html.skx #s3 .exui .trail.pola.pick { outline:2px dashed var(--skcream); outline-offset:-2px; border-radius:12px; } /* 이웃 카드 점선과 붙지 않게 안쪽으로(11-28) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
@@ -635,6 +638,17 @@
   html.skx :is(#s3,#s4) .exmeet .btn:disabled { filter:grayscale(.5) opacity(.6); }
   html.skx :is(#s3,#s4) .exmeet .btn .cnt { display:inline-grid; place-items:center; min-width:20px; height:20px; margin-left:6px; padding:0 5px; border-radius:10px; background:#4a2a1a; color:var(--skcream); font-style:normal; font-size:13px; line-height:1; }
   html.skx :is(#s3,#s4) .exmeet .xm-end { position:absolute; z-index:3; }
+  /* 11-29 폴리싱 3차 P4 A안: 두 묶음 = 동물(사진 + 먹이 · 경계 10px 아래) / 진행(아이템이 버튼 10px 위), 사이 여백은 남는 만큼. 사진 = 글 칸을 줄인 판(ui6_polaroid_s 396×540), 폭 300 · 80vw · 화면 높이 - 330 중 작은 것. 글자는 카드 폭을 따라감(613에서 이름 잘림). 튜토리얼 첫 만남(.tutm)은 판 그림만 같이 */
+  html.skx :is(#s3,#s4) .exmeet .pcard { container-type:inline-size; aspect-ratio:396 / 540; background-image:var(--ui6-polaroid_s); }
+  html.skx #s4 .exmeet.tutm .pcard { width:min(250px, 66vw, calc((100dvh - 440px) * 396 / 540)); }
+  html.skx :is(#s3,#s4) .exmeet .pph { top:11.1%; height:67.8%; }
+  html.skx :is(#s3,#s4) .exmeet .cap { top:82%; } html.skx :is(#s3,#s4) .exmeet .cap b { font-size:clamp(14px, 7.6cqw, 20px); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx :is(#s3,#s4) .exmeet .cap span { font-size:clamp(11px, 4.8cqw, 13px); white-space:nowrap; }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) { padding-top:calc(env(safe-area-inset-top) + 64px); }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) .pcard { width:min(300px, 80vw, calc((100dvh - 330px) * 396 / 540)); }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) .info { display:contents; }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) .rows { position:relative; z-index:1; order:2; margin-top:10px; }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) .stitems { position:relative; z-index:1; order:3; margin-top:auto; padding-top:12px; }
+  html.skx :is(#s3,#s4) .exmeet:not(.tutm) .btns { order:4; margin-top:10px; padding-top:0; }
   /* 튜토리얼 첫 만남 G(11-27): 탐험 만남과 같은 폴라로이드 · 줄 · 바닥 버튼, 지도 대신 흐린 그림 바탕, 혼잣말 = 인트로 컷 글 판(n/N 왼쪽 · 건너뛰기 오른쪽) */
   html.skx #s4 .exmeet.tutm { padding-top:calc(env(safe-area-inset-top) + 64px); padding-bottom:calc(env(safe-area-inset-bottom) + 20px); overflow:hidden; background:#3a2a1c; }
   html.skx #s4 .tutm .tbg, html.skx #s6 .gres .tbg { position:absolute; inset:-24px; background:#4a3a24 center/cover no-repeat; filter:blur(10px) saturate(.75) brightness(.6); }
@@ -660,7 +674,7 @@
   html.skx #s6 .pcard { position:relative; z-index:1; flex:none; width:min(250px, 66vw, calc((100dvh - 420px) * 450 / 682)); /* 11-20: 사진을 키움(만남과 같은 크기) */ aspect-ratio:450 / 682; background:var(--ui6-polaroid) center/100% 100% no-repeat; filter:drop-shadow(0 6px 10px rgba(30,16,8,.4)); transform:rotate(-2deg); cursor:pointer; color:var(--skink); }
   html.skx #s6 .pph { position:absolute; left:6%; right:6%; top:10%; height:61%; border-radius:2px; overflow:hidden; background:#6f8a45 center/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; padding-bottom:8%; }
   html.skx #s6 .pph > img, html.skx #s6 .pph > .spr { max-width:86%; max-height:74%; width:auto; height:auto; filter:drop-shadow(0 2px 2px rgba(40,24,10,.3)); } html.skx #s6 .pph img.spr:not(.art) { image-rendering:pixelated; min-height:60%; }
-  html.skx #s6 .pcard.miss .pph { filter:grayscale(.6) brightness(.85); } html.skx #s6 .pcard.miss .pph > * { opacity:.35; }
+  /* 도망 · 놓침 사진: 흑백 · 반투명을 뺌(11-29 P4 A). 결과는 아래 문구가 알려 주고, 사진은 컬러 + 놀람 자세 */
   html.skx #s6 .cap { position:absolute; left:8%; right:8%; top:74%; text-align:center; } html.skx #s6 .cap b { display:block; font-weight:400; font-size:20px; line-height:1.25; }
   html.skx #s6 .cap .gwhy { font-size:13px; color:var(--skink2); }
   html.skx #s6 .gcw { display:block; position:relative; height:18px; overflow:hidden; font-size:13px; line-height:18px; color:var(--skink2); } html.skx #s6 .gcw > span { display:block; height:18px; }
@@ -682,6 +696,13 @@
   html.skx #s6 .gres .btn { height:50px; margin:0; padding:0; border-style:solid !important; border-width:0 25px !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; align-items:center; justify-content:center; gap:5px; font:400 16px/1 var(--fsk2); filter:drop-shadow(0 3px 5px rgba(60,32,24,.28)); white-space:nowrap; min-width:0; }
   html.skx #s6 .gres .btn:not(.sec) { flex:1 1 0; border-image:var(--ui6-bmain) 0 50 fill / 0 25px stretch !important; color:var(--skcream); font-size:16px; } html.skx #s6 .gres .btn.sec { flex:0 0 128px; border-image:var(--ui6-bsub) 0 50 fill / 0 25px stretch !important; color:#5a301a; font-size:16px; }
   html.skx #s6 .gres .btn.chase { flex:none; height:46px; padding:0 4px; } html.skx #s6 .gres .btn .cnt { display:inline-grid; place-items:center; min-width:20px; height:20px; margin-left:6px; padding:0 5px; border-radius:10px; background:#4a2a1a; color:var(--skcream); font-style:normal; font-size:13px; line-height:1; }
+  /* 11-29 폴리싱 3차 P4: 결과 카드 = 만남과 같은 판(ui6_polaroid_s) · 같은 비율. 폭 300 · 80vw · 화면 높이 - 360 중 작은 것(가운데 정보가 만남보다 길어 30 더 뺌). 기록(뒷면)은 글자가 카드 폭을 따라가고 넘치면 카드 안에서 스크롤 */
+  html.skx #s6 .gres { padding-top:calc(env(safe-area-inset-top) + 60px); }
+  html.skx #s6 .pcard { container-type:inline-size; width:min(300px, 80vw, calc((100dvh - 360px) * 396 / 540)); aspect-ratio:396 / 540; background-image:var(--ui6-polaroid_s); }
+  html.skx #s6 .pph { top:11.1%; height:67.8%; } html.skx #s6 .cap { top:82%; } html.skx #s6 .cap b { font-size:clamp(14px, 7.6cqw, 20px); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx #s6 .cap .gwhy, html.skx #s6 .gcw { font-size:clamp(11px, 4.8cqw, 13px); white-space:nowrap; }
+  html.skx #s6 .gmid { margin-top:16px; gap:10px; }
+  html.skx #s6 .bk { overflow:auto; padding:8px 10px; font-size:clamp(11px, 4.6cqw, 14px); } html.skx #s6 .bk h4 { font-size:clamp(13px, 5.6cqw, 17px); }
+  html.skx #s6 .bk div > :first-child { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx #s6 .bk div > :last-child { flex:none; white-space:nowrap; }
   @media (prefers-reduced-motion: reduce) { html.skx #s6 .gcw .o, html.skx #s6 .gcw .n i, html.skx #s6 .gcw .n em, html.skx #s6 .gx.on, html.skx #s6 .glv b.pop { animation:none; } html.skx #s6 .gcw .o { opacity:0; } }
   /* 공통 판(11-18 B 종이 질감 · 아이보리 #fbf6ec + 짙은 갈색 띠 #5a301a) = G 탐험 흐름 화면(#app.playMode) 위에 뜰 때만. 9칸 = 원본 px 0.45배: 큰 창 128 60 60 → 58 27 27 · 확인 창 48 54 54 → 22 24 24 · 닫기 동그라미 34 */
   html.skx body:has(#app.playMode) .modal { background:none; border-style:solid; border-width:46px 27px 27px; border-image:var(--ui6-pntall) 102 60 60 fill / 46px 27px 27px stretch; /* 11-29 B안: 갈색 띠 58 → 46px */ border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); position:relative; }
@@ -881,9 +902,9 @@
   html.skx #letterOv .letter .ps { border-top-color:#d9bb8b; color:var(--g-ink2); font-size:13px; line-height:1.7; margin-top:10px; padding-top:8px; }
   html.skx #letterOv .nextBtn.wide { height:50px; margin:0; padding:0; border-style:solid !important; border-width:0 25px !important; border-image:var(--ui6-bmain) 0 50 fill / 0 25px stretch !important; border-radius:0 !important; background:none !important; box-shadow:none !important; color:#fff3e2; font:400 16px/1 var(--fsk2); filter:drop-shadow(0 3px 5px rgba(60,32,24,.28)); }
   html.skx #letterOv .nextBtn.wide::before, html.skx #letterOv .nextBtn.wide::after { display:none; }
-  html.skx #hubOv .hubSay { width:66%; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; background:none; border-radius:0; padding:1.6px 2px 0; font:400 15px/1.5 var(--fsk2); word-break:keep-all; color:var(--g-ink); filter:drop-shadow(0 6px 10px rgba(30,16,8,.35)); }
-  html.skx #hubOv .hubSay::after { border-width:9px; border-top-color:#f6e3c4; top:calc(100% + 19px); } /* 꼬리 = 판 아래 테 밖, 할아버지 쪽 */
-  html.skx #hubOv .hubSay .who { position:absolute; left:-12px; top:-46.4px; height:30px; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font:400 15px/1 var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
+  html.skx #hubOv .hubSay { width:52%; border-style:solid; border-width:18px; border-image:var(--ui6-pnconf) 54 fill / 18px stretch; background:none; border-radius:0; padding:1px 2px 0; font:400 14px/1.45 var(--fsk2); /* 11-29: 관리동을 덜 가리게 66 → 52%, 테 24 → 18, 글씨 15 → 14 */ word-break:keep-all; color:var(--g-ink); filter:drop-shadow(0 6px 10px rgba(30,16,8,.35)); }
+  html.skx #hubOv .hubSay::after { border-width:9px; border-top-color:#f6e3c4; top:calc(100% + 13px); } /* 꼬리 = 판 아래 테 밖, 할아버지 쪽 */
+  html.skx #hubOv .hubSay .who { position:absolute; left:-8px; top:-40.4px; height:30px; padding:0 12px 0 4px; border-radius:15px; background:#5a301a; display:flex; align-items:center; gap:6px; font:400 15px/1 var(--fsk2); color:#fff3e2; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   .gpface { display:none; } /* 할아버지 얼굴(ui6_gpface): G 이름표에서만 */
   /* 탐험 탭 G = 세계 지도(11-27, 11-15 구조 A · 배지 A, 시안 prototype/explore-design): 지도 520px 끌기 · 둥근 배지 38(고르면 1.25배 + 테라코타 테) · 잠긴 지역 구름 64×44 · 지역 카드(wcard) */
   #s1.gworld { padding:0 !important; overflow:hidden; touch-action:none; user-select:none; -webkit-user-select:none; }
@@ -917,7 +938,8 @@
   html.skx #hud .ghud .gb { width:40px; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #hud .ghud .gb img { width:24px; height:24px; object-fit:contain; } /* 11-29: 메일 72×54 그림이 찌그러지지 않게 */
   html.skx #hud .ghud .gl, html.skx #hud .ghud .gc { padding:0 12px; gap:5px; border-radius:20px; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); }
-  html.skx .donate.gdon { display:flex; align-items:center; gap:6px; height:40px; box-sizing:border-box; padding:0 16px; border:0; border-image:none; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); } html.skx .donate.gdon img { width:20px; height:20px; } /* 후원 받기 G(11-27 D2) = 위 한 줄 Lv · 코인과 같은 갈색 이름표 + 메일 아이콘, 높이 40 · 탭과 12px(11-14) */
+  html.skx .donate.gdon { display:flex; align-items:center; gap:6px; height:40px; box-sizing:border-box; padding:0 16px; border:0; border-image:none; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); } html.skx .donate.gdon img { width:20px; height:20px; object-fit:contain; } /* 11-29: 메일 72×54가 찌그러지지 않게(위 줄 메일과 같은 그림) */ /* 후원 받기 G(11-27 D2) = 위 한 줄 Lv · 코인과 같은 갈색 이름표 + 메일 아이콘, 높이 40 · 탭과 12px(11-14) */
+  html.skx #hud .ghud .gc { height:36px; align-self:center; } /* 11-29: 타일 버튼은 크림 테 2.3px 안 갈색 몸통이 35.4px라 40px 통갈색 코인이 더 높아 보였음 → 36px, 세로 가운데 */
   html.skx #hud .ghud .gl { padding:0; border:13px solid transparent; border-image:var(--ui6-tile) 34 fill / 13px stretch; border-radius:0; background:none; box-shadow:none; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); } /* 11-29 B안: 눌리는 버튼은 메일 · 가방과 같은 타일 테두리(코인만 알약) */
   html.skx #hud .ghud .gl { cursor:pointer; } html.skx #hud .ghud .gl b, html.skx #hud .ghud .gc b { font-weight:400; color:#fff3e2; }
   html.skx #hud .ghud .gc.big { padding:0 8px; gap:4px; } /* 코인 6자리 이상: 가운데 빈칸 14px을 넘는 만큼 양옆 여백을 줄임 */
@@ -1010,7 +1032,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-B9onEsjc.js"></script>
+  <script type="module" crossorigin src="./assets/index-CJZfdL_M.js"></script>
 </head>
 <body>
 <div id="app">
