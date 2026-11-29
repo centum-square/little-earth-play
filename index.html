@@ -594,6 +594,8 @@
   html.skx #s3 .exui .trail.pola.picked { outline:3px solid var(--accent); outline-offset:1px; border-radius:12px; } html.skx #s3 .exui .trail.pola.pick { outline:2px dashed var(--skcream); outline-offset:-2px; border-radius:12px; } /* 이웃 카드 점선과 붙지 않게 안쪽으로(11-28) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
+  html.skx #s3 .exui .scopeTile.on { transform:translateY(2px); filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 2px #d1704c) drop-shadow(0 0 2px #d1704c); }
+  html.skx #s3 .exui .scopeTile .pr { position:absolute; left:50%; bottom:-12px; transform:translateX(-50%); display:flex; align-items:center; gap:3px; padding:3px 7px; border-radius:10px; background:#5a301a; color:#fff3e2; font:400 12px/1 var(--fsk2); white-space:nowrap; }
   html.skx #s3 .exui .scopeTile i { position:absolute; right:-7px; bottom:-5px; width:24px; height:24px; background:var(--ui6-badge) center/contain no-repeat; color:var(--skcream); font:400 13px/24px var(--fsk2); font-style:normal; text-align:center; }
   /* 만남 사진: 지도 위에 덮음(#s3 안, 지도는 그대로 어둡게) */
   html.skx :is(#s3,#s4) .exmeet { position:absolute; inset:0; z-index:12; display:flex; flex-direction:column; align-items:center; padding:calc(env(safe-area-inset-top) + 92px) 16px calc(env(safe-area-inset-bottom) + var(--g-bottom)); color:var(--skcream); font-family:var(--fsk2); } /* 사진 위 92(시안 E3) */
@@ -682,10 +684,10 @@
   html.skx #s6 .gres .btn.chase { flex:none; height:46px; padding:0 4px; } html.skx #s6 .gres .btn .cnt { display:inline-grid; place-items:center; min-width:20px; height:20px; margin-left:6px; padding:0 5px; border-radius:10px; background:#4a2a1a; color:var(--skcream); font-style:normal; font-size:13px; line-height:1; }
   @media (prefers-reduced-motion: reduce) { html.skx #s6 .gcw .o, html.skx #s6 .gcw .n i, html.skx #s6 .gcw .n em, html.skx #s6 .gx.on, html.skx #s6 .glv b.pop { animation:none; } html.skx #s6 .gcw .o { opacity:0; } }
   /* 공통 판(11-18 B 종이 질감 · 아이보리 #fbf6ec + 짙은 갈색 띠 #5a301a) = G 탐험 흐름 화면(#app.playMode) 위에 뜰 때만. 9칸 = 원본 px 0.45배: 큰 창 128 60 60 → 58 27 27 · 확인 창 48 54 54 → 22 24 24 · 닫기 동그라미 34 */
-  html.skx body:has(#app.playMode) .modal { background:none; border-style:solid; border-width:58px 27px 27px; border-image:var(--ui6-pntall) 128 60 60 fill / 58px 27px 27px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); position:relative; }
-  html.skx body:has(#app.playMode) .modal .mh { position:absolute; left:0; right:0; top:-46px; height:34px; min-height:0; border:0; border-image:none; background:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center; }
+  html.skx body:has(#app.playMode) .modal { background:none; border-style:solid; border-width:46px 27px 27px; border-image:var(--ui6-pntall) 102 60 60 fill / 46px 27px 27px stretch; /* 11-29 B안: 갈색 띠 58 → 46px */ border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); position:relative; }
+  html.skx body:has(#app.playMode) .modal .mh { position:absolute; left:0; right:0; top:-39.5px; height:34px; min-height:0; border:0; border-image:none; background:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center; }
   html.skx body:has(#app.playMode) .modal .mh h2 { font:400 18px/1 var(--fsk2); color:#fff3e2; }
-  html.skx body:has(#app.playMode) .modal .mh .x { position:absolute; right:-14px; top:-2px; width:34px; height:34px; border:0; border-image:none; background:var(--ui6-pnclose) center/contain no-repeat; color:transparent; font-size:0; }
+  html.skx body:has(#app.playMode) .modal .mh .x { position:absolute; right:-14px; top:0; width:34px; height:34px; border:0; border-image:none; background:var(--ui6-pnclose) center/contain no-repeat; color:transparent; font-size:0; }
   html.skx body:has(#app.playMode) .modal .mb { border:0; border-image:none; background:none; padding:4px 0 0; }
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) { background:none; border-style:solid; border-width:24px; border-image:var(--ui6-pnconf) 54 fill / 24px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); font-family:var(--fsk2); padding:0 4px; } /* 확인 창 판 위 테 24px(11-27 위 모서리 고침, 전 15.6 + 안쪽 6) */
   html.skx :is(body:has(#app.playMode) .sheet, .sheet.gprep) p { color:var(--g-ink); font-size:15px; line-height:1.55; }
@@ -782,10 +784,11 @@
   html.skx #sheetBox:has(> .dxw) .guide dl { border-top:1px dashed #e2c79c !important; font:400 13px/1.5 var(--fsk2); } html.skx #sheetBox:has(> .dxw) .guide dt { color:var(--g-ink2); } html.skx #sheetBox:has(> .dxw) .guide dd { color:var(--g-ink); }
   html.skx #sheetBox:has(> .dxw) .fbfix .link { font:400 13px var(--fsk2); color:var(--g-ink2); }
   /* 배낭 G(11-21 A안 가운데 큰 창, 판 = 공용 gwin · 탐험 목표 창도 씀): 탭 화면에서 열어도 탐험 흐름 모달과 같은 큰 창 판(ui6_pntall) + 준비 창 A 종이 칸 + G 아이콘(art.ts withG). 다른 탭 화면 창은 P2 그대로(그 화면 차례 때) */
-  html.skx #modalBox.gwin { background:none; border-style:solid; border-width:58px 27px 27px; border-image:var(--ui6-pntall) 128 60 60 fill / 58px 27px 27px stretch; border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); font-family:var(--fsk2); position:relative; overflow:visible; }
-  html.skx #modalBox.gwin .mh { position:absolute; left:0; right:0; top:-46px; height:34px; min-height:0; border:0; border-image:none; background:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center; }
+  html.skx #modalBox.gwin { background:none; border-style:solid; border-width:46px 27px 27px; border-image:var(--ui6-pntall) 102 60 60 fill / 46px 27px 27px stretch; /* 11-29 B안: 갈색 띠 58 → 46px */ border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); font-family:var(--fsk2); position:relative; overflow:visible; }
+  html.skx #modalBox.gwin .mh { position:absolute; left:0; right:0; top:-39.5px; height:34px; min-height:0; border:0; border-image:none; background:none; margin:0; padding:0; display:flex; justify-content:center; align-items:center; }
   html.skx #modalBox.gwin .mh h2 { font:400 18px/1 var(--fsk2); color:#fff3e2; }
-  html.skx #modalBox.gwin .mh .x { position:absolute; right:-14px; top:-2px; width:34px; height:34px; padding:0; border:0 !important; border-image:none !important; background:var(--ui6-pnclose) center/contain no-repeat !important; color:transparent !important; font-size:0 !important; box-shadow:none !important; }
+  html.skx #modalBox.gwin .mh .x { position:absolute; right:-14px; top:0; width:34px; height:34px; padding:0; border:0 !important; border-image:none !important; background:var(--ui6-pnclose) center/contain no-repeat !important; color:transparent !important; font-size:0 !important; box-shadow:none !important; }
+  /* 11-29: 갈색 띠 46px(실측 창 위에서 2.7~44.7px, 가운데 23.7)에 제목 · X 세로 가운데 맞춤 */
   html.skx #modalBox.gwin .mh .x::before, html.skx #modalBox.gwin .mh .x::after { content:''; position:absolute; left:50%; top:50%; width:14px; height:2.5px; margin:-1.25px 0 0 -7px; border-radius:2px; background:#fff3e2; transform:rotate(45deg); } html.skx #modalBox.gwin .mh .x::after { transform:rotate(-45deg); }
   html.skx #modalBox.gwin .mb { border:0; border-image:none; background:none; margin:0 -6px; padding:2px 6px 6px; } /* 개수 배지(-6px)가 스크롤 영역에 잘리지 않게 6px 여유 */
   html.skx #modalBox.gwin .mb::before, html.skx #modalBox.gwin .mb::after { display:none; }
@@ -912,9 +915,10 @@
   html.skx #hud .ghud .sp { flex:1; min-width:0; }
   html.skx #hud .ghud .gb, html.skx #hud .ghud .gl, html.skx #hud .ghud .gc { position:relative; box-sizing:border-box; flex:none; height:40px; margin:0; padding:0; border:0; display:flex; align-items:center; justify-content:center; }
   html.skx #hud .ghud .gb { width:40px; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); cursor:pointer; }
-  html.skx #hud .ghud .gb img { width:24px; height:24px; }
+  html.skx #hud .ghud .gb img { width:24px; height:24px; object-fit:contain; } /* 11-29: 메일 72×54 그림이 찌그러지지 않게 */
   html.skx #hud .ghud .gl, html.skx #hud .ghud .gc { padding:0 12px; gap:5px; border-radius:20px; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   html.skx .donate.gdon { display:flex; align-items:center; gap:6px; height:40px; box-sizing:border-box; padding:0 16px; border:0; border-image:none; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); } html.skx .donate.gdon img { width:20px; height:20px; } /* 후원 받기 G(11-27 D2) = 위 한 줄 Lv · 코인과 같은 갈색 이름표 + 메일 아이콘, 높이 40 · 탭과 12px(11-14) */
+  html.skx #hud .ghud .gl { padding:0; border:13px solid transparent; border-image:var(--ui6-tile) 34 fill / 13px stretch; border-radius:0; background:none; box-shadow:none; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); } /* 11-29 B안: 눌리는 버튼은 메일 · 가방과 같은 타일 테두리(코인만 알약) */
   html.skx #hud .ghud .gl { cursor:pointer; } html.skx #hud .ghud .gl b, html.skx #hud .ghud .gc b { font-weight:400; color:#fff3e2; }
   html.skx #hud .ghud .gc.big { padding:0 8px; gap:4px; } /* 코인 6자리 이상: 가운데 빈칸 14px을 넘는 만큼 양옆 여백을 줄임 */
   html.skx #hud .ghud .gc .gcoin { width:22px; height:22px; margin-left:-3px; background:var(--ui6-coin) center/contain no-repeat; }
@@ -927,7 +931,9 @@
   html.skx #app.tabMode nav .ico.em { height:auto; font-size:0; line-height:0; display:block; }
   html.skx #app.tabMode nav .ico.em svg { width:33px; height:33px; display:block; } html.skx nav svg .hole { fill:var(--navbar); } html.skx nav button.on svg .hole { fill:var(--navink); }
   /* 탭 창 G(11-21 A안 점선 노트 줄): 상점 gshop · 메일함 gmail · 프로필·설정 gset · Lv glv = 큰 창 gwin + 서재 · 탐험 목표와 같은 점선 #d9bb8b 줄. 아이콘 = 둥근 종이 36 + r29 icons2(gwi_*) 24 · 이름 Jua 15 · 설명 Jua 12 · 누르는 줄 › · 스위치 테라코타 */
-  html.skx #modalBox.gw .mb { padding-top:0; font-family:var(--fsk2); color:var(--g-ink); }
+  html.skx #modalBox.gw .mb { padding-top:14px; font-family:var(--fsk2); color:var(--g-ink); } /* 11-29: 갈색 바 바로 밑에 붙어 답답함 → 14px */
+  html.skx #modalBox.gwin .mb { margin-right:-21px; padding-right:21px; scrollbar-width:thin; scrollbar-color:rgba(90,48,26,.45) transparent; } /* 11-29: 스크롤 칸을 오른쪽 테두리 끝까지(막대가 내용 위에 뜨지 않게) */
+  html.skx #modalBox.gwin .mb::-webkit-scrollbar { width:5px; } html.skx #modalBox.gwin .mb::-webkit-scrollbar-thumb { background:rgba(90,48,26,.45); border-radius:3px; } html.skx #modalBox.gwin .mb::-webkit-scrollbar-track { background:transparent; }
   html.skx #modalBox.gw .card { display:flex; align-items:center; gap:12px; min-height:0; margin:0 !important; padding:12px 2px !important; border:0 !important; border-bottom:1.5px dashed #d9bb8b !important; border-image:none !important; border-radius:0 !important; background:none !important; box-shadow:none !important; opacity:1 !important; color:var(--g-ink); }
   html.skx #modalBox.gw .card:last-child, html.skx #modalBox.gw .card:has(+ p), html.skx #modalBox.gw .card:has(+ .fam) { border-bottom:0 !important; }
   html.skx #modalBox.gw .card .em { width:36px; height:36px; flex:0 0 36px; margin:0 !important; background:var(--ui6-round) center/contain no-repeat; display:flex; align-items:center; justify-content:center; font-size:19px !important; filter:none !important; opacity:1 !important; }
@@ -940,7 +946,7 @@
   html.skx #modalBox.gw .card.mail.read .name { color:var(--g-ink2) !important; }
   html.skx #modalBox.gw .card.tap::after { content:'›'; margin-left:2px; font:400 22px/1 var(--fsk2); color:#b89676; }
   html.skx #modalBox.gw .gco, html.skx .gco { display:inline-block; width:14px; height:14px; vertical-align:-2px; background:var(--ui6-coin) center/contain no-repeat; }
-  html.skx #modalBox.gw .avs3 { display:flex; gap:14px; justify-content:center; margin:2px 0 12px; }
+  html.skx #modalBox.gw .avs3 { display:flex; gap:14px; justify-content:center; margin:0 0 12px; }
   html.skx #modalBox.gw .avs3 .av { padding:0; background:none !important; border:0 !important; box-shadow:none !important; display:flex; flex-direction:column; align-items:center; gap:5px; font:400 13px var(--fsk2) !important; color:var(--g-ink) !important; }
   html.skx #modalBox.gw .avs3 .av b { width:56px; height:56px; border:0 !important; border-radius:50% !important; background:var(--ui6-round) center/contain no-repeat !important; box-shadow:none !important; display:flex; align-items:center; justify-content:center; font-size:26px; color:var(--g-ink2); }
   html.skx #modalBox.gw .avs3 .av.cur b { box-shadow:0 0 0 3px #d1704c !important; }
@@ -953,8 +959,8 @@
   html.skx #modalBox.gw .card .sw.on { background:#d1704c !important; } html.skx #modalBox.gw .card .sw.on i { left:21px; }
   html.skx #modalBox.gw .mb > p.muted { margin-top:14px !important; text-align:center; font:400 13px var(--fsk2) !important; color:var(--g-ink2) !important; }
   html.skx #modalBox.gw .lvl { margin:16px 0 4px !important; padding:0 !important; border:0 !important; background:none !important; font:400 13px var(--fsk2) !important; color:var(--g-ink2) !important; } html.skx #modalBox.gw .lvl b { font-weight:400; color:#c0583a; }
-  html.skx #modalBox.gw .mb > .lvl:first-child { margin-top:6px !important; }
-  html.skx #modalBox.gw .lvx { position:relative; height:24px; margin:6px 0 0 !important; border:0 !important; border-image:none !important; border-radius:12px !important; background:rgba(90,48,26,.12) !important; box-shadow:none !important; overflow:hidden; }
+  html.skx #modalBox.gw .mb > .lvl:first-child { margin-top:0 !important; }
+  html.skx #modalBox.gw .lvx { position:relative; height:24px; margin:0 !important; border:0 !important; border-image:none !important; border-radius:12px !important; background:rgba(90,48,26,.12) !important; box-shadow:none !important; overflow:hidden; }
   html.skx #modalBox.gw .lvx i { position:absolute; left:0; top:0; bottom:0; border-radius:12px !important; background:#d1704c !important; box-shadow:none !important; }
   html.skx #modalBox.gw .lvx span { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font:400 13px var(--fsk2) !important; color:var(--g-ink) !important; text-shadow:0 0 3px #fbf6ec, 0 0 3px #fbf6ec; }
   html.skx #modalBox.gw .lvr { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:0 !important; padding:11px 2px !important; border:0 !important; border-bottom:1.5px dashed #d9bb8b !important; background:none !important; font:400 15px var(--fsk2) !important; color:var(--g-ink) !important; }
@@ -1004,7 +1010,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-DfqV2M2K.js"></script>
+  <script type="module" crossorigin src="./assets/index-B9onEsjc.js"></script>
 </head>
 <body>
 <div id="app">
