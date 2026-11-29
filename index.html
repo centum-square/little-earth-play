@@ -704,6 +704,12 @@
   html.skx #s6 .bk { overflow:auto; padding:8px 10px; font-size:clamp(11px, 4.6cqw, 14px); } html.skx #s6 .bk h4 { font-size:clamp(13px, 5.6cqw, 17px); }
   html.skx #s6 .bk div > :first-child { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx #s6 .bk div > :last-child { flex:none; white-space:nowrap; }
   /* 11-29 P6: 만남 · 결과 사진 · 탐험 준비 장면 · 도감 바탕 = 시간대 그림(pz_bg_t0~3). P5의 색 덮개는 뺌. 도감은 --dxbg(주 활동 시간) */
+  /* 퍼즐 먹이 · 경계 알약 설명(11-29 P7): 알약 아래 말풍선, 꼬리는 알약 가운데(--ax) */
+  .pzTip { position:fixed; z-index:60; max-width:260px; padding:9px 12px 8px; border-radius:12px; background:#fff3e2; color:#5a301a; font:400 14px/1.35 var(--fsk2, inherit); box-shadow:0 4px 12px rgba(40,24,10,.28); pointer-events:none; animation:pzTipIn .15s ease-out; }
+  .pzTip::before { content:''; position:absolute; top:-6px; left:calc(var(--ax, 24px) - 6px); border:6px solid transparent; border-top:0; border-bottom-color:#fff3e2; }
+  .pzTip h4 { margin:0 0 4px; font:inherit; font-size:12px; color:#8a6a52; } .pzTip .r { display:flex; align-items:center; gap:5px; margin-top:3px; } .pzTip .r img { width:20px; height:20px; }
+  .pzTip .r i { font-style:normal; font-size:11px; padding:1px 6px; border-radius:8px; background:rgba(90,48,26,.1); } .pzTip p { margin:1px 0 4px 25px; font-size:12.5px; color:#7a5a44; word-break:keep-all; }
+  @keyframes pzTipIn { from { opacity:0; transform:translateY(-3px); } }
   @media (prefers-reduced-motion: reduce) { html.skx #s6 .gcw .o, html.skx #s6 .gcw .n i, html.skx #s6 .gcw .n em, html.skx #s6 .gx.on, html.skx #s6 .glv b.pop { animation:none; } html.skx #s6 .gcw .o { opacity:0; } }
   /* 공통 판(11-18 B 종이 질감 · 아이보리 #fbf6ec + 짙은 갈색 띠 #5a301a) = G 탐험 흐름 화면(#app.playMode) 위에 뜰 때만. 9칸 = 원본 px 0.45배: 큰 창 128 60 60 → 58 27 27 · 확인 창 48 54 54 → 22 24 24 · 닫기 동그라미 34 */
   html.skx body:has(#app.playMode) .modal { background:none; border-style:solid; border-width:46px 27px 27px; border-image:var(--ui6-pntall) 102 60 60 fill / 46px 27px 27px stretch; /* 11-29 B안: 갈색 띠 58 → 46px */ border-radius:0 !important; box-shadow:none; filter:drop-shadow(0 8px 14px rgba(30,16,8,.35)); color:var(--g-ink); position:relative; }
@@ -1042,7 +1048,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BQncraIZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-VZTZ6ijr.js"></script>
 </head>
 <body>
 <div id="app">
