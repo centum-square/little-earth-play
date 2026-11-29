@@ -150,6 +150,18 @@
    "hero-walk-b1.webp",
    "hero-walk-b2.webp"
   ],
+  "hero_prep": [
+   "hero-prep0.webp",
+   "hero-prep1.webp",
+   "hero-prep2.webp",
+   "hero-prep3.webp"
+  ],
+  "f_hero_prep": [
+   "hero-f-prep0.webp",
+   "hero-f-prep1.webp",
+   "hero-f-prep2.webp",
+   "hero-f-prep3.webp"
+  ],
   "f_hero_right": [
    "hero-f-right.webp"
   ],
@@ -231,6 +243,15 @@
   ],
   "pz_bg": [
    "pz-bg.webp"
+  ],
+  "pz_bg_t0": [
+   "pz-bg-t0.webp"
+  ],
+  "pz_bg_t1": [
+   "pz-bg-t1.webp"
+  ],
+  "pz_bg_t3": [
+   "pz-bg-t3.webp"
   ],
   "pz_cell": [
    "pz-cell-0.webp",
@@ -752,6 +773,15 @@
   "ghud_gear": [
    "ghud-gear.webp"
   ],
+  "gnav_explore": [
+   "gnav-explore.webp"
+  ],
+  "gnav_earth": [
+   "gnav-earth.webp"
+  ],
+  "gnav_dex": [
+   "gnav-dex.webp"
+  ],
   "gwi_coins": [
    "gwi-coins.webp"
   ],
@@ -874,6 +904,9 @@
   ],
   "pzg_leaf_rd": [
    "pzg-leaf-rd.webp"
+  ],
+  "ui6_hubplan_n": [
+   "ui6-hubplan-n.webp"
   ],
   "ui6_hubplan": [
    "ui6-hubplan.webp"
