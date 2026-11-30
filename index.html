@@ -580,8 +580,8 @@
   html.skx #s3 .xm-slot { display:none; } /* 시간대 태그 뺌(11-15, 지도 색이 시간대를 보여 줌) */
   html.skx .xm-end { width:44px; height:44px !important; padding:0 !important; border:0 !important; border-image:none !important; background:var(--ui6-exmap) center/contain no-repeat !important; font-size:0 !important; color:transparent !important; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); top:calc(env(safe-area-inset-top) + 8px); right:10px; }
   html.skx #s3 .exui { font-family:var(--fsk2); } html.skx #s3 .exui .lead { font-family:var(--fsk2); font-weight:400; font-size:16px; color:var(--skcream) !important; text-shadow:0 0 3px #5a301a, 0 0 3px #5a301a, 0 1px 3px #5a301a; }
-  html.skx #s3 .exui .trails .trail.pola { position:relative; flex:1 1 0; min-width:0; height:170px; min-height:0; padding:0; border:0; border-radius:0; background:var(--ui6-polaroid) center/100% 100% no-repeat; box-shadow:none; filter:drop-shadow(0 3px 5px rgba(60,32,24,.28)); color:var(--skink); }
-  html.skx #s3 .exui .trails.n4 .trail.pola { height:137px; } html.skx #s3 .exui .trails.n4 .trail.pola .ht { display:none; } html.skx #s3 .exui .trails.n4 .trail.pola .nm { font-size:11px; }
+  html.skx #s3 .exui .trails .trail.pola { position:relative; flex:0 0 calc((100% - 16px) / 3); min-width:0; height:auto; aspect-ratio:110 / 170; min-height:0; /* 11-30 폴리싱 4차: 2장이어도 3장 때 폭 · 비율 그대로(전엔 남는 폭을 나눠 2장이면 정사각으로 늘어남) */ padding:0; border:0; border-radius:0; background:var(--ui6-polaroid) center/100% 100% no-repeat; box-shadow:none; filter:drop-shadow(0 3px 5px rgba(60,32,24,.28)); color:var(--skink); }
+  html.skx #s3 .exui .trails:has(.trail.pola) { justify-content:center; flex-wrap:nowrap; } html.skx #s3 .exui .trails.n4 .trail.pola { flex-basis:calc((100% - 24px) / 4); height:auto; } html.skx #s3 .exui .trails.n4 .trail.pola .ht { display:none; } html.skx #s3 .exui .trails.n4 .trail.pola .nm { font-size:11px; }
   html.skx #s3 .exui .trail.pola .pph { position:absolute; left:6%; right:6%; top:10%; height:60%; border-radius:2px; background:#6f8a45 center/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; padding-bottom:4px; overflow:hidden; }
   html.skx #s3 .exui .trail.pola .pph .ic { font-size:30px; line-height:1; filter:drop-shadow(0 0 3px #fff8ec) drop-shadow(0 0 2px #fff8ec); }
   html.skx #s3 .exui .trail.pola .pph .ic.an { width:84%; display:flex; justify-content:center; filter:drop-shadow(0 0 3px #fff8ec); } html.skx #s3 .exui .trail.pola .pph .ic.an :is(img) { max-width:100%; height:56px; width:auto; object-fit:contain; } html.skx #s3 .exui .trail.pola .pph .ic.an img.spr:not(.art) { image-rendering:pixelated; }
@@ -599,7 +599,7 @@
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
   html.skx #s3 .exui .scopeTile.on { transform:translateY(2px); filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 2px #d1704c) drop-shadow(0 0 2px #d1704c); }
   html.skx #s3 .exui .scopeTile .pr { position:absolute; left:50%; bottom:-12px; transform:translateX(-50%); display:flex; align-items:center; gap:3px; padding:3px 7px; border-radius:10px; background:#5a301a; color:#fff3e2; font:400 12px/1 var(--fsk2); white-space:nowrap; }
-  html.skx #s3 .exui .scopeTile i { position:absolute; right:-7px; bottom:-5px; width:24px; height:24px; background:var(--ui6-badge) center/contain no-repeat; color:var(--skcream); font:400 13px/24px var(--fsk2); font-style:normal; text-align:center; }
+  html.skx #s3 .exui .scopeTile i { position:absolute; right:-8px; top:-8px; bottom:auto; /* 11-30: 아래 오른쪽(렌즈 위)에서 위 오른쪽 바깥으로, 준비 창 아이템 배지와 같은 자리 */ width:24px; height:24px; background:var(--ui6-badge) center/contain no-repeat; color:var(--skcream); font:400 13px/24px var(--fsk2); font-style:normal; text-align:center; }
   /* 만남 사진: 지도 위에 덮음(#s3 안, 지도는 그대로 어둡게) */
   html.skx :is(#s3,#s4) .exmeet { position:absolute; inset:0; z-index:12; display:flex; flex-direction:column; align-items:center; padding:calc(env(safe-area-inset-top) + 92px) 16px calc(env(safe-area-inset-bottom) + var(--g-bottom)); color:var(--skcream); font-family:var(--fsk2); } /* 사진 위 92(시안 E3) */
   html.skx :is(#s3,#s4) .exmeet .dim { position:absolute; inset:0; background:linear-gradient(rgba(30,18,10,.38), rgba(30,18,10,.38) 45%, rgba(50,28,18,.72)); animation:exDim .35s ease-out both; } @keyframes exDim { from { opacity:0; } }
@@ -640,7 +640,7 @@
   html.skx :is(#s3,#s4) .exmeet .xm-end { position:absolute; z-index:3; }
   /* 11-29 폴리싱 3차 P4 A안: 두 묶음 = 동물(사진 + 먹이 · 경계 10px 아래) / 진행(아이템이 버튼 10px 위), 사이 여백은 남는 만큼. 사진 = 글 칸을 줄인 판(ui6_polaroid_s 396×540), 폭 300 · 80vw · 화면 높이 - 330 중 작은 것. 글자는 카드 폭을 따라감(613에서 이름 잘림). 튜토리얼 첫 만남(.tutm)은 판 그림만 같이 */
   html.skx :is(#s3,#s4) .exmeet .pcard { container-type:inline-size; aspect-ratio:396 / 540; background-image:var(--ui6-polaroid_s); }
-  html.skx #s4 .exmeet.tutm .pcard { width:min(250px, 66vw, calc((100dvh - 440px) * 396 / 540)); }
+  html.skx #s4 .exmeet.tutm .pcard { width:min(300px, 80vw, calc((100dvh - 380px) * 396 / 540)); } /* 11-30: 튜토리얼 첫 만남도 크게(전 - 440 = 613에서 126px → 171px) */
   html.skx :is(#s3,#s4) .exmeet .pph { top:11.1%; height:67.8%; }
   html.skx :is(#s3,#s4) .exmeet .cap { top:82%; } html.skx :is(#s3,#s4) .exmeet .cap b { font-size:clamp(14px, 7.6cqw, 20px); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx :is(#s3,#s4) .exmeet .cap span { font-size:clamp(11px, 4.8cqw, 13px); white-space:nowrap; }
   html.skx :is(#s3,#s4) .exmeet:not(.tutm) { padding-top:calc(env(safe-area-inset-top) + 64px); }
@@ -705,6 +705,7 @@
   html.skx #s6 .bk div > :first-child { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html.skx #s6 .bk div > :last-child { flex:none; white-space:nowrap; }
   /* 11-29 P6: 만남 · 결과 사진 · 탐험 준비 장면 · 도감 바탕 = 시간대 그림(pz_bg_t0~3). P5의 색 덮개는 뺌. 도감은 --dxbg(주 활동 시간) */
   /* 퍼즐 먹이 · 경계 알약 설명(11-29 P7): 알약 아래 말풍선, 꼬리는 알약 가운데(--ax) */
+  html, body { overscroll-behavior:none; } #sheetOv, #sheetBox, #modalBox .mb { overscroll-behavior:contain; } #sheetBox .dxb { overscroll-behavior:none; } /* 11-30 폴리싱 4차: 도감 상세를 아래로 당기면 화면 전체가 고무줄처럼 끌리던 것(iOS) */
   .pzTip { position:fixed; z-index:60; max-width:260px; padding:9px 12px 8px; border-radius:12px; background:#fff3e2; color:#5a301a; font:400 14px/1.35 var(--fsk2, inherit); box-shadow:0 4px 12px rgba(40,24,10,.28); pointer-events:none; animation:pzTipIn .15s ease-out; }
   .pzTip::before { content:''; position:absolute; top:-6px; left:calc(var(--ax, 24px) - 6px); border:6px solid transparent; border-top:0; border-bottom-color:#fff3e2; }
   .pzTip h4 { margin:0 0 4px; font:inherit; font-size:12px; color:#8a6a52; } .pzTip .r { display:flex; align-items:center; gap:5px; margin-top:3px; } .pzTip .r img { width:20px; height:20px; }
@@ -939,6 +940,8 @@
   #s1.gworld .wcard .btn small { font:400 13px/1 var(--fsk2); opacity:.9; }
   #s1.gworld .wcard { padding:16px 18px 18px; border-radius:16px; background:#fbf6ec; box-shadow:0 8px 24px rgba(30,16,8,.35); } /* 지역 카드 판 = C 탭 시트(11-27 사용자, A 큰 창 · B 확인 창 기각) */
   /* 준비 시트 일행 장면 G(11-27, 11-15 구조 C · D1 풀밭 상자): 풀밭(pz_bg) 둥근 상자 + 주인공 서기 96 + 파트너 자리(빈 = 점선 원 + 고르기 · 잠김 = ♥3 · 고름 = 동물 그림 + 이름) */
+  .sheet.gprep .pscene .ptime { position:absolute; right:8px; top:8px; z-index:2; display:flex; align-items:center; gap:4px; height:26px; padding:0 10px 0 6px; border-radius:13px; background:rgba(90,48,26,.82); color:#fff3e2; font:400 13px/1 var(--fsk2); } .sheet.gprep .pscene .ptime img { width:18px !important; height:18px !important; }
+  html.skx .sheet.gprep { max-height:calc(100dvh - 48px); overflow-y:auto; overscroll-behavior:contain; } html.skx .sheet.gprep #goExplore { position:sticky; bottom:0; z-index:3; } /* 11-30: 간식 · 도구를 고를수록 길어져 화면 밖으로 나가던 것 → 안쪽 스크롤, 출발 버튼은 바닥에 붙음 */
   .sheet.gprep .pscene { position:relative; height:118px; margin:10px 0 2px; border-radius:14px; background:#a7a35a center 62%/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; gap:22px; padding-bottom:10px; box-sizing:border-box; box-shadow:inset 0 0 0 2px rgba(90,48,26,.15); overflow:hidden; }
   .sheet.gprep .pscene .phero { height:96px; filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); pointer-events:none; }
   .sheet.gprep .pslot { position:relative; min-width:64px; height:96px; padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:pointer; }
@@ -1048,7 +1051,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-VZTZ6ijr.js"></script>
+  <script type="module" crossorigin src="./assets/index-BxE0ga31.js"></script>
 </head>
 <body>
 <div id="app">
