@@ -1542,7 +1542,8 @@
    "savanna": "isle-nb-savanna.webp",
    "rainforest": "isle-nb-rainforest.webp",
    "wetland": "isle-nb-wetland.webp"
-  }
+  },
+  "arch": "isle-arch.webp"
  },
  "world": {
   "ar": 1.4783,
