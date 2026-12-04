@@ -1543,7 +1543,13 @@
    "rainforest": "isle-nb-rainforest.webp",
    "wetland": "isle-nb-wetland.webp"
   },
-  "arch": "isle-arch.webp"
+  "arch": "isle-arch.webp",
+  "peds": [
+   "isle-ped0.webp",
+   "isle-ped1.webp",
+   "isle-ped2.webp",
+   "isle-ped3.webp"
+  ]
  },
  "world": {
   "ar": 1.4783,
