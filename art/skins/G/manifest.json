@@ -1024,18 +1024,6 @@
     "walk2": "animal-otter-walk2.webp"
    }
   ],
-  "varied_tit": [
-   "animal-varied_tit.webp",
-   0.55,
-   {
-    "sit": "animal-varied_tit-sit.webp",
-    "sleep": "animal-varied_tit-sleep.webp",
-    "pet": "animal-varied_tit-pet.webp",
-    "startle": "animal-varied_tit-startle.webp",
-    "walk1": "animal-varied_tit-walk1.webp",
-    "walk2": "animal-varied_tit-walk2.webp"
-   }
-  ],
   "fire_salamander": [
    "animal-fire_salamander.webp",
    0.66,
@@ -1084,18 +1072,6 @@
     "walk2": "animal-amur_tiger-walk2.webp"
    }
   ],
-  "black_woodpecker": [
-   "animal-black_woodpecker.webp",
-   0.76,
-   {
-    "sit": "animal-black_woodpecker-sit.webp",
-    "sleep": "animal-black_woodpecker-sleep.webp",
-    "pet": "animal-black_woodpecker-pet.webp",
-    "startle": "animal-black_woodpecker-startle.webp",
-    "walk1": "animal-black_woodpecker-walk1.webp",
-    "walk2": "animal-black_woodpecker-walk2.webp"
-   }
-  ],
   "blue_tit": [
    "animal-blue_tit.webp",
    0.55,
@@ -1132,6 +1108,18 @@
     "walk2": "animal-chipmunk-walk2.webp"
    }
   ],
+  "common_wombat": [
+   "animal-common_wombat.webp",
+   0.9,
+   {
+    "sit": "animal-common_wombat-sit.webp",
+    "sleep": "animal-common_wombat-sleep.webp",
+    "pet": "animal-common_wombat-pet.webp",
+    "startle": "animal-common_wombat-startle.webp",
+    "walk1": "animal-common_wombat-walk1.webp",
+    "walk2": "animal-common_wombat-walk2.webp"
+   }
+  ],
   "eagle_owl": [
    "animal-eagle_owl.webp",
    0.9,
@@ -1142,6 +1130,18 @@
     "startle": "animal-eagle_owl-startle.webp",
     "walk1": "animal-eagle_owl-walk1.webp",
     "walk2": "animal-eagle_owl-walk2.webp"
+   }
+  ],
+  "euro_badger": [
+   "animal-euro_badger.webp",
+   0.9,
+   {
+    "sit": "animal-euro_badger-sit.webp",
+    "sleep": "animal-euro_badger-sleep.webp",
+    "pet": "animal-euro_badger-pet.webp",
+    "startle": "animal-euro_badger-startle.webp",
+    "walk1": "animal-euro_badger-walk1.webp",
+    "walk2": "animal-euro_badger-walk2.webp"
    }
   ],
   "euro_rabbit": [
@@ -1166,18 +1166,6 @@
     "startle": "animal-european_hare-startle.webp",
     "walk1": "animal-european_hare-walk1.webp",
     "walk2": "animal-european_hare-walk2.webp"
-   }
-  ],
-  "fire_bellied_toad": [
-   "animal-fire_bellied_toad.webp",
-   0.55,
-   {
-    "sit": "animal-fire_bellied_toad-sit.webp",
-    "sleep": "animal-fire_bellied_toad-sleep.webp",
-    "pet": "animal-fire_bellied_toad-pet.webp",
-    "startle": "animal-fire_bellied_toad-startle.webp",
-    "walk1": "animal-fire_bellied_toad-walk1.webp",
-    "walk2": "animal-fire_bellied_toad-walk2.webp"
    }
   ],
   "fish_owl": [
@@ -1228,18 +1216,6 @@
     "walk2": "animal-gray_wolf-walk2.webp"
    }
   ],
-  "green_pigeon": [
-   "animal-green_pigeon.webp",
-   0.76,
-   {
-    "sit": "animal-green_pigeon-sit.webp",
-    "sleep": "animal-green_pigeon-sleep.webp",
-    "pet": "animal-green_pigeon-pet.webp",
-    "startle": "animal-green_pigeon-startle.webp",
-    "walk1": "animal-green_pigeon-walk1.webp",
-    "walk2": "animal-green_pigeon-walk2.webp"
-   }
-  ],
   "hummingbird": [
    "animal-hummingbird.webp",
    0.55,
@@ -1250,6 +1226,18 @@
     "startle": "animal-hummingbird-startle.webp",
     "walk1": "animal-hummingbird-walk1.webp",
     "walk2": "animal-hummingbird-walk2.webp"
+   }
+  ],
+  "kakapo": [
+   "animal-kakapo.webp",
+   0.76,
+   {
+    "sit": "animal-kakapo-sit.webp",
+    "sleep": "animal-kakapo-sleep.webp",
+    "pet": "animal-kakapo-pet.webp",
+    "startle": "animal-kakapo-startle.webp",
+    "walk1": "animal-kakapo-walk1.webp",
+    "walk2": "animal-kakapo-walk2.webp"
    }
   ],
   "kingfisher": [
@@ -1300,18 +1288,6 @@
     "walk2": "animal-leopard_cat-walk2.webp"
    }
   ],
-  "long_eared_owl": [
-   "animal-long_eared_owl.webp",
-   0.76,
-   {
-    "sit": "animal-long_eared_owl-sit.webp",
-    "sleep": "animal-long_eared_owl-sleep.webp",
-    "pet": "animal-long_eared_owl-pet.webp",
-    "startle": "animal-long_eared_owl-startle.webp",
-    "walk1": "animal-long_eared_owl-walk1.webp",
-    "walk2": "animal-long_eared_owl-walk2.webp"
-   }
-  ],
   "long_tailed_tit": [
    "animal-long_tailed_tit.webp",
    0.55,
@@ -1334,18 +1310,6 @@
     "startle": "animal-lynx-startle.webp",
     "walk1": "animal-lynx-walk1.webp",
     "walk2": "animal-lynx-walk2.webp"
-   }
-  ],
-  "marsh_tit": [
-   "animal-marsh_tit.webp",
-   0.55,
-   {
-    "sit": "animal-marsh_tit-sit.webp",
-    "sleep": "animal-marsh_tit-sleep.webp",
-    "pet": "animal-marsh_tit-pet.webp",
-    "startle": "animal-marsh_tit-startle.webp",
-    "walk1": "animal-marsh_tit-walk1.webp",
-    "walk2": "animal-marsh_tit-walk2.webp"
    }
   ],
   "marsican_bear": [
@@ -1382,6 +1346,18 @@
     "startle": "animal-nuthatch-startle.webp",
     "walk1": "animal-nuthatch-walk1.webp",
     "walk2": "animal-nuthatch-walk2.webp"
+   }
+  ],
+  "pudu": [
+   "animal-pudu.webp",
+   0.76,
+   {
+    "sit": "animal-pudu-sit.webp",
+    "sleep": "animal-pudu-sleep.webp",
+    "pet": "animal-pudu-pet.webp",
+    "startle": "animal-pudu-startle.webp",
+    "walk1": "animal-pudu-walk1.webp",
+    "walk2": "animal-pudu-walk2.webp"
    }
   ],
   "quokka": [
@@ -1444,6 +1420,18 @@
     "walk2": "animal-roe_deer-walk2.webp"
    }
   ],
+  "short_beaked_echidna": [
+   "animal-short_beaked_echidna.webp",
+   0.76,
+   {
+    "sit": "animal-short_beaked_echidna-sit.webp",
+    "sleep": "animal-short_beaked_echidna-sleep.webp",
+    "pet": "animal-short_beaked_echidna-pet.webp",
+    "startle": "animal-short_beaked_echidna-startle.webp",
+    "walk1": "animal-short_beaked_echidna-walk1.webp",
+    "walk2": "animal-short_beaked_echidna-walk2.webp"
+   }
+  ],
   "star_nosed_mole": [
    "animal-star_nosed_mole.webp",
    0.66,
@@ -1454,6 +1442,18 @@
     "startle": "animal-star_nosed_mole-startle.webp",
     "walk1": "animal-star_nosed_mole-walk1.webp",
     "walk2": "animal-star_nosed_mole-walk2.webp"
+   }
+  ],
+  "tasmanian_devil": [
+   "animal-tasmanian_devil.webp",
+   0.76,
+   {
+    "sit": "animal-tasmanian_devil-sit.webp",
+    "sleep": "animal-tasmanian_devil-sleep.webp",
+    "pet": "animal-tasmanian_devil-pet.webp",
+    "startle": "animal-tasmanian_devil-startle.webp",
+    "walk1": "animal-tasmanian_devil-walk1.webp",
+    "walk2": "animal-tasmanian_devil-walk2.webp"
    }
   ],
   "tree_frog": [
