@@ -338,6 +338,9 @@
   "pzi_car": [
    "pzi-car.webp"
   ],
+  "pzi_wallaby": [
+   "pzi-wallaby.webp"
+  ],
   "pzi_acorn": [
    "pzi-acorn.webp"
   ],
@@ -853,6 +856,9 @@
   ],
   "gwi_heart": [
    "gwi-heart.webp"
+  ],
+  "isle_heart": [
+   "isle-heart.webp"
   ],
   "gwi_heart_empty": [
    "gwi-heart-empty.webp"
@@ -1526,7 +1532,7 @@
    "isle-p14.webp"
   ],
   "walk": "isle-walk.png",
-  "sea": "#7da6ce",
+  "sea": "#608eb9",
   "w": 1536,
   "h": 1024,
   "clouds": [
