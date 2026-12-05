@@ -448,7 +448,7 @@
   .xm-bang { position:absolute; z-index:5003; font:900 18px/1 var(--px14); color:#2b1d16; background:#fff; border:3px solid #2b1d16; padding:3px 7px 2px; transform:translate(-50%,-100%) scale(0); transform-origin:50% 100%; pointer-events:none; }
   .xm-bang.pop { animation:xmBang .3s steps(3) forwards; } @keyframes xmBang { to { transform:translate(-50%,-100%) scale(1); } }
   #s3 .xm-slot { position:absolute; z-index:9; top:calc(env(safe-area-inset-top) + 10px); left:0; right:0; display:flex; justify-content:center; pointer-events:none; }
-  #s3 .exui { position:absolute; z-index:1; left:0; right:0; top:min(calc(var(--mapH) - 44px), calc(100% - 328px - env(safe-area-inset-bottom))); /* 12-05: 지도를 그린 뒤 화면 높이가 줄어도(사파리 툴바) 카드 · 망원경이 안 잘리게 최소 높이 */ bottom:0; padding:50px 14px calc(env(safe-area-inset-bottom) + 6px); display:flex; flex-direction:column; color:#f3ead2; background:linear-gradient(to bottom, rgba(14,26,15,0), rgba(14,26,15,.6) 52px, rgba(14,26,15,.82) 120px); pointer-events:none; } #s3 .exui > * { pointer-events:auto; } #s3 .exui:empty { background:none; } /* 숲 입구에서 걸어 들어올 땐(칸이 빔) 어둑한 띠 없이 숲 전체 */ /* 숲이 비치는 어둑한 띠 */
+  #s3 .exui { position:absolute; z-index:1; left:0; right:0; top:min(calc(var(--mapH) - 44px), calc(100% - max(328px, 162px + (100vw - 44px) * 17 / 33) - env(safe-area-inset-bottom))); /* 12-05: 지도를 그린 뒤 화면 높이가 줄어도(사파리 툴바) 카드 · 망원경이 안 잘리게 최소 높이. 12-06: 폴라로이드 카드가 폭 비례(110:170)라 넓은 폰(402)에선 328로 모자라 망원경 가격이 잘림 → 고정 칸(위 여백 50 · 안내 20 · 사이 10×2 · 망원경 54 · 가격 12 · 아래 6 = 162) + 카드 높이 */ bottom:0; padding:50px 14px calc(env(safe-area-inset-bottom) + 6px); display:flex; flex-direction:column; color:#f3ead2; background:linear-gradient(to bottom, rgba(14,26,15,0), rgba(14,26,15,.6) 52px, rgba(14,26,15,.82) 120px); pointer-events:none; } #s3 .exui > * { pointer-events:auto; } #s3 .exui:empty { background:none; } /* 숲 입구에서 걸어 들어올 땐(칸이 빔) 어둑한 띠 없이 숲 전체 */ /* 숲이 비치는 어둑한 띠 */
   #s3 .exui :is(.lead, .clue, .muted) { text-shadow:0 1px 2px rgba(0,0,0,.6); }
   #s3 .exui .fork { min-height:0; flex:1; justify-content:flex-start; gap:10px; padding-bottom:0; }
   #s3 .exui .walk { height:auto; flex:1; justify-content:center; gap:10px; padding-bottom:20px; }
@@ -1057,7 +1057,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-CPTTBCUk.js"></script>
+  <script type="module" crossorigin src="./assets/index-DZFKsAuI.js"></script>
 </head>
 <body>
 <div id="app">
