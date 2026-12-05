@@ -597,7 +597,7 @@
   /* 11-29 폴리싱 3차 P4 흔적 카드 A: 사진 칸 = 지도 조각 대신 옅은 풀밭 종이(가운데 밝게) + 흔적 가운데. 지도 조각은 덜 그려진 곳이 잘려 들어갔음. 사진 칸을 글 자리만큼 줄여 드러나던 판의 회색 칸 아래쪽(56~71%)은 판 종이색으로 덮음 */
   html.skx #s3 .exui .trail.pola::before { content:''; position:absolute; left:6%; right:6%; top:60%; height:12%; background:#fae6c5; }
   html.skx #s3 .exui .trail.pola .pph { background:radial-gradient(ellipse at 50% 55%, rgba(255,249,236,.92) 0 32%, rgba(255,249,236,.62) 75%), url(art/skins/G/g-grass.webp) center/140px !important; box-shadow:inset 0 0 0 1px rgba(90,48,26,.12); align-items:center; padding-bottom:0; }
-  html.skx #s3 .exui .trail.pola.picked { outline:3px solid var(--accent); outline-offset:1px; border-radius:12px; } html.skx #s3 .exui .trail.pola.pick :is(.pph, .nm, .ht, .pbs) { z-index:1; } html.skx #s3 .exui .trail.pola.pick::after { content:''; position:absolute; inset:0; background:#fbe0b4; -webkit-mask:var(--ui6-polaroid) center/100% 100% no-repeat; mask:var(--ui6-polaroid) center/100% 100% no-repeat; mix-blend-mode:multiply; pointer-events:none; } /* 🔭 고르는 중(4차 #22, 11-30 1 호박): 점선 대신 폴라로이드 종이 틀만 호박색(곱하기라 종이 결 유지, 사진 · 글은 그대로) */
+  html.skx #s3 .exui .trail.pola.picked { filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 3px 5px rgba(60,32,24,.3)); transform:none; } /* 12-06 C안: 사각 테 대신 폴라로이드 외곽선 따라 노을 테(망원경 고르는 중과 같은 방식) */ html.skx #s3 .exui .trail.pola.pick :is(.pph, .nm, .ht, .pbs) { z-index:1; } html.skx #s3 .exui .trail.pola.pick::after { content:''; position:absolute; inset:0; background:#fbe0b4; -webkit-mask:var(--ui6-polaroid) center/100% 100% no-repeat; mask:var(--ui6-polaroid) center/100% 100% no-repeat; mix-blend-mode:multiply; pointer-events:none; } /* 🔭 고르는 중(4차 #22, 11-30 1 호박): 점선 대신 폴라로이드 종이 틀만 호박색(곱하기라 종이 결 유지, 사진 · 글은 그대로) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
   html.skx #s3 .exui .scopeTile.on { transform:translateY(2px); filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 2px #d1704c) drop-shadow(0 0 2px #d1704c); }
@@ -665,7 +665,7 @@
   html.skx #s6 .gres .gsub { margin:-4px 0 0; font-size:15px; color:var(--skcream); opacity:.85; text-align:center; word-break:keep-all; }
   /* 갈래 끝 흔적 표지 = 둥근 종이 배지 + 흔적 그림, 위아래로 살짝 들썩(r21 .mk) · "!" = 같은 배지에 테라코타 글자 */
   html.skx .xm-mk { position:absolute; left:0; top:0; transform:translate(-50%,-50%); background:var(--ui6-round) center/contain no-repeat; display:grid; place-items:center; line-height:1; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); animation:xmMkBob 1.8s ease-in-out infinite; z-index:2; }
-  html.skx .xm-mk img { width:62% !important; height:62% !important; } html.skx .xm-mk.picked { outline:3px solid var(--accent); outline-offset:-2px; border-radius:50%; }
+  html.skx .xm-mk img { width:62% !important; height:62% !important; } html.skx .xm-mk.picked { filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 0 1.5px #d1704c); } /* 12-06 C안 */
   @keyframes xmMkBob { 50% { transform:translate(-50%, calc(-50% - 3px)); } }
   html.skx .xm-bang { width:30px; height:30px; padding:0; border:0; background:var(--ui6-round) center/contain no-repeat; color:var(--accent); font:400 19px/30px var(--fsk2); text-align:center; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); }
   html.skx .xm-bang.pop { animation:xmBangG .4s cubic-bezier(.3,1.7,.5,1) forwards; } @keyframes xmBangG { to { transform:translate(-50%,-100%) scale(1); } }
@@ -931,6 +931,7 @@
   #s1.gworld .wlay { position:absolute; left:0; top:0; will-change:transform; }
   #s1.gworld .wmap { display:block; width:100%; height:100%; pointer-events:none; -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); }
   #s1.gworld .wpin { position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; padding:0; border:0; background:var(--ui6-wround) center/contain no-repeat; display:grid; place-items:center; filter:drop-shadow(0 2px 3px rgba(60,32,24,.3)); cursor:pointer; transition:transform .15s; }
+  #s1.gworld .wview.night :is(.wlock img, .wlock::after, .wpin) { filter:brightness(.72) saturate(.85) drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-06 밤 지도: 낮 그림인 구름 · 배지가 튀지 않게 */
   #s1.gworld .wpin img { max-width:22px; max-height:21px; pointer-events:none; }
   #s1.gworld .wpin.on { transform:scale(1.25); } #s1.gworld .wpin.on::after { content:''; position:absolute; inset:-6px; border-radius:50%; border:3px solid #d1704c; box-shadow:0 0 0 2px #fff6ea; }
   #s1.gworld .wlock { position:absolute; width:64px; height:44px; margin:-22px 0 0 -32px; padding:0; border:0; background:none; cursor:pointer; }
@@ -1057,7 +1058,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-DZFKsAuI.js"></script>
+  <script type="module" crossorigin src="./assets/index-BisFq294.js"></script>
 </head>
 <body>
 <div id="app">

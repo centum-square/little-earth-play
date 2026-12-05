@@ -978,6 +978,9 @@
   ],
   "f_cut_plane": [
    "f-cut-plane.webp"
+  ],
+  "wmap_n": [
+   "w-map-n.webp"
   ]
  },
  "weights": {
@@ -1604,7 +1607,8 @@
     0.735,
     0.376
    ]
-  }
+  },
+  "seaN": "#1d285a"
  },
  "cuts": {
   "intro-1-1": "cut-intro-1-1.webp",
