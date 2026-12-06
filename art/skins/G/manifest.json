@@ -929,11 +929,17 @@
   "ui6_gpface": [
    "ui6-gpface.webp"
   ],
+  "ui6_hubhome": [
+   "ui6-hubhome.webp"
+  ],
   "ui6_hublock": [
    "ui6-hublock.webp"
   ],
   "wmap": [
    "w-map.webp"
+  ],
+  "wmap_n": [
+   "w-map-n.webp"
   ],
   "wico_alpine": [
    "w-ico-alpine.webp"
@@ -978,9 +984,6 @@
   ],
   "f_cut_plane": [
    "f-cut-plane.webp"
-  ],
-  "wmap_n": [
-   "w-map-n.webp"
   ]
  },
  "weights": {
@@ -1541,9 +1544,28 @@
    "isle-p14.webp"
   ],
   "walk": "isle-walk.png",
-  "sea": "#608eb9",
+  "sea": "#7292b4",
   "w": 1536,
   "h": 1024,
+  "groundN": "isle-ground-n.webp",
+  "seaN": "#1f2e60",
+  "propsN": [
+   "isle-pn0.webp",
+   "isle-pn1.webp",
+   "isle-pn2.webp",
+   "isle-pn3.webp",
+   "isle-pn4.webp",
+   "isle-pn5.webp",
+   "isle-pn6.webp",
+   "isle-pn7.webp",
+   "isle-pn8.webp",
+   "isle-pn9.webp",
+   "isle-pn10.webp",
+   "isle-pn11.webp",
+   "isle-pn12.webp",
+   "isle-pn13.webp",
+   "isle-pn14.webp"
+  ],
   "clouds": [
    "isle-cl0.webp",
    "isle-cl1.webp",
