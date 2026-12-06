@@ -1586,7 +1586,8 @@
    "isle-ped1.webp",
    "isle-ped2.webp",
    "isle-ped3.webp"
-  ]
+  ],
+  "hubGlow": "isle-hubglow.webp"
  },
  "world": {
   "ar": 1.4783,
