@@ -1651,5 +1651,128 @@
   "intro-4-1-f": "cut-intro-4-1-f.webp",
   "intro-4-2-f": "cut-intro-4-2-f.webp"
  },
- "font": "Jua"
+ "font": "Jua",
+ "night": {
+  "ground": {
+   "grass": "g-grass-n.webp",
+   "path": "g-path-n.webp",
+   "flower": "g-flower-n.webp",
+   "water": "g-water-n.webp"
+  },
+  "sprites": {
+   "tree": [
+    "tree-0-n.webp",
+    "tree-1-n.webp",
+    "tree-2-n.webp"
+   ],
+   "pine": [
+    "pine-0-n.webp"
+   ],
+   "rock": [
+    "rock-0-n.webp"
+   ],
+   "small": [
+    "small-0-n.webp",
+    "small-1-n.webp"
+   ],
+   "bush": [
+    "bush-0-n.webp",
+    "bush-1-n.webp",
+    "bush-2-n.webp"
+   ],
+   "stump": [
+    "stump-0-n.webp",
+    "stump-1-n.webp"
+   ],
+   "tuft": [
+    "tuft-0-n.webp",
+    "tuft-1-n.webp"
+   ],
+   "flower": [
+    "flower-0-n.webp"
+   ],
+   "pebble": [
+    "pebble-0-n.webp"
+   ],
+   "misc": [
+    "misc-0-n.webp"
+   ],
+   "reed": [
+    "reed-0-n.webp"
+   ],
+   "meetbush": [
+    "meetbush-0-n.webp",
+    "meetbush-1-n.webp",
+    "meetbush-2-n.webp"
+   ],
+   "hide_waterside": [
+    "z-hide-waterside-0-n.webp"
+   ],
+   "hide_old_trees": [
+    "z-hide-old-trees-0-n.webp"
+   ],
+   "hidebase_old_trees": [
+    "z-hidebase-old-trees-n.webp"
+   ],
+   "hideleaf_old_trees": [
+    "z-hideleaf-old-trees-n.webp"
+   ],
+   "hide_thicket": [
+    "z-hide-thicket-0-n.webp"
+   ],
+   "hide_meadow": [
+    "z-hide-meadow-0-n.webp"
+   ],
+   "hide_rocks": [
+    "z-hide-rocks-0-n.webp"
+   ],
+   "hidebase_rocks": [
+    "z-hidebase-rocks-n.webp"
+   ],
+   "hideleaf_rocks": [
+    "z-hideleaf-rocks-n.webp"
+   ],
+   "hide_deep_forest": [
+    "z-hide-deep-forest-0-n.webp"
+   ],
+   "hidebase_deep_forest": [
+    "z-hidebase-deep-forest-n.webp"
+   ],
+   "hideleaf_deep_forest": [
+    "z-hideleaf-deep-forest-n.webp"
+   ],
+   "hide_bamboo": [
+    "z-hide-bamboo-0-n.webp"
+   ],
+   "bamboo": [
+    "z-bamboo-0-n.webp",
+    "z-bamboo-1-n.webp"
+   ],
+   "oldtree": [
+    "z-oldtree-0-n.webp",
+    "z-oldtree-1-n.webp"
+   ],
+   "spruce": [
+    "z-spruce-0-n.webp"
+   ],
+   "boulder": [
+    "z-boulder-0-n.webp"
+   ],
+   "lily": [
+    "z-lily-0-n.webp"
+   ],
+   "stone": [
+    "z-stone-0-n.webp"
+   ],
+   "sasa": [
+    "z-sasa-0-n.webp"
+   ],
+   "pond": [
+    "g-pond-0-n.webp",
+    "g-pond-1-n.webp",
+    "g-pond-2-n.webp",
+    "g-pond-3-n.webp"
+   ]
+  }
+ }
 }
