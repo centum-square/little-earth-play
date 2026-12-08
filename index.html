@@ -440,7 +440,6 @@
   .xm-eye { position:absolute; z-index:2; border-radius:50%; background:#fff6d8; box-shadow:0 0 2px #fff6d8; opacity:0; pointer-events:none; }
   .xm-fleck { position:absolute; z-index:4; border-radius:0 100% 0 100%; background:#c9b63e; border:.6px solid #6b5418; opacity:0; pointer-events:none; }
   .xm-ashadow { position:absolute; z-index:1; border-radius:50%; background:rgba(10,25,12,.38); transform:translate(-50%,-50%); opacity:0; transition:opacity .2s; }
-  .xm-front { transition:opacity .25s; } .xm-front.xm-thru { opacity:.45; transition-duration:.08s; } /* 주인공이 뒤에 들어가 많이 가리는 앞 나무만 반투명(exmap.ts thru, 12-07) */
   .xm-hero { position:absolute; left:0; top:0; image-rendering:pixelated; background-repeat:no-repeat; will-change:transform; z-index:3; }
   .xm-tint { position:absolute; inset:0; pointer-events:none; mix-blend-mode:normal; transition:background-color .6s, opacity .6s; z-index:5000; }
   .xm-glow { position:absolute; inset:0; pointer-events:none; mix-blend-mode:screen; transition:opacity .6s; z-index:5000; }
@@ -978,6 +977,7 @@
   html.skx #hud .ghud .gc.big { padding:0 8px; gap:4px; } /* 코인 6자리 이상: 가운데 빈칸 14px을 넘는 만큼 양옆 여백을 줄임 */
   html.skx #hud .ghud .gc.cap { cursor:pointer; animation:gcCap 2.4s ease-in-out infinite; } /* 12-04 코인 상한: 누르면 동상 세우기. 금빛 테가 숨쉬듯 */
   @keyframes gcCap { 0%, 100% { box-shadow:0 0 0 2px #e8b64a, 0 2px 4px rgba(30,16,8,.3); } 50% { box-shadow:0 0 0 2px #ffe08a, 0 0 12px 3px rgba(255,214,120,.75); } }
+  html.skx #hud .ghud .gc.bump { z-index:1; animation:gcBump .3s ease-out; transform-origin:50% 50%; } html.skx #hud .ghud .gc.bump b { display:inline-block; animation:gcNum .3s ease-out; } @keyframes gcBump { 50% { transform:scale(1.1); } } @keyframes gcNum { 50% { transform:scale(1.12); } } /* 12-08 사용자: 코인 받을 때 숫자만 커져(1.25) 알약 밖으로 나가고 오른쪽으로 치우쳐 보였음 → 알약째 가운데 기준 1.1(양옆 버튼 틈 5px 안) + 숫자 1.12, 숫자는 합쳐 약 1.23배 */
   html.skx #hud .ghud .gc .gcoin { width:22px; height:22px; margin-left:-3px; background:var(--ui6-coin) center/contain no-repeat; }
   html.skx #hud .ghud .dot { position:absolute; top:1px; right:1px; width:10px; height:10px; border-radius:50%; background:#d1704c; border:2px solid #fff3e2; box-sizing:border-box; }
   html.skx #hud .ghud .gb:active, html.skx #hud .ghud .gl:active { transform:translateY(1px); }
@@ -1068,7 +1068,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BvYednGF.js"></script>
+  <script type="module" crossorigin src="./assets/index-XdNJsxtb.js"></script>
 </head>
 <body>
 <div id="app">
