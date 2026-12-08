@@ -193,6 +193,9 @@
   "ui6_quest": [
    "ui6-quest.webp"
   ],
+  "gwi_quest": [
+   "gwi-quest.webp"
+  ],
   "ui6_coin": [
    "ui6-coin.webp"
   ],
@@ -730,6 +733,27 @@
   ],
   "dxi_act_crepuscular": [
    "dxi-act-crepuscular.webp"
+  ],
+  "dxi_cube_scat": [
+   "dxi-cube-scat.webp"
+  ],
+  "dxi_chews": [
+   "dxi-chews.webp"
+  ],
+  "dxi_bowl": [
+   "dxi-bowl.webp"
+  ],
+  "dxi_ant_dig": [
+   "dxi-ant-dig.webp"
+  ],
+  "dxi_torn_log": [
+   "dxi-torn-log.webp"
+  ],
+  "dxi_spoil_heap": [
+   "dxi-spoil-heap.webp"
+  ],
+  "dxi_fence_hair": [
+   "dxi-fence-hair.webp"
   ],
   "ghud_mail": [
    "ghud-mail.webp"

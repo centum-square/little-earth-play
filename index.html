@@ -937,7 +937,8 @@
   #s1.gworld .wlay { position:absolute; left:0; top:0; will-change:transform; }
   #s1.gworld .wmap { display:block; width:100%; height:100%; pointer-events:none; -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); }
   #s1.gworld .wpin { position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; padding:0; border:0; background:var(--ui6-wround) center/contain no-repeat; display:grid; place-items:center; filter:drop-shadow(0 2px 3px rgba(60,32,24,.3)); cursor:pointer; transition:transform .15s; }
-  #s1.gworld .wview.night :is(.wlock img, .wlock::after, .wpin) { filter:brightness(.72) saturate(.85) drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-06 밤 지도: 낮 그림인 구름 · 배지가 튀지 않게 */
+  #s1.gworld .wview.night .wlock img { filter:brightness(.72) saturate(.85) drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-06 밤 지도: 낮 그림인 구름이 튀지 않게 */
+  #s1.gworld .wview.night .wpin { filter:drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-08 사용자 A안: 지역 버튼은 누르는 UI라 밤에도 낮 색(카드 · 탭 · 자물쇠 배지처럼), 그림자만 밤 색 */
   #s1.gworld .wpin img { max-width:22px; max-height:21px; pointer-events:none; }
   #s1.gworld .wpin.on { transform:scale(1.25); } #s1.gworld .wpin.on::after { content:''; position:absolute; inset:-6px; border-radius:50%; border:3px solid #d1704c; box-shadow:0 0 0 2px #fff6ea; }
   #s1.gworld .wlock { position:absolute; width:64px; height:44px; margin:-22px 0 0 -32px; padding:0; border:0; background:none; cursor:pointer; }
@@ -1067,7 +1068,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BP07vege.js"></script>
+  <script type="module" crossorigin src="./assets/index-BvYednGF.js"></script>
 </head>
 <body>
 <div id="app">
