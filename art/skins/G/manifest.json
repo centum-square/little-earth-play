@@ -3,7 +3,7 @@
  "name": "종이",
  "base": "P2",
  "pixel": false,
- "cell": 64,
+ "cell": 128,
  "ground": {
   "grass": "g-grass.webp",
   "path": "g-path.webp",
@@ -11,51 +11,6 @@
   "flower": "g-flower.webp"
  },
  "sprites": {
-  "tree": [
-   "tree-0.webp",
-   "tree-1.webp",
-   "tree-2.webp"
-  ],
-  "pine": [
-   "pine-0.webp"
-  ],
-  "rock": [
-   "rock-0.webp"
-  ],
-  "small": [
-   "small-0.webp",
-   "small-1.webp"
-  ],
-  "bush": [
-   "bush-0.webp",
-   "bush-1.webp",
-   "bush-2.webp"
-  ],
-  "stump": [
-   "stump-0.webp",
-   "stump-1.webp"
-  ],
-  "tuft": [
-   "tuft-0.webp",
-   "tuft-1.webp"
-  ],
-  "flower": [
-   "flower-0.webp"
-  ],
-  "pebble": [
-   "pebble-0.webp"
-  ],
-  "misc": [
-   "misc-0.webp"
-  ],
-  "reed": [
-   "reed-0.webp"
-  ],
-  "meetbush": [
-   "meetbush-0.webp",
-   "meetbush-1.webp",
-   "meetbush-2.webp"
-  ],
   "hide_waterside": [
    "z-hide-waterside-0.webp"
   ],
@@ -154,13 +109,19 @@
    "hero-prep0.webp",
    "hero-prep1.webp",
    "hero-prep2.webp",
-   "hero-prep3.webp"
+   "hero-prep3.webp",
+   "hero-prep4.webp",
+   "hero-prep5.webp",
+   "hero-prep6.webp"
   ],
   "f_hero_prep": [
    "hero-f-prep0.webp",
    "hero-f-prep1.webp",
    "hero-f-prep2.webp",
-   "hero-f-prep3.webp"
+   "hero-f-prep3.webp",
+   "hero-f-prep4.webp",
+   "hero-f-prep5.webp",
+   "hero-f-prep6.webp"
   ],
   "f_hero_right": [
    "hero-f-right.webp"
@@ -225,6 +186,12 @@
   ],
   "ui6_round": [
    "ui6-round.webp"
+  ],
+  "ui6_roundt": [
+   "ui6-roundt.webp"
+  ],
+  "ui6_quest": [
+   "ui6-quest.webp"
   ],
   "ui6_coin": [
    "ui6-coin.webp"
@@ -935,6 +902,53 @@
   "ui6_hublock": [
    "ui6-hublock.webp"
   ],
+  "tree": [
+   "tree-0.webp",
+   "tree-1.webp",
+   "tree-2.webp"
+  ],
+  "pine": [
+   "pine-0.webp",
+   "pine-1.webp"
+  ],
+  "rock": [
+   "rock-0.webp",
+   "rock-1.webp"
+  ],
+  "small": [
+   "small-0.webp",
+   "small-1.webp"
+  ],
+  "bush": [
+   "bush-0.webp",
+   "bush-1.webp",
+   "bush-2.webp"
+  ],
+  "stump": [
+   "stump-0.webp",
+   "stump-1.webp"
+  ],
+  "tuft": [
+   "tuft-0.webp",
+   "tuft-1.webp"
+  ],
+  "flower": [
+   "flower-0.webp"
+  ],
+  "pebble": [
+   "pebble-0.webp"
+  ],
+  "misc": [
+   "misc-0.webp"
+  ],
+  "reed": [
+   "reed-0.webp"
+  ],
+  "meetbush": [
+   "meetbush-0.webp",
+   "meetbush-1.webp",
+   "meetbush-2.webp"
+  ],
   "wmap": [
    "w-map.webp"
   ],
@@ -1566,6 +1580,7 @@
    "isle-pn13.webp",
    "isle-pn14.webp"
   ],
+  "hubGlow": "isle-hubglow.webp",
   "clouds": [
    "isle-cl0.webp",
    "isle-cl1.webp",
@@ -1586,8 +1601,7 @@
    "isle-ped1.webp",
    "isle-ped2.webp",
    "isle-ped3.webp"
-  ],
-  "hubGlow": "isle-hubglow.webp"
+  ]
  },
  "world": {
   "ar": 1.4783,
@@ -1661,51 +1675,6 @@
    "water": "g-water-n.webp"
   },
   "sprites": {
-   "tree": [
-    "tree-0-n.webp",
-    "tree-1-n.webp",
-    "tree-2-n.webp"
-   ],
-   "pine": [
-    "pine-0-n.webp"
-   ],
-   "rock": [
-    "rock-0-n.webp"
-   ],
-   "small": [
-    "small-0-n.webp",
-    "small-1-n.webp"
-   ],
-   "bush": [
-    "bush-0-n.webp",
-    "bush-1-n.webp",
-    "bush-2-n.webp"
-   ],
-   "stump": [
-    "stump-0-n.webp",
-    "stump-1-n.webp"
-   ],
-   "tuft": [
-    "tuft-0-n.webp",
-    "tuft-1-n.webp"
-   ],
-   "flower": [
-    "flower-0-n.webp"
-   ],
-   "pebble": [
-    "pebble-0-n.webp"
-   ],
-   "misc": [
-    "misc-0-n.webp"
-   ],
-   "reed": [
-    "reed-0-n.webp"
-   ],
-   "meetbush": [
-    "meetbush-0-n.webp",
-    "meetbush-1-n.webp",
-    "meetbush-2-n.webp"
-   ],
    "hide_waterside": [
     "z-hide-waterside-0-n.webp"
    ],
@@ -1773,6 +1742,53 @@
     "g-pond-1-n.webp",
     "g-pond-2-n.webp",
     "g-pond-3-n.webp"
+   ],
+   "tree": [
+    "tree-0-n.webp",
+    "tree-1-n.webp",
+    "tree-2-n.webp"
+   ],
+   "pine": [
+    "pine-0-n.webp",
+    "pine-1-n.webp"
+   ],
+   "rock": [
+    "rock-0-n.webp",
+    "rock-1-n.webp"
+   ],
+   "small": [
+    "small-0-n.webp",
+    "small-1-n.webp"
+   ],
+   "bush": [
+    "bush-0-n.webp",
+    "bush-1-n.webp",
+    "bush-2-n.webp"
+   ],
+   "stump": [
+    "stump-0-n.webp",
+    "stump-1-n.webp"
+   ],
+   "tuft": [
+    "tuft-0-n.webp",
+    "tuft-1-n.webp"
+   ],
+   "flower": [
+    "flower-0-n.webp"
+   ],
+   "pebble": [
+    "pebble-0-n.webp"
+   ],
+   "misc": [
+    "misc-0-n.webp"
+   ],
+   "reed": [
+    "reed-0-n.webp"
+   ],
+   "meetbush": [
+    "meetbush-0-n.webp",
+    "meetbush-1-n.webp",
+    "meetbush-2-n.webp"
    ]
   }
  }
