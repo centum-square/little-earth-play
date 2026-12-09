@@ -1041,7 +1041,9 @@
     "pet": "animal-red_fox-pet.webp",
     "startle": "animal-red_fox-startle.webp",
     "walk1": "animal-red_fox-walk1.webp",
-    "walk2": "animal-red_fox-walk2.webp"
+    "walk2": "animal-red_fox-walk2.webp",
+    "act1": "animal-red_fox-act1.webp",
+    "act2": "animal-red_fox-act2.webp"
    }
   ],
   "black_bear": [
@@ -1161,12 +1163,14 @@
     "pet": "animal-chipmunk-pet.webp",
     "startle": "animal-chipmunk-startle.webp",
     "walk1": "animal-chipmunk-walk1.webp",
-    "walk2": "animal-chipmunk-walk2.webp"
+    "walk2": "animal-chipmunk-walk2.webp",
+    "act1": "animal-chipmunk-act1.webp",
+    "act2": "animal-chipmunk-act2.webp"
    }
   ],
   "common_wombat": [
    "animal-common_wombat.webp",
-   0.9,
+   0.76,
    {
     "sit": "animal-common_wombat-sit.webp",
     "sleep": "animal-common_wombat-sleep.webp",
@@ -1449,7 +1453,9 @@
     "pet": "animal-red_panda-pet.webp",
     "startle": "animal-red_panda-startle.webp",
     "walk1": "animal-red_panda-walk1.webp",
-    "walk2": "animal-red_panda-walk2.webp"
+    "walk2": "animal-red_panda-walk2.webp",
+    "act1": "animal-red_panda-act1.webp",
+    "act2": "animal-red_panda-act2.webp"
    }
   ],
   "red_squirrel": [
