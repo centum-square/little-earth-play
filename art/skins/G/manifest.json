@@ -1042,8 +1042,7 @@
     "startle": "animal-red_fox-startle.webp",
     "walk1": "animal-red_fox-walk1.webp",
     "walk2": "animal-red_fox-walk2.webp",
-    "act1": "animal-red_fox-act1.webp",
-    "act2": "animal-red_fox-act2.webp"
+    "act1": "animal-red_fox-act1.webp"
    }
   ],
   "black_bear": [
@@ -1055,7 +1054,9 @@
     "pet": "animal-black_bear-pet.webp",
     "startle": "animal-black_bear-startle.webp",
     "walk1": "animal-black_bear-walk1.webp",
-    "walk2": "animal-black_bear-walk2.webp"
+    "walk2": "animal-black_bear-walk2.webp",
+    "act1": "animal-black_bear-act1.webp",
+    "act2": "animal-black_bear-act2.webp"
    }
   ],
   "euro_hedgehog": [
@@ -1067,7 +1068,8 @@
     "pet": "animal-euro_hedgehog-pet.webp",
     "startle": "animal-euro_hedgehog-startle.webp",
     "walk1": "animal-euro_hedgehog-walk1.webp",
-    "walk2": "animal-euro_hedgehog-walk2.webp"
+    "walk2": "animal-euro_hedgehog-walk2.webp",
+    "act1": "animal-euro_hedgehog-act1.webp"
    }
   ],
   "otter": [
@@ -1079,7 +1081,9 @@
     "pet": "animal-otter-pet.webp",
     "startle": "animal-otter-startle.webp",
     "walk1": "animal-otter-walk1.webp",
-    "walk2": "animal-otter-walk2.webp"
+    "walk2": "animal-otter-walk2.webp",
+    "act1": "animal-otter-act1.webp",
+    "act2": "animal-otter-act2.webp"
    }
   ],
   "fire_salamander": [
@@ -1103,7 +1107,8 @@
     "pet": "animal-raccoon_dog-pet.webp",
     "startle": "animal-raccoon_dog-startle.webp",
     "walk1": "animal-raccoon_dog-walk1.webp",
-    "walk2": "animal-raccoon_dog-walk2.webp"
+    "walk2": "animal-raccoon_dog-walk2.webp",
+    "act1": "animal-raccoon_dog-act1.webp"
    }
   ],
   "amur_leopard": [
@@ -1115,7 +1120,9 @@
     "pet": "animal-amur_leopard-pet.webp",
     "startle": "animal-amur_leopard-startle.webp",
     "walk1": "animal-amur_leopard-walk1.webp",
-    "walk2": "animal-amur_leopard-walk2.webp"
+    "walk2": "animal-amur_leopard-walk2.webp",
+    "act1": "animal-amur_leopard-act1.webp",
+    "act2": "animal-amur_leopard-act2.webp"
    }
   ],
   "amur_tiger": [
@@ -1127,7 +1134,9 @@
     "pet": "animal-amur_tiger-pet.webp",
     "startle": "animal-amur_tiger-startle.webp",
     "walk1": "animal-amur_tiger-walk1.webp",
-    "walk2": "animal-amur_tiger-walk2.webp"
+    "walk2": "animal-amur_tiger-walk2.webp",
+    "act1": "animal-amur_tiger-act1.webp",
+    "act2": "animal-amur_tiger-act2.webp"
    }
   ],
   "blue_tit": [
@@ -1139,7 +1148,8 @@
     "pet": "animal-blue_tit-pet.webp",
     "startle": "animal-blue_tit-startle.webp",
     "walk1": "animal-blue_tit-walk1.webp",
-    "walk2": "animal-blue_tit-walk2.webp"
+    "walk2": "animal-blue_tit-walk2.webp",
+    "act1": "animal-blue_tit-act1.webp"
    }
   ],
   "brown_kiwi": [
@@ -1151,7 +1161,9 @@
     "pet": "animal-brown_kiwi-pet.webp",
     "startle": "animal-brown_kiwi-startle.webp",
     "walk1": "animal-brown_kiwi-walk1.webp",
-    "walk2": "animal-brown_kiwi-walk2.webp"
+    "walk2": "animal-brown_kiwi-walk2.webp",
+    "act1": "animal-brown_kiwi-act1.webp",
+    "act2": "animal-brown_kiwi-act2.webp"
    }
   ],
   "chipmunk": [
@@ -1164,8 +1176,7 @@
     "startle": "animal-chipmunk-startle.webp",
     "walk1": "animal-chipmunk-walk1.webp",
     "walk2": "animal-chipmunk-walk2.webp",
-    "act1": "animal-chipmunk-act1.webp",
-    "act2": "animal-chipmunk-act2.webp"
+    "act1": "animal-chipmunk-act1.webp"
    }
   ],
   "common_wombat": [
@@ -1177,7 +1188,8 @@
     "pet": "animal-common_wombat-pet.webp",
     "startle": "animal-common_wombat-startle.webp",
     "walk1": "animal-common_wombat-walk1.webp",
-    "walk2": "animal-common_wombat-walk2.webp"
+    "walk2": "animal-common_wombat-walk2.webp",
+    "act1": "animal-common_wombat-act1.webp"
    }
   ],
   "eagle_owl": [
@@ -1189,7 +1201,9 @@
     "pet": "animal-eagle_owl-pet.webp",
     "startle": "animal-eagle_owl-startle.webp",
     "walk1": "animal-eagle_owl-walk1.webp",
-    "walk2": "animal-eagle_owl-walk2.webp"
+    "walk2": "animal-eagle_owl-walk2.webp",
+    "act1": "animal-eagle_owl-act1.webp",
+    "act2": "animal-eagle_owl-act2.webp"
    }
   ],
   "euro_badger": [
@@ -1201,7 +1215,8 @@
     "pet": "animal-euro_badger-pet.webp",
     "startle": "animal-euro_badger-startle.webp",
     "walk1": "animal-euro_badger-walk1.webp",
-    "walk2": "animal-euro_badger-walk2.webp"
+    "walk2": "animal-euro_badger-walk2.webp",
+    "act1": "animal-euro_badger-act1.webp"
    }
   ],
   "euro_rabbit": [
@@ -1213,7 +1228,8 @@
     "pet": "animal-euro_rabbit-pet.webp",
     "startle": "animal-euro_rabbit-startle.webp",
     "walk1": "animal-euro_rabbit-walk1.webp",
-    "walk2": "animal-euro_rabbit-walk2.webp"
+    "walk2": "animal-euro_rabbit-walk2.webp",
+    "act1": "animal-euro_rabbit-act1.webp"
    }
   ],
   "european_hare": [
@@ -1225,7 +1241,8 @@
     "pet": "animal-european_hare-pet.webp",
     "startle": "animal-european_hare-startle.webp",
     "walk1": "animal-european_hare-walk1.webp",
-    "walk2": "animal-european_hare-walk2.webp"
+    "walk2": "animal-european_hare-walk2.webp",
+    "act1": "animal-european_hare-act1.webp"
    }
   ],
   "fish_owl": [
@@ -1237,7 +1254,9 @@
     "pet": "animal-fish_owl-pet.webp",
     "startle": "animal-fish_owl-startle.webp",
     "walk1": "animal-fish_owl-walk1.webp",
-    "walk2": "animal-fish_owl-walk2.webp"
+    "walk2": "animal-fish_owl-walk2.webp",
+    "act1": "animal-fish_owl-act1.webp",
+    "act2": "animal-fish_owl-act2.webp"
    }
   ],
   "flying_squirrel": [
@@ -1249,7 +1268,8 @@
     "pet": "animal-flying_squirrel-pet.webp",
     "startle": "animal-flying_squirrel-startle.webp",
     "walk1": "animal-flying_squirrel-walk1.webp",
-    "walk2": "animal-flying_squirrel-walk2.webp"
+    "walk2": "animal-flying_squirrel-walk2.webp",
+    "act1": "animal-flying_squirrel-act1.webp"
    }
   ],
   "giant_panda": [
@@ -1261,7 +1281,9 @@
     "pet": "animal-giant_panda-pet.webp",
     "startle": "animal-giant_panda-startle.webp",
     "walk1": "animal-giant_panda-walk1.webp",
-    "walk2": "animal-giant_panda-walk2.webp"
+    "walk2": "animal-giant_panda-walk2.webp",
+    "act1": "animal-giant_panda-act1.webp",
+    "act2": "animal-giant_panda-act2.webp"
    }
   ],
   "gray_wolf": [
@@ -1273,7 +1295,9 @@
     "pet": "animal-gray_wolf-pet.webp",
     "startle": "animal-gray_wolf-startle.webp",
     "walk1": "animal-gray_wolf-walk1.webp",
-    "walk2": "animal-gray_wolf-walk2.webp"
+    "walk2": "animal-gray_wolf-walk2.webp",
+    "act1": "animal-gray_wolf-act1.webp",
+    "act2": "animal-gray_wolf-act2.webp"
    }
   ],
   "hummingbird": [
@@ -1285,7 +1309,8 @@
     "pet": "animal-hummingbird-pet.webp",
     "startle": "animal-hummingbird-startle.webp",
     "walk1": "animal-hummingbird-walk1.webp",
-    "walk2": "animal-hummingbird-walk2.webp"
+    "walk2": "animal-hummingbird-walk2.webp",
+    "act1": "animal-hummingbird-act1.webp"
    }
   ],
   "kakapo": [
@@ -1297,7 +1322,9 @@
     "pet": "animal-kakapo-pet.webp",
     "startle": "animal-kakapo-startle.webp",
     "walk1": "animal-kakapo-walk1.webp",
-    "walk2": "animal-kakapo-walk2.webp"
+    "walk2": "animal-kakapo-walk2.webp",
+    "act1": "animal-kakapo-act1.webp",
+    "act2": "animal-kakapo-act2.webp"
    }
   ],
   "kingfisher": [
@@ -1309,7 +1336,8 @@
     "pet": "animal-kingfisher-pet.webp",
     "startle": "animal-kingfisher-startle.webp",
     "walk1": "animal-kingfisher-walk1.webp",
-    "walk2": "animal-kingfisher-walk2.webp"
+    "walk2": "animal-kingfisher-walk2.webp",
+    "act1": "animal-kingfisher-act1.webp"
    }
   ],
   "koala": [
@@ -1321,7 +1349,8 @@
     "pet": "animal-koala-pet.webp",
     "startle": "animal-koala-startle.webp",
     "walk1": "animal-koala-walk1.webp",
-    "walk2": "animal-koala-walk2.webp"
+    "walk2": "animal-koala-walk2.webp",
+    "act1": "animal-koala-act1.webp"
    }
   ],
   "least_weasel": [
@@ -1333,7 +1362,8 @@
     "pet": "animal-least_weasel-pet.webp",
     "startle": "animal-least_weasel-startle.webp",
     "walk1": "animal-least_weasel-walk1.webp",
-    "walk2": "animal-least_weasel-walk2.webp"
+    "walk2": "animal-least_weasel-walk2.webp",
+    "act1": "animal-least_weasel-act1.webp"
    }
   ],
   "leopard_cat": [
@@ -1345,7 +1375,8 @@
     "pet": "animal-leopard_cat-pet.webp",
     "startle": "animal-leopard_cat-startle.webp",
     "walk1": "animal-leopard_cat-walk1.webp",
-    "walk2": "animal-leopard_cat-walk2.webp"
+    "walk2": "animal-leopard_cat-walk2.webp",
+    "act1": "animal-leopard_cat-act1.webp"
    }
   ],
   "long_tailed_tit": [
@@ -1357,7 +1388,8 @@
     "pet": "animal-long_tailed_tit-pet.webp",
     "startle": "animal-long_tailed_tit-startle.webp",
     "walk1": "animal-long_tailed_tit-walk1.webp",
-    "walk2": "animal-long_tailed_tit-walk2.webp"
+    "walk2": "animal-long_tailed_tit-walk2.webp",
+    "act1": "animal-long_tailed_tit-act1.webp"
    }
   ],
   "lynx": [
@@ -1369,7 +1401,9 @@
     "pet": "animal-lynx-pet.webp",
     "startle": "animal-lynx-startle.webp",
     "walk1": "animal-lynx-walk1.webp",
-    "walk2": "animal-lynx-walk2.webp"
+    "walk2": "animal-lynx-walk2.webp",
+    "act1": "animal-lynx-act1.webp",
+    "act2": "animal-lynx-act2.webp"
    }
   ],
   "marsican_bear": [
@@ -1381,7 +1415,9 @@
     "pet": "animal-marsican_bear-pet.webp",
     "startle": "animal-marsican_bear-startle.webp",
     "walk1": "animal-marsican_bear-walk1.webp",
-    "walk2": "animal-marsican_bear-walk2.webp"
+    "walk2": "animal-marsican_bear-walk2.webp",
+    "act1": "animal-marsican_bear-act1.webp",
+    "act2": "animal-marsican_bear-act2.webp"
    }
   ],
   "marten": [
@@ -1393,7 +1429,8 @@
     "pet": "animal-marten-pet.webp",
     "startle": "animal-marten-startle.webp",
     "walk1": "animal-marten-walk1.webp",
-    "walk2": "animal-marten-walk2.webp"
+    "walk2": "animal-marten-walk2.webp",
+    "act1": "animal-marten-act1.webp"
    }
   ],
   "nuthatch": [
@@ -1405,7 +1442,8 @@
     "pet": "animal-nuthatch-pet.webp",
     "startle": "animal-nuthatch-startle.webp",
     "walk1": "animal-nuthatch-walk1.webp",
-    "walk2": "animal-nuthatch-walk2.webp"
+    "walk2": "animal-nuthatch-walk2.webp",
+    "act1": "animal-nuthatch-act1.webp"
    }
   ],
   "pudu": [
@@ -1417,7 +1455,8 @@
     "pet": "animal-pudu-pet.webp",
     "startle": "animal-pudu-startle.webp",
     "walk1": "animal-pudu-walk1.webp",
-    "walk2": "animal-pudu-walk2.webp"
+    "walk2": "animal-pudu-walk2.webp",
+    "act1": "animal-pudu-act1.webp"
    }
   ],
   "quokka": [
@@ -1429,7 +1468,8 @@
     "pet": "animal-quokka-pet.webp",
     "startle": "animal-quokka-startle.webp",
     "walk1": "animal-quokka-walk1.webp",
-    "walk2": "animal-quokka-walk2.webp"
+    "walk2": "animal-quokka-walk2.webp",
+    "act1": "animal-quokka-act1.webp"
    }
   ],
   "red_deer": [
@@ -1441,7 +1481,8 @@
     "pet": "animal-red_deer-pet.webp",
     "startle": "animal-red_deer-startle.webp",
     "walk1": "animal-red_deer-walk1.webp",
-    "walk2": "animal-red_deer-walk2.webp"
+    "walk2": "animal-red_deer-walk2.webp",
+    "act1": "animal-red_deer-act1.webp"
    }
   ],
   "red_panda": [
@@ -1467,7 +1508,8 @@
     "pet": "animal-red_squirrel-pet.webp",
     "startle": "animal-red_squirrel-startle.webp",
     "walk1": "animal-red_squirrel-walk1.webp",
-    "walk2": "animal-red_squirrel-walk2.webp"
+    "walk2": "animal-red_squirrel-walk2.webp",
+    "act1": "animal-red_squirrel-act1.webp"
    }
   ],
   "roe_deer": [
@@ -1479,7 +1521,8 @@
     "pet": "animal-roe_deer-pet.webp",
     "startle": "animal-roe_deer-startle.webp",
     "walk1": "animal-roe_deer-walk1.webp",
-    "walk2": "animal-roe_deer-walk2.webp"
+    "walk2": "animal-roe_deer-walk2.webp",
+    "act1": "animal-roe_deer-act1.webp"
    }
   ],
   "short_beaked_echidna": [
@@ -1491,7 +1534,8 @@
     "pet": "animal-short_beaked_echidna-pet.webp",
     "startle": "animal-short_beaked_echidna-startle.webp",
     "walk1": "animal-short_beaked_echidna-walk1.webp",
-    "walk2": "animal-short_beaked_echidna-walk2.webp"
+    "walk2": "animal-short_beaked_echidna-walk2.webp",
+    "act1": "animal-short_beaked_echidna-act1.webp"
    }
   ],
   "star_nosed_mole": [
@@ -1503,7 +1547,8 @@
     "pet": "animal-star_nosed_mole-pet.webp",
     "startle": "animal-star_nosed_mole-startle.webp",
     "walk1": "animal-star_nosed_mole-walk1.webp",
-    "walk2": "animal-star_nosed_mole-walk2.webp"
+    "walk2": "animal-star_nosed_mole-walk2.webp",
+    "act1": "animal-star_nosed_mole-act1.webp"
    }
   ],
   "tasmanian_devil": [
@@ -1515,7 +1560,9 @@
     "pet": "animal-tasmanian_devil-pet.webp",
     "startle": "animal-tasmanian_devil-startle.webp",
     "walk1": "animal-tasmanian_devil-walk1.webp",
-    "walk2": "animal-tasmanian_devil-walk2.webp"
+    "walk2": "animal-tasmanian_devil-walk2.webp",
+    "act1": "animal-tasmanian_devil-act1.webp",
+    "act2": "animal-tasmanian_devil-act2.webp"
    }
   ],
   "tree_frog": [
@@ -1527,7 +1574,8 @@
     "pet": "animal-tree_frog-pet.webp",
     "startle": "animal-tree_frog-startle.webp",
     "walk1": "animal-tree_frog-walk1.webp",
-    "walk2": "animal-tree_frog-walk2.webp"
+    "walk2": "animal-tree_frog-walk2.webp",
+    "act1": "animal-tree_frog-act1.webp"
    }
   ],
   "volcano_rabbit": [
@@ -1539,7 +1587,9 @@
     "pet": "animal-volcano_rabbit-pet.webp",
     "startle": "animal-volcano_rabbit-startle.webp",
     "walk1": "animal-volcano_rabbit-walk1.webp",
-    "walk2": "animal-volcano_rabbit-walk2.webp"
+    "walk2": "animal-volcano_rabbit-walk2.webp",
+    "act1": "animal-volcano_rabbit-act1.webp",
+    "act2": "animal-volcano_rabbit-act2.webp"
    }
   ],
   "water_deer": [
@@ -1551,7 +1601,8 @@
     "pet": "animal-water_deer-pet.webp",
     "startle": "animal-water_deer-startle.webp",
     "walk1": "animal-water_deer-walk1.webp",
-    "walk2": "animal-water_deer-walk2.webp"
+    "walk2": "animal-water_deer-walk2.webp",
+    "act1": "animal-water_deer-act1.webp"
    }
   ],
   "woodpecker": [
@@ -1563,7 +1614,8 @@
     "pet": "animal-woodpecker-pet.webp",
     "startle": "animal-woodpecker-startle.webp",
     "walk1": "animal-woodpecker-walk1.webp",
-    "walk2": "animal-woodpecker-walk2.webp"
+    "walk2": "animal-woodpecker-walk2.webp",
+    "act1": "animal-woodpecker-act1.webp"
    }
   ]
  },
