@@ -62,7 +62,12 @@
    "z-spruce-0.webp"
   ],
   "boulder": [
-   "z-boulder-0.webp"
+   "z-boulder-0.webp",
+   "z-boulder-1.webp",
+   "z-boulder-2.webp",
+   "z-boulder-3.webp",
+   "z-boulder-4.webp",
+   "z-boulder-5.webp"
   ],
   "lily": [
    "z-lily-0.webp"
@@ -937,7 +942,8 @@
   ],
   "rock": [
    "rock-0.webp",
-   "rock-1.webp"
+   "rock-1.webp",
+   "rock-2.webp"
   ],
   "small": [
    "small-0.webp",
@@ -1208,7 +1214,7 @@
   ],
   "euro_badger": [
    "animal-euro_badger.webp",
-   0.9,
+   0.76,
    {
     "sit": "animal-euro_badger-sit.webp",
     "sleep": "animal-euro_badger-sleep.webp",
@@ -1800,16 +1806,6 @@
     "z-bamboo-0-n.webp",
     "z-bamboo-1-n.webp"
    ],
-   "oldtree": [
-    "z-oldtree-0-n.webp",
-    "z-oldtree-1-n.webp"
-   ],
-   "spruce": [
-    "z-spruce-0-n.webp"
-   ],
-   "boulder": [
-    "z-boulder-0-n.webp"
-   ],
    "lily": [
     "z-lily-0-n.webp"
    ],
@@ -1825,6 +1821,14 @@
     "g-pond-2-n.webp",
     "g-pond-3-n.webp"
    ],
+   "reed": [
+    "reed-0-n.webp"
+   ],
+   "meetbush": [
+    "meetbush-0-n.webp",
+    "meetbush-1-n.webp",
+    "meetbush-2-n.webp"
+   ],
    "tree": [
     "tree-0-n.webp",
     "tree-1-n.webp",
@@ -1834,18 +1838,34 @@
     "pine-0-n.webp",
     "pine-1-n.webp"
    ],
+   "oldtree": [
+    "z-oldtree-0-n.webp",
+    "z-oldtree-1-n.webp"
+   ],
+   "spruce": [
+    "z-spruce-0-n.webp"
+   ],
+   "boulder": [
+    "z-boulder-0-n.webp",
+    "z-boulder-1-n.webp",
+    "z-boulder-2-n.webp",
+    "z-boulder-3-n.webp",
+    "z-boulder-4-n.webp",
+    "z-boulder-5-n.webp"
+   ],
    "rock": [
     "rock-0-n.webp",
-    "rock-1-n.webp"
-   ],
-   "small": [
-    "small-0-n.webp",
-    "small-1-n.webp"
+    "rock-1-n.webp",
+    "rock-2-n.webp"
    ],
    "bush": [
     "bush-0-n.webp",
     "bush-1-n.webp",
     "bush-2-n.webp"
+   ],
+   "small": [
+    "small-0-n.webp",
+    "small-1-n.webp"
    ],
    "stump": [
     "stump-0-n.webp",
@@ -1863,14 +1883,6 @@
    ],
    "misc": [
     "misc-0-n.webp"
-   ],
-   "reed": [
-    "reed-0-n.webp"
-   ],
-   "meetbush": [
-    "meetbush-0-n.webp",
-    "meetbush-1-n.webp",
-    "meetbush-2-n.webp"
    ]
   }
  }
