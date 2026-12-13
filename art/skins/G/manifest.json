@@ -52,7 +52,10 @@
   ],
   "bamboo": [
    "z-bamboo-0.webp",
-   "z-bamboo-1.webp"
+   "z-bamboo-1.webp",
+   "z-bamboo-2.webp",
+   "z-bamboo-3.webp",
+   "z-bamboo-4.webp"
   ],
   "oldtree": [
    "z-oldtree-0.webp",
@@ -76,7 +79,10 @@
    "z-stone-0.webp"
   ],
   "sasa": [
-   "z-sasa-0.webp"
+   "z-sasa-0.webp",
+   "z-sasa-1.webp",
+   "z-sasa-2.webp",
+   "z-sasa-3.webp"
   ],
   "lotus": [],
   "foam": [],
@@ -972,7 +978,10 @@
    "misc-0.webp"
   ],
   "reed": [
-   "reed-0.webp"
+   "reed-0.webp",
+   "reed-1.webp",
+   "reed-2.webp",
+   "reed-3.webp"
   ],
   "meetbush": [
    "meetbush-0.webp",
@@ -1802,27 +1811,11 @@
    "hide_bamboo": [
     "z-hide-bamboo-0-n.webp"
    ],
-   "bamboo": [
-    "z-bamboo-0-n.webp",
-    "z-bamboo-1-n.webp"
-   ],
    "lily": [
     "z-lily-0-n.webp"
    ],
    "stone": [
     "z-stone-0-n.webp"
-   ],
-   "sasa": [
-    "z-sasa-0-n.webp"
-   ],
-   "pond": [
-    "g-pond-0-n.webp",
-    "g-pond-1-n.webp",
-    "g-pond-2-n.webp",
-    "g-pond-3-n.webp"
-   ],
-   "reed": [
-    "reed-0-n.webp"
    ],
    "meetbush": [
     "meetbush-0-n.webp",
@@ -1883,6 +1876,31 @@
    ],
    "misc": [
     "misc-0-n.webp"
+   ],
+   "bamboo": [
+    "z-bamboo-0-n.webp",
+    "z-bamboo-1-n.webp",
+    "z-bamboo-2-n.webp",
+    "z-bamboo-3-n.webp",
+    "z-bamboo-4-n.webp"
+   ],
+   "sasa": [
+    "z-sasa-0-n.webp",
+    "z-sasa-1-n.webp",
+    "z-sasa-2-n.webp",
+    "z-sasa-3-n.webp"
+   ],
+   "pond": [
+    "g-pond-0-n.webp",
+    "g-pond-1-n.webp",
+    "g-pond-2-n.webp",
+    "g-pond-3-n.webp"
+   ],
+   "reed": [
+    "reed-0-n.webp",
+    "reed-1-n.webp",
+    "reed-2-n.webp",
+    "reed-3-n.webp"
    ]
   }
  }
