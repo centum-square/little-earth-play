@@ -59,7 +59,8 @@
   ],
   "oldtree": [
    "z-oldtree-0.webp",
-   "z-oldtree-1.webp"
+   "z-oldtree-1.webp",
+   "z-oldtree-2.webp"
   ],
   "spruce": [
    "z-spruce-0.webp"
@@ -985,8 +986,7 @@
   ],
   "meetbush": [
    "meetbush-0.webp",
-   "meetbush-1.webp",
-   "meetbush-2.webp"
+   "meetbush-1.webp"
   ],
   "wmap": [
    "w-map.webp"
@@ -1772,55 +1772,11 @@
    "water": "g-water-n.webp"
   },
   "sprites": {
-   "hide_waterside": [
-    "z-hide-waterside-0-n.webp"
-   ],
-   "hide_old_trees": [
-    "z-hide-old-trees-0-n.webp"
-   ],
-   "hidebase_old_trees": [
-    "z-hidebase-old-trees-n.webp"
-   ],
-   "hideleaf_old_trees": [
-    "z-hideleaf-old-trees-n.webp"
-   ],
-   "hide_thicket": [
-    "z-hide-thicket-0-n.webp"
-   ],
-   "hide_meadow": [
-    "z-hide-meadow-0-n.webp"
-   ],
-   "hide_rocks": [
-    "z-hide-rocks-0-n.webp"
-   ],
-   "hidebase_rocks": [
-    "z-hidebase-rocks-n.webp"
-   ],
-   "hideleaf_rocks": [
-    "z-hideleaf-rocks-n.webp"
-   ],
-   "hide_deep_forest": [
-    "z-hide-deep-forest-0-n.webp"
-   ],
-   "hidebase_deep_forest": [
-    "z-hidebase-deep-forest-n.webp"
-   ],
-   "hideleaf_deep_forest": [
-    "z-hideleaf-deep-forest-n.webp"
-   ],
-   "hide_bamboo": [
-    "z-hide-bamboo-0-n.webp"
-   ],
    "lily": [
     "z-lily-0-n.webp"
    ],
    "stone": [
     "z-stone-0-n.webp"
-   ],
-   "meetbush": [
-    "meetbush-0-n.webp",
-    "meetbush-1-n.webp",
-    "meetbush-2-n.webp"
    ],
    "tree": [
     "tree-0-n.webp",
@@ -1833,7 +1789,8 @@
    ],
    "oldtree": [
     "z-oldtree-0-n.webp",
-    "z-oldtree-1-n.webp"
+    "z-oldtree-1-n.webp",
+    "z-oldtree-2-n.webp"
    ],
    "spruce": [
     "z-spruce-0-n.webp"
@@ -1901,6 +1858,49 @@
     "reed-1-n.webp",
     "reed-2-n.webp",
     "reed-3-n.webp"
+   ],
+   "hide_waterside": [
+    "z-hide-waterside-0-n.webp"
+   ],
+   "hide_old_trees": [
+    "z-hide-old-trees-0-n.webp"
+   ],
+   "hidebase_old_trees": [
+    "z-hidebase-old-trees-n.webp"
+   ],
+   "hideleaf_old_trees": [
+    "z-hideleaf-old-trees-n.webp"
+   ],
+   "hide_thicket": [
+    "z-hide-thicket-0-n.webp"
+   ],
+   "hide_meadow": [
+    "z-hide-meadow-0-n.webp"
+   ],
+   "hide_rocks": [
+    "z-hide-rocks-0-n.webp"
+   ],
+   "hidebase_rocks": [
+    "z-hidebase-rocks-n.webp"
+   ],
+   "hideleaf_rocks": [
+    "z-hideleaf-rocks-n.webp"
+   ],
+   "hide_deep_forest": [
+    "z-hide-deep-forest-0-n.webp"
+   ],
+   "hidebase_deep_forest": [
+    "z-hidebase-deep-forest-n.webp"
+   ],
+   "hideleaf_deep_forest": [
+    "z-hideleaf-deep-forest-n.webp"
+   ],
+   "hide_bamboo": [
+    "z-hide-bamboo-0-n.webp"
+   ],
+   "meetbush": [
+    "meetbush-0-n.webp",
+    "meetbush-1-n.webp"
    ]
   }
  }
