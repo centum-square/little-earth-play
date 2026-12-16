@@ -860,7 +860,7 @@
   html.skx body:has(#app.playMode) #sheetOv, html.skx body:has(#app.playMode) #modalOv { background:rgba(20,12,6,.6); backdrop-filter:saturate(.7); } /* 뒤 장면 .6 어둡게 + 채도 낮춤 */
   /* 할아버지 말풍선 = 확인 창 판 + 왼쪽 위 이름표(짙은 갈색 알약에 얼굴 + 이름, 11-20 B로 정함 · A 제목 띠 기각). 버튼 = 공통 주 버튼 작은 판. 11-27 탭 화면 팁 · 인트로 뒤 할아버지 말풍선도 같은 판(A: 자리 탭 바 위 · 덮개 .28 그대로) */
   /* G 공통 치수 토큰 덮어쓰기(11-28, docs/g-dimension-audit.html): 기본 규칙이 G에서도 쓰이는 곳의 글씨 크기 · 색을 토큰 단계로 */
-  html.skx :is(.goal .gc, #sheetBox .guide .memo, #sheetBox .guide dl, .sheet.gprep .pslot i, .sheet.gprep .pslot.lock span, #s3 .walk .gotchip) { font-size:13px; }
+  html.skx :is(.goal .gc, #sheetBox .guide .memo, #sheetBox .guide dl, .sheet.gprep .pslot.lock span, #s3 .walk .gotchip) { font-size:13px; }
   html.skx :is(#s4 .guide p, #sheetBox .guide p) { font-size:15px; } html.skx .gp small { font-size:11px; }
   html.skx #letterOv .letter { color:var(--g-ink); } html.skx #letterOv .letter .hdr { color:var(--g-ink2); }
   html.skx :is(#s3,#s4,#s6) .btn .cnt:has(img.gem) { display:inline-flex; align-items:center; gap:2px; padding:0 7px 0 4px; white-space:nowrap; } html.skx :is(#s3,#s4,#s6) .btn .cnt img.gem { width:14px; height:14px; margin:0; } /* 남은 수 배지 안 선물 그림 + 숫자 한 줄(11-28) */
@@ -953,14 +953,13 @@
   #s1.gworld .wtime { position:absolute; right:16px; top:16px; z-index:4; display:flex; align-items:center; gap:4px; height:26px; padding:0 10px 0 6px; border-radius:13px; background:rgba(90,48,26,.82); color:#fff3e2; font:400 13px/1 var(--fsk2); pointer-events:none; } #s1.gworld .wtime img { width:18px !important; height:18px !important; } /* 12-06 지금 턴 낮/밤 = 준비 시트 .ptime과 같은 모양 */
   #s1.gworld .wcard { padding:16px 18px 18px; border-radius:16px; background:#fbf6ec; box-shadow:0 8px 24px rgba(30,16,8,.35); } /* 지역 카드 판 = C 탭 시트(11-27 사용자, A 큰 창 · B 확인 창 기각) */
   /* 준비 시트 일행 장면 G(11-27, 11-15 구조 C · D1 풀밭 상자): 풀밭(pz_bg) 둥근 상자 + 주인공 서기 96 + 파트너 자리(빈 = 점선 원 + 고르기 · 잠김 = ♥3 · 고름 = 동물 그림 + 이름) */
-  .sheet.gprep .pscene .ptime { position:absolute; right:8px; top:8px; z-index:2; display:flex; align-items:center; gap:4px; height:26px; padding:0 10px 0 6px; border-radius:13px; background:rgba(90,48,26,.82); color:#fff3e2; font:400 13px/1 var(--fsk2); } .sheet.gprep .pscene .ptime img { width:18px !important; height:18px !important; }
+  .sheet.gprep > .sh { display:flex; align-items:center; gap:10px; } /* 12-16 시간대 알약 = 제목 옆(사용자 B안) */ .sheet.gprep .sh .ptime { display:flex; align-items:center; gap:4px; height:26px; padding:0 10px 0 6px; border-radius:13px; background:rgba(90,48,26,.82); color:#fff3e2; font:400 13px/1 var(--fsk2); } .sheet.gprep .sh .ptime img { width:18px !important; height:18px !important; }
   html.skx .sheet.gprep:has(#goExplore) { max-height:calc(100dvh - 48px); display:flex; flex-direction:column; overflow:visible; } html.skx .sheet.gprep .pbody { flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; margin:0 -20px 0 -4px; padding:0 20px 4px 4px; } /* 12-04: 안쪽 스크롤은 길어지는 탐험 준비 창만. 파트너 · 석상 고르기는 동물 칸이 스스로 스크롤하니 판은 그대로 둬야 위로 5px 나온 닫기 버튼이 안 잘림 */ html.skx .sheet.gprep #goExplore { position:sticky; bottom:0; z-index:3; } /* 11-30: 간식 · 도구를 고를수록 길어져 화면 밖으로 나가던 것 → 안쪽 스크롤, 출발 버튼은 바닥에 붙음 */
-  .sheet.gprep .pscene { position:relative; height:118px; margin:10px 0 2px; border-radius:14px; background:#a7a35a center 62%/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; gap:22px; padding-bottom:10px; box-sizing:border-box; box-shadow:inset 0 0 0 2px rgba(90,48,26,.15); overflow:hidden; }
-  .sheet.gprep .pscene .phero { height:96px; filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); pointer-events:none; }
-  .sheet.gprep .pslot { position:relative; min-width:64px; height:96px; padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:pointer; }
+  .sheet.gprep .pscene { position:relative; height:118px; margin:10px 0 2px; border-radius:14px; background:#a7a35a center 62%/cover no-repeat; box-sizing:border-box; box-shadow:inset 0 0 0 2px rgba(90,48,26,.15); overflow:hidden; }
+  .sheet.gprep .pscene .phero { position:absolute; bottom:10px; z-index:50; transform:translateX(-50%); height:96px; /* 12-16 자리는 app.ts PREP_SPOT(가운데 %), 발 = 바닥 위 10px */ filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); pointer-events:none; }
+  .sheet.gprep .pslot { position:absolute; transform:translateX(-50%); padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:pointer; } /* 12-16 위아래로 흩어 세움(left · bottom · z-index = app.ts PREP_SPOT) */
   .sheet.gprep .pslot img { filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); }
-  .sheet.gprep .pslot i { margin-top:2px; font:400 12px/1 var(--fsk2); font-style:normal; color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.8); }
-  .sheet.gprep .pslot.empty span, .sheet.gprep .pslot.lock span { width:60px; height:60px; margin-bottom:4px; border-radius:50%; border:2px dashed rgba(255,243,226,.95); background:rgba(90,48,26,.18); display:grid; place-items:center; font:400 13px/1.1 var(--fsk2); color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.7); }
+  .sheet.gprep .pslot.empty span, .sheet.gprep .pslot.lock span { width:60px; height:60px; border-radius:50%; border:2px dashed rgba(255,243,226,.95); background:rgba(90,48,26,.18); display:grid; place-items:center; font:400 13px/1.1 var(--fsk2); color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.7); }
   .sheet.gprep .pslot.lock span { border-style:solid; border-color:rgba(255,243,226,.5); font-size:12px; }
   /* 탭 공통 틀 G(11-21): 위 한 줄 B안 = 갈색 이름표(Lv · 코인, 관리동 머리 줄 #5a301a) + 갈색 타일 버튼 40(ui6_tile, 망원경 버튼과 같음) + r29 아이콘 24. 하단 탭 E2 = G 돔 컨셉(r2/raw-G-dome) 실측: 바 238×55 #f6d7b9 · 고른 칸 둥근 13 · 안쪽 8 · 선 아이콘 33 · 바닥 12, 색은 위 한 줄과 같은 #5a301a */
   html.skx #hud .ghud { position:absolute; left:12px; right:12px; top:calc(env(safe-area-inset-top) + 12px); display:flex; align-items:center; gap:5px; font-family:var(--fsk2); }
@@ -1073,7 +1072,7 @@
   html.skx #modalBox.ghub .labCap { font:400 15px/1.4 var(--fsk2); color:var(--g-ink); margin-top:12px; } html.skx #modalBox.ghub .labCap.muted { color:var(--g-ink2); font-size:13px; margin-top:6px; }
   html.skx #modalBox.ghub .labSay { background:rgba(209,112,76,.09); border-radius:var(--g-r); font:400 15px/1.55 var(--fsk2); color:var(--g-ink); word-break:keep-all; } html.skx #modalBox.ghub .labSay b { display:flex; align-items:center; gap:6px; margin-bottom:6px; font:400 13px/1 var(--fsk2); color:var(--g-ink2); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BIo3CWHl.js"></script>
+  <script type="module" crossorigin src="./assets/index-Cc5oyFm1.js"></script>
 </head>
 <body>
 <div id="app">
