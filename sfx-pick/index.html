@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>리틀어스 효과음 고르기</title>
+<style>
+:root { --bg:#f4f4f5; --card:#fff; --ink:#18181b; --mute:#71717a; --line:#e4e4e7; --acc:#ea580c; --accbg:#fff1e6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#18181b; --card:#232326; --ink:#f4f4f5; --mute:#a1a1aa; --line:#3f3f46; --accbg:#3a2414; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break:keep-all; }
+header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 16px; }
+h1 { font-size:17px; margin:0 0 6px; }
+.bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.bar .n { font-weight:700; flex-basis:100%; }
+button { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:7px 12px; cursor:pointer; }
+button.pri { background:var(--acc); border-color:var(--acc); color:#fff; font-weight:700; }
+main { padding:8px 16px 80px; max-width:720px; margin:0 auto; }
+.how { color:var(--mute); font-size:13px; margin:8px 0 4px; }
+h2 { font-size:15px; margin:22px 0 8px; }
+.slot { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; margin-bottom:10px; }
+.slot.done { border-color:var(--acc); }
+.top { display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
+.top b { font-size:15px; }
+.top code { color:var(--mute); font-size:12px; }
+.top .tag { font-size:12px; color:var(--acc); }
+.when { color:var(--mute); font-size:13px; margin:2px 0 8px; }
+.cands { display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; }
+@media (max-width:480px) { .cands { grid-template-columns:repeat(2, 1fr); } }
+.cand.none .lab { color:var(--mute); }
+.why { font-size:13px; margin:2px 0 8px; }
+.why b { color:var(--acc); font-weight:600; }
+h2 small { font-weight:400; color:var(--mute); font-size:13px; }
+.cand { border:1px solid var(--line); border-radius:10px; padding:8px; display:flex; flex-direction:column; gap:6px; min-width:0; }
+.cand.on { border-color:var(--acc); background:var(--accbg); }
+.cand .lab { font-size:12px; line-height:1.35; overflow-wrap:anywhere; }
+.cand .lab small { color:var(--mute); display:block; }
+.cand .row { display:flex; gap:4px; margin-top:auto; }
+.cand .row button { flex:1; padding:6px 0; border-radius:8px; }
+.cand.on .pick { background:var(--acc); border-color:var(--acc); color:#fff; }
+.rep { margin-top:6px; font-size:13px; padding:5px 10px; }
+#out { width:100%; height:120px; margin-top:8px; font:12px ui-monospace, monospace; display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>효과음 고르기</h1>
+  <div class="bar"><span class="n" id="n">고름 0 / 0</span><button id="game">게임에서 듣기</button><button class="pri" id="copy">결정 복사</button><button id="clear">비우기</button></div>
+  <textarea id="out" readonly></textarea>
+</header>
+<main>
+  <p class="how">▶로 듣고 [고르기]를 누르면 이 기기에 저장된다. [게임에서 듣기]를 누르면 고른 소리로 바뀐 게임이 열린다(같은 주소에서만). 다 고르면 [결정 복사] 글을 채팅에 붙여 주면 정식 소리로 옮긴다. 소리 크기는 게임과 같은 단계로 낸다. [없음]은 그 순간 소리를 내지 않는다.</p>
+  <div id="list"></div>
+</main>
+<script>
+const LV = { L1: .3, L2: .4, L3: .6, L4: .8 };
+// 자리 설명: 언제 나는지 · 한 판에 몇 번쯤(자주 = 반복 듣기 버튼)
+const INFO = {
+  place: ['블록을 판에 놓음', '퍼즐'], clear: ['줄 하나 지움', '퍼즐'], multi: ['두 줄 이상 한 번에(Double) · 판 비움', '퍼즐'], combo: ['연속 지우기(콤보 2 이상), 콤보마다 음이 올라감', '퍼즐'],
+  nofit: ['못 놓는 자리에 놓으려 함', '퍼즐'], item: ['아이템 씀', '퍼즐'], win: ['친구가 됨(판 끝)', '퍼즐'], lose: ['도망감(판 끝)', '퍼즐'], coin_spend: ['코인 내고 이어 하기 · 상점', '퍼즐'],
+  eat: ['동물이 좋아하는 것을 먹음', '동물 반응'], scare: ['동물이 경계함', '동물 반응'], shield: ['경계 막음(막이 칸)', '동물 반응'],
+  beh_startle: ['깜짝 놀라 뜀', '동물 행동'], beh_dig: ['땅 팜', '동물 행동'], beh_shake: ['판을 흔듦', '동물 행동'], beh_morph: ['블록 모양을 바꿈', '동물 행동'], beh_glutton: ['더 먹고 싶어함', '동물 행동'], beh_steal: ['블록을 훔쳐 감', '동물 행동'],
+  step: ['탐험 지도에서 걷는 발소리', '탐험'], slide: ['갈래 끝에서 다음 구역으로 밀림', '탐험'], trace: ['흔적 표지 발견(아직 부르는 곳 없음)', '탐험'],
+  rustle: ['만남: 수풀 흔들림', '만남'], alert: ['만남: 머리 위 "!"', '만남'], popout: ['만남: 동물이 튀어나옴', '만남'], shutter: ['만남: 찰칵 폴라로이드', '만남'], reveal: ['만남: 처음 만난 종의 정체가 밝혀짐', '만남'],
+  pet: ['섬에서 동물 쓰다듬기', '섬 · 도감'], heart: ['하트 단계가 오름', '섬 · 도감'], donate: ['후원 코인 날아감', '섬 · 도감'], page: ['도감 보기 바꾸기 · 넘김', '섬 · 도감'], stamp: ['도감 새 칸(아직 부르는 곳 없음)', '섬 · 도감'], letter: ['편지 열림', '섬 · 도감'], goal: ['탐험 목표 보상 받기', '섬 · 도감'],
+  coin_get: ['코인 받음(날아와 쌓임)', '보상', 1], levelup: ['탐험 레벨 오름', '보상'],
+  tap: ['일반 버튼 누름', '화면 조작'], tab: ['하단 탭 바꿈', '화면 조작'], toggle_on: ['스위치 켬', '화면 조작'], toggle_off: ['스위치 끔', '화면 조작'], sheet_open: ['창 열림', '화면 조작'], sheet_close: ['창 닫힘', '화면 조작'], next: ['인트로 · 말풍선 [다음]', '화면 조작'],
+};
+const GROUPS = [['pick', '다시 고르기', '후보가 다 아니면 [없음]'], ['drop', '빼기 추천', '이유가 맞으면 [없음], 그래도 있었으면 하면 후보에서']];
+const KEY = 'sfx-pick';
+let picks = {}; try { picks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch {} render(); };
+let ctx, M = {}; const bufs = {};
+async function play(slot, id, rate = 1) {
+  if (id === 'none') return;
+  ctx ??= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state !== 'running') await ctx.resume();
+  const k = slot + '/' + id; bufs[k] ??= fetch(k + '.m4a').then((r) => r.arrayBuffer()).then((b) => ctx.decodeAudioData(b));
+  const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = await bufs[k]; src.playbackRate.value = rate; g.gain.value = LV[M[slot].lv] ?? .5; src.connect(g).connect(ctx.destination); src.start();
+}
+function repeat(slot) { const id = picks[slot] && picks[slot] !== 'none' ? picks[slot] : 'a'; [0, 1, 2, 3].forEach((i) => setTimeout(() => play(slot, id, 1 + (Math.random() - .5) * .12), i * (slot === 'step' ? 200 : 420))); }
+function render() {
+  const slots = Object.keys(M); document.getElementById('n').textContent = `고름 ${slots.filter((s) => picks[s]).length} / ${slots.length}`;
+  if (!slots.length) { document.getElementById('list').innerHTML = '<p class="how">지금 고를 자리가 없다. 고를 자리는 scripts/sfx-pick.mjs의 PICKS에 적고 node scripts/sfx-pick.mjs로 후보를 뽑는다.</p>'; return; }
+  document.getElementById('list').innerHTML = GROUPS.map(([rec, title, sub]) => {
+    const rows = slots.filter((s) => M[s].rec === rec); if (!rows.length) return '';
+    return `<h2>${title} <small>${sub}</small></h2>` + rows.map((s) => { const [when, grp, often] = INFO[s] ?? ['', '']; const cands = [...M[s].cands, { id: 'none', label: '없음', dur: 0 }]; return `<div class="slot ${picks[s] ? 'done' : ''}">
+      <div class="top"><b>${when}</b><code>${s} · ${grp}</code>${picks[s] ? `<span class="tag">${picks[s] === 'none' ? '없음' : picks[s]} 고름</span>` : ''}</div>
+      <div class="why"><b>${rec === 'drop' ? '빼기 추천' : '다시'}</b> · ${M[s].why}</div>
+      <div class="cands">${cands.map((c) => `<div class="cand ${c.id === 'none' ? 'none' : ''} ${picks[s] === c.id ? 'on' : ''}"><div class="lab">${c.id === 'none' ? '없음' : `${c.id}. ${c.label}<small>${c.dur}초</small>`}</div>
+        <div class="row">${c.id === 'none' ? '' : `<button data-play="${s}/${c.id}" aria-label="${c.id} 듣기">▶</button>`}<button class="pick" data-pick="${s}/${c.id}">고르기</button></div></div>`).join('')}</div>
+      ${often ? `<button class="rep" data-rep="${s}">반복 듣기(게임처럼 4번)</button>` : ''}</div>`; }).join('');
+  }).join('');
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.play) { const [s, id] = b.dataset.play.split('/'); play(s, id); }
+  if (b.dataset.pick) { const [s, id] = b.dataset.pick.split('/'); if (picks[s] === id) delete picks[s]; else { picks[s] = id; play(s, id); } save(); }
+  if (b.dataset.rep) repeat(b.dataset.rep);
+});
+document.getElementById('game').onclick = () => { location.href = '../?nosave'; };
+document.getElementById('clear').onclick = () => { if (confirm('고른 것을 모두 비울까?')) { picks = {}; save(); } };
+document.getElementById('copy').onclick = async () => {
+  const lines = Object.keys(M).map((s) => { const id = picks[s]; if (!id) return `${s}: (안 고름)`; if (id === 'none') return `${s}: 없음`; const c = M[s].cands.find((x) => x.id === id); return `${s}: ${id} ${c.label}`; });
+  const txt = `효과음 고르기 결정\n${lines.join('\n')}`; const out = document.getElementById('out'); out.value = txt; out.style.display = 'block'; out.select();
+  try { await navigator.clipboard.writeText(txt); document.getElementById('copy').textContent = '복사됨'; setTimeout(() => (document.getElementById('copy').textContent = '결정 복사'), 1200); } catch {}
+};
+fetch('picks.json').then((r) => r.json()).then((j) => { M = j; render(); });
+</script>
+</body>
+</html>
