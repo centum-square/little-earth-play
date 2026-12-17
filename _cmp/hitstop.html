@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C1 멈칫(hit-stop) 비교</title>
+<style>
+  :root { --bg: #f4f4f5; --fg: #18181b; --mut: #71717a; --acc: #ea580c; --line: #d4d4d8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #18181b; --fg: #f4f4f5; --mut: #a1a1aa; --line: #3f3f46; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--fg); font: 14px/1.5 -apple-system, "Apple SD Gothic Neo", sans-serif; word-break: keep-all; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: var(--mut); }
+  .bar { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+  button { font: inherit; padding: 6px 14px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; }
+  button.on { background: var(--acc); border-color: var(--acc); color: #fff; }
+  .row { display: flex; gap: 12px; overflow-x: auto; }
+  .col { flex: none; text-align: center; }
+  .col b { display: block; margin-bottom: 6px; }
+  .frame { width: calc(375px * var(--k)); height: calc(812px * var(--k)); overflow: hidden; border-radius: 12px; border: 1px solid var(--line); }
+  iframe { width: 375px; height: 812px; border: 0; transform: scale(var(--k)); transform-origin: 0 0; }
+  #st { color: var(--mut); }
+</style>
+</head>
+<body>
+<h1>C1. Double 이상에 멈칫(hit-stop) 비교</h1>
+<p>네 화면이 같은 판(붉은여우, 시드 a1c1)에서 같은 수를 둔다. 9수를 미리 두고 0.9초 뒤 10번째 수에서 Triple이 난다. 줄이 깨지는 순간 연출이 잠깐 멈췄다 이어지는지 본다. 흔들림 · 소리 · 입력은 네 안 모두 같다.</p>
+<div class="bar">
+  <button id="again">다시 보기</button>
+  <button id="loop" class="on">자동 반복</button>
+  <span>크기</span><button data-k=".5">작게</button><button data-k=".62" class="on">보통</button><button data-k=".9">크게</button>
+  <span id="st"></span>
+</div>
+<div class="row" id="row"></div>
+<script>
+const CASES = [['없음 (지금)', 0], ['40ms', 40], ['80ms', 80], ['120ms', 120]];
+const row = document.getElementById('row'), st = document.getElementById('st');
+document.documentElement.style.setProperty('--k', .62);
+const frames = CASES.map(([label, ms]) => {
+  const col = document.createElement('div'); col.className = 'col';
+  col.innerHTML = `<b>${label}</b><div class="frame"><iframe data-src="/?skin=G&nosave&hs=${ms}"></iframe></div>`;
+  row.appendChild(col); return col.querySelector('iframe');
+});
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const ready = (f) => { const w = f.contentWindow; return w && w.__le && w.__pzDemo; };
+// 한 화면씩 차례로 연다(넷을 한꺼번에 열면 ERR_INSUFFICIENT_RESOURCES)
+const loaded = (async () => { for (const f of frames) { f.src = f.dataset.src; for (let i = 0; i < 80 && !ready(f); i++) await sleep(250); await sleep(400); } })();
+// 첫 팁 말풍선이 뜨면 닫는다(메모리 "비교 시안 iframe")
+setInterval(() => frames.forEach((f) => { try { f.contentDocument?.querySelector('#bubbleNext')?.click(); } catch (e) {} }), 500);
+let loop = true, busy = false;
+async function play() {
+  if (busy) return; busy = true;
+  try {
+    st.textContent = '불러오는 중…';
+    await loaded;
+    if (!frames.every(ready)) { st.textContent = '게임이 안 열렸다(개발 서버 5180 확인)'; return; }
+    frames.forEach((f) => f.contentWindow.__pzDemo('red_fox', 'a1c1'));
+    st.textContent = '동물 소개 카드'; await sleep(3800); // 시작 소개 카드(2.3초 + 날아가기 0.6초)가 사라진 뒤
+    frames.forEach((f) => { for (let i = 0; i < 9; i++) f.contentWindow.__le.step(); });
+    st.textContent = '곧 Triple'; await sleep(900);
+    frames.forEach((f) => f.contentWindow.__le.step());
+    st.textContent = 'Triple!'; await sleep(2600); st.textContent = '';
+  } finally { busy = false; }
+}
+(async () => { while (true) { if (loop) await play(); else await sleep(300); } })();
+document.getElementById('again').onclick = () => { if (!loop) play(); };
+document.getElementById('loop').onclick = (e) => { loop = !loop; e.target.classList.toggle('on', loop); };
+document.querySelectorAll('[data-k]').forEach((b) => b.onclick = () => {
+  document.documentElement.style.setProperty('--k', b.dataset.k);
+  document.querySelectorAll('[data-k]').forEach((x) => x.classList.toggle('on', x === b));
+});
+</script>
+</body>
+</html>
