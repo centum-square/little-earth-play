@@ -41,7 +41,7 @@ main { padding:8px 16px 80px; max-width:720px; margin:0 auto; }
 <body>
 <header>
   <h1>배경음 고르기</h1>
-  <div class="bar"><span class="n" id="n">고름 0 / 0</span><button id="stop">모두 멈춤</button><button id="game">게임에서 듣기</button><button class="pri" id="copy">결정 복사</button></div>
+  <div class="bar"><span class="n" id="n">고름 0 / 0</span><button id="stop">모두 멈춤</button><button onclick="location.href='../sfx-pick/index.html'">효과음 고르기 →</button><button id="game">게임에서 듣기</button><button class="pri" id="copy">결정 복사</button></div>
   <textarea id="out" readonly></textarea>
 </header>
 <main>
@@ -51,11 +51,12 @@ main { padding:8px 16px 80px; max-width:720px; margin:0 auto; }
 <script>
 const SLOTS = {
   calm: ['섬 · 메뉴 곡', '리틀어스 섬 · 탐험 지도 탭 · 도감 · 인트로'],
-  walk: ['탐험 · 퍼즐 곡', '갈림길 · 만남 · 퍼즐 · 결과'],
+  walk: ['탐험 곡', '갈림길 · 만남 · 결과'],
+  puzzle: ['퍼즐 곡', '퍼즐 판. 탐험 곡과 같은 음색에 약간 긴장, 3dB 작게(폰 피드백 #3)'],
   day: ['낮 자연음', '새벽 · 낮에 곡 아래 깔림'],
   night: ['밤 자연음', '저녁 · 밤에 곡 아래 깔림'],
 };
-const VOL = { calm: .45, walk: .4, day: .5, night: .5 }; // sounds.json bgm.vol과 같게
+const VOL = { calm: .45, walk: .4, puzzle: .4, day: .5, night: .5 }; // sounds.json bgm.vol과 같게
 const KEY = 'bgm-pick';
 let picks = {}; try { picks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
 let LIST = {};
@@ -73,7 +74,7 @@ async function toggle(slot, cid) {
   now[ch] = { id, src }; render();
 }
 function render() {
-  const slots = Object.keys(SLOTS);
+  const slots = Object.keys(SLOTS).filter((s) => Object.keys(LIST).some((k) => k.startsWith(s + '/')));
   document.getElementById('n').textContent = `고름 ${slots.filter((s) => picks[s]).length} / ${slots.length}`;
   if (!Object.keys(LIST).length) { document.getElementById('list').innerHTML = '<p class="how">지금 고를 후보가 없다. 후보는 node scripts/bgm-render.mjs --pick 으로 뽑는다(레시피 = 그 파일의 SONGS · AMBS, 정식 곡 = FINAL).</p>'; return; }
   document.getElementById('list').innerHTML = slots.map((s) => {
@@ -84,17 +85,42 @@ function render() {
       <div class="when">${when}</div>
       <div class="cands">${cands.map((c) => `<div class="cand ${c.id === 'none' ? 'none' : ''} ${picks[s] === c.id ? 'on' : ''}"><div class="lab">${c.id === 'none' ? c.title : `${c.id}. ${c.title}<small>${c.sec}초 반복</small>`}</div>
         <div class="row">${c.id === 'none' ? '' : `<button data-play="${s}/${c.id}" class="${now[chOf(s)]?.id === `${s}/${c.id}` ? 'playing' : ''}">${now[chOf(s)]?.id === `${s}/${c.id}` ? '■' : '▶'}</button>`}<button class="pick" data-pick="${s}/${c.id}">고르기</button></div></div>`).join('')}</div></div>`;
-  }).join('');
+  }).join('') + xfBox();
 }
+// 곡 바뀌는 방식(폰 피드백 #3): 게임 audio.ts XF와 같은 값 · 같은 시간
+const XFS = [['1', '겹쳐 바뀜', '앞 곡이 1초에 걸쳐 작아지는 동안 새 곡이 커짐(지금)'], ['2', '작아졌다 바뀜', '앞 곡이 0.6초에 작아짐 → 0.2초 쉼 → 새 곡이 1초에 커짐'], ['3', '작아졌다 바뀜 + 다리 소리', '2와 같고, 쉬는 틈에 짧은 휙 소리(plinkfx maximize)']];
+const xfBox = () => `<div class="slot ${picks._xf ? 'done' : ''}"><div class="top"><b>곡 바뀌는 방식</b><code>탐험 → 퍼즐 → 결과</code>${picks._xf ? `<span class="tag">${picks._xf} 고름</span>` : ''}</div>
+  <div class="when">[흐름 듣기] = 탐험 곡 4초 → 퍼즐 곡(고른 것, 없으면 a) 8초 → 결과 화면 탐험 곡 4초. 실제 게임에선 화면이 바뀌는 순간 넘어간다</div>
+  <div class="cands">${XFS.map(([id, t, d]) => `<div class="cand ${picks._xf === id ? 'on' : ''}"><div class="lab">${id}. ${t}<small>${d}</small></div><div class="row"><button data-flow="${id}">${flowing === id ? '■' : '흐름 듣기'}</button><button class="pick" data-pick="_xf/${id}">고르기</button></div></div>`).join('')}</div></div>`;
+let flowing = null, flowT = [];
+const load = async (url) => { bufs[url] ??= fetch(url).then((r) => r.arrayBuffer()).then((b) => ctx.decodeAudioData(b)); return bufs[url]; };
+function ramp(g, to, sec) { const t = ctx.currentTime; g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(g.gain.value, t); g.gain.linearRampToValueAtTime(to, t + sec); }
+async function flow(mode) {
+  stopFlow(); if (flowing === mode) { flowing = null; render(); return; } stop('music'); stop('amb');
+  ctx ??= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state !== 'running') await ctx.resume();
+  const pz = `puzzle/${picks.puzzle && picks.puzzle !== 'none' ? picks.puzzle : 'a'}.m4a`; const [walk, puz, br] = await Promise.all([load('../bgm/walk.m4a'), load(pz), load('../sfx/bridge.m4a')]);
+  flowing = mode; render(); let cur = null;
+  const start = (buf, vol, fadeIn) => { const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = buf; src.loop = true; g.gain.value = 0; src.connect(g).connect(ctx.destination); src.start(); ramp(g, vol, fadeIn); return { src, g }; };
+  const end = (p, sec) => { if (!p) return; ramp(p.g, 0, sec); setTimeout(() => { try { p.src.stop(); } catch {} }, sec * 1000 + 50); };
+  const go = (buf, vol) => { const old = cur; if (mode === '1') { end(old, 1); cur = start(buf, vol, 1); return; } end(old, .6);
+    if (mode === '3') flowT.push(setTimeout(() => { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = br; g.gain.value = .4; s.connect(g).connect(ctx.destination); s.start(); }, 600));
+    flowT.push(setTimeout(() => { cur = start(buf, vol, 1); }, 800)); };
+  cur = start(walk, VOL.walk, .3);
+  flowT.push(setTimeout(() => go(puz, VOL.puzzle), 4000), setTimeout(() => go(walk, VOL.walk), 12000), setTimeout(() => { end(cur, 1); flowing = null; render(); }, 16800));
+  stopFlow.cur = () => cur;
+}
+function stopFlow() { flowT.forEach(clearTimeout); flowT = []; const c = stopFlow.cur?.(); if (c) { try { c.src.stop(); } catch {} } stopFlow.cur = null; }
 document.addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b) return;
-  if (b.dataset.play) { const [s, id] = b.dataset.play.split('/'); toggle(s, id); }
+  if (b.dataset.play) { stopFlow(); flowing = null; const [s, id] = b.dataset.play.split('/'); toggle(s, id); }
+  if (b.dataset.flow) flow(b.dataset.flow);
   if (b.dataset.pick) { const [s, id] = b.dataset.pick.split('/'); if (picks[s] === id) delete picks[s]; else picks[s] = id; save(); }
 });
-document.getElementById('stop').onclick = () => { stop('music'); stop('amb'); render(); };
+document.getElementById('stop').onclick = () => { stopFlow(); flowing = null; stop('music'); stop('amb'); render(); };
 document.getElementById('game').onclick = () => { location.href = '../?nosave'; };
 document.getElementById('copy').onclick = async () => {
-  const lines = Object.keys(SLOTS).map((s) => { const id = picks[s]; if (!id) return `${s}: (안 고름)`; if (id === 'none') return `${s}: 없음`; return `${s}: ${id} ${LIST[`${s}/${id}`]?.title ?? ''}`; });
+  const lines = Object.keys(SLOTS).filter((s) => Object.keys(LIST).some((k) => k.startsWith(s + '/'))).map((s) => { const id = picks[s]; if (!id) return `${s}: (안 고름)`; if (id === 'none') return `${s}: 없음`; return `${s}: ${id} ${LIST[`${s}/${id}`]?.title ?? ''}`; });
+  lines.push(`곡 바뀌는 방식: ${picks._xf ? XFS.find((x) => x[0] === picks._xf).slice(0, 2).join(' ') : '(안 고름)'}`);
   const txt = `배경음 고르기 결정\n${lines.join('\n')}`; const out = document.getElementById('out'); out.value = txt; out.style.display = 'block'; out.select();
   try { await navigator.clipboard.writeText(txt); document.getElementById('copy').textContent = '복사됨'; setTimeout(() => (document.getElementById('copy').textContent = '결정 복사'), 1200); } catch {}
 };
