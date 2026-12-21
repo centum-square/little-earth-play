@@ -603,8 +603,8 @@
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
   html.skx #s3 .exui .scopeTile.on { transform:translateY(2px); filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 2px #d1704c) drop-shadow(0 0 2px #d1704c); }
-  html.skx #s3 .exui .scopeTile .pr { position:absolute; left:50%; bottom:-12px; transform:translateX(-50%); display:flex; align-items:center; gap:3px; padding:3px 7px; border-radius:10px; background:#5a301a; color:#fff3e2; font:400 12px/1 var(--fsk2); white-space:nowrap; }
-  html.skx #s3 .exui .scopeTile > i { /* 12-05: 바로 아래 i만(값 표 .pr 안 코인 i.gco까지 배지로 그려 빈 동그라미가 떴음) */ position:absolute; right:-8px; top:-8px; bottom:auto; /* 11-30: 아래 오른쪽(렌즈 위)에서 위 오른쪽 바깥으로, 준비 창 아이템 배지와 같은 자리 */ width:24px; height:24px; background:var(--ui6-badge) center/contain no-repeat; color:var(--skcream); font:400 13px/24px var(--fsk2); font-style:normal; text-align:center; }
+  html.skx #s3 .exui .scopeTile > .sn { /* 12-20 폰 피드백: 준비 창 아이템 배지와 같게(가지면 ×n · 없으면 코인 + 값, 둘 다 오른쪽 위). 전: 가지면 숫자 원 · 없으면 값 알약이 타일 아래 가운데 */ position:absolute; top:-6px; right:-6px; display:inline-flex; align-items:center; justify-content:center; min-width:20px; height:20px; padding:0 5px; box-sizing:border-box; border-radius:10px; background:#5a301a; color:#fff3e2; font:400 11px/20px var(--fsk2); font-style:normal; text-align:center; white-space:nowrap; box-shadow:0 1px 2px rgba(30,16,8,.3); }
+  html.skx #s3 .exui .scopeTile > .sn .pr { display:flex; align-items:center; justify-content:center; gap:2px; height:20px; padding-top:2px; box-sizing:border-box; line-height:1; font:inherit; } html.skx #s3 .exui .scopeTile > .sn .pr .gco { vertical-align:0; flex:0 0 14px; margin-top:-2px; }
   /* 만남 사진: 지도 위에 덮음(#s3 안, 지도는 그대로 어둡게) */
   html.skx :is(#s3,#s4) .exmeet { position:absolute; inset:0; z-index:12; display:flex; flex-direction:column; align-items:center; padding:calc(env(safe-area-inset-top) + 92px) 16px calc(env(safe-area-inset-bottom) + var(--g-bottom)); color:var(--skcream); font-family:var(--fsk2); } /* 사진 위 92(시안 E3) */
   html.skx :is(#s3,#s4) .exmeet .dim { position:absolute; inset:0; background:linear-gradient(rgba(30,18,10,.38), rgba(30,18,10,.38) 45%, rgba(50,28,18,.72)); animation:exDim .35s ease-out both; } @keyframes exDim { from { opacity:0; } }
@@ -1003,6 +1003,7 @@
   html.skx #modalBox.gwin .mb::-webkit-scrollbar { width:5px; } html.skx #modalBox.gwin .mb::-webkit-scrollbar-thumb { background:rgba(90,48,26,.45); border-radius:3px; } html.skx #modalBox.gwin .mb::-webkit-scrollbar-track { background:transparent; }
   html.skx #modalBox.gw .card { display:flex; align-items:center; gap:12px; min-height:0; margin:0 !important; padding:12px 2px !important; border:0 !important; border-bottom:1.5px dashed #d9bb8b !important; border-image:none !important; border-radius:0 !important; background:none !important; box-shadow:none !important; opacity:1 !important; color:var(--g-ink); }
   html.skx #modalBox.gw .card:last-child, html.skx #modalBox.gw .card:has(+ p), html.skx #modalBox.gw .card:has(+ .fam) { border-bottom:0 !important; }
+  html.skx #modalBox.gset .fam ~ .card { min-height:56px; padding:8px 2px !important; box-sizing:border-box; } /* 12-20 폰 피드백: 기기 설정 줄 높이 통일(스위치 53 · 한 줄 47 · 두 줄 64 → 모두 56) */
   html.skx #modalBox.gw .card .em { width:36px; height:36px; flex:0 0 36px; margin:0 !important; background:var(--ui6-round) center/contain no-repeat; display:flex; align-items:center; justify-content:center; font-size:19px !important; filter:none !important; opacity:1 !important; }
   html.skx #modalBox.gw .card .em img.gwi { width:24px !important; height:24px !important; object-fit:contain; }
   html.skx #modalBox.gw .card .body { flex:1; min-width:0; }
@@ -1081,7 +1082,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-D0SmPBKZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-BFTAB4jJ.js"></script>
 </head>
 <body>
 <div id="app">
