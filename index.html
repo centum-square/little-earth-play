@@ -7,6 +7,9 @@
 <!-- 글꼴(2026-10-17 1-5 의견): 기기 기본 한글 글꼴(아이폰 Apple SD 산돌고딕 Neo · 안드로이드 Noto Sans CJK KR · 윈도 맑은 고딕). 내려받는 글꼴 파일 없음 -->
 <style>
   /* 디자인 시스템 B "페인팅 톤"(2026-10-17, 아트 준비 1-4 결정. 전에는 "또렷한 픽셀" 10-14): 종이 바탕 · 갈색 선 · 살짝 둥근 모서리(요소 6 · 카드 8 · 시트 12, 알약·원 모양 없음) · 부드러운 아래 그림자 · 기기 기본 한글 글꼴(10-17 의견으로 Jua·고운돋움 대신). 변수 이름(--px11·--px14)은 코드 호환을 위해 그대로 */
+  #cover { position:fixed; inset:0; z-index:40; display:none; align-items:center; justify-content:center; background:var(--bg); pointer-events:none; } #cover.on { display:flex; animation:coverIn .2s .4s both; } @keyframes coverIn { from { opacity:0; } } /* 기다림 화면(12-22): 0.4초 넘게 걸릴 때만 */
+  #cover span { position:relative; width:72px; height:72px; } #cover img { position:absolute; width:35px; height:35px; animation:coverBl 2s infinite both; } @keyframes coverBl { 0% { opacity:0; transform:translateY(-16px); } 12% { opacity:1; transform:translateY(2px); } 17%, 62% { opacity:1; transform:none; } 72% { opacity:1; transform:scale(1.12); } 82%, 100% { opacity:0; transform:scale(.3); } } /* 블록 네 칸이 놓였다 지워짐(12-23 사용자, 로고 만들 때 같이 다듬기) */
+  #cover img:nth-child(2) { left:37px; animation-delay:.18s; } #cover img:nth-child(3) { left:37px; top:37px; animation-delay:.36s; } #cover img:nth-child(4) { top:37px; animation-delay:.54s; }
   html:not(.booted) #app { visibility:hidden; } /* 시작 때 스킨을 받는 동안 옛 화면 대신 바탕만(11-28) */
   :root { color-scheme: light; --slot-tint:transparent; --bg:#f7ecd4; --panel:#fffaf0; --panel2:#f3dfb4; --ink:#3b2a1e; --muted:#8a6a4a; --accent:#e8763a; --good:#4f9a4a; --bad:#d9483b; --line:#7a5233; --coin:#e8a935; --grass:#5aa64a; --sh:0 3px 0 rgba(91,58,34,.4); --sh-p:0 1px 0 rgba(91,58,34,.4); --r-el:6px; --r-card:8px; --r-sheet:12px; --px11:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif; --px14:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;
     --tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E"); }
@@ -1098,7 +1101,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BTSX_y23.js"></script>
+  <script type="module" crossorigin src="./assets/index-Djn-g2Kx.js"></script>
 </head>
 <body>
 <div id="app">
@@ -1129,5 +1132,6 @@
 <div class="blocker" id="blocker"></div>
 <div class="bubble" id="bubble"></div>
 <div class="toast" id="toast"></div>
+<div id="cover" class="on" aria-hidden="true"><span><img src="./art/skins/G/pz-cell-0.webp" alt=""><img src="./art/skins/G/pzg-food.webp" alt=""><img src="./art/skins/G/pz-cell-0.webp" alt=""><img src="./art/skins/G/pzg-food.webp" alt=""></span></div>
 </body>
 </html>
