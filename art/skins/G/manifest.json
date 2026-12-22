@@ -938,6 +938,42 @@
   "pzg_leaf_rd": [
    "pzg-leaf-rd.webp"
   ],
+  "pzg_hive": [
+   "pzg-hive.webp"
+  ],
+  "pzg_bee0": [
+   "pzg-bee0.webp"
+  ],
+  "pzg_bee1": [
+   "pzg-bee1.webp"
+  ],
+  "pzg_bee2": [
+   "pzg-bee2.webp"
+  ],
+  "pzg_hive_p0": [
+   "pzg-hive-p0.webp"
+  ],
+  "pzg_hive_p1": [
+   "pzg-hive-p1.webp"
+  ],
+  "pzg_hive_comb": [
+   "pzg-hive-comb.webp"
+  ],
+  "pzg_hive_drop": [
+   "pzg-hive-drop.webp"
+  ],
+  "pzg_straw0": [
+   "pzg-straw0.webp"
+  ],
+  "pzg_straw1": [
+   "pzg-straw1.webp"
+  ],
+  "pzg_straw2": [
+   "pzg-straw2.webp"
+  ],
+  "pzg_straw3": [
+   "pzg-straw3.webp"
+  ],
   "ui6_hubplan_n": [
    "ui6-hubplan-n.webp"
   ],
@@ -1076,6 +1112,51 @@
   ],
   "f_cut_jeep": [
    "f-cut-jeep.webp"
+  ],
+  "pzi_wildebeest": [
+   "pzi-wildebeest.webp"
+  ],
+  "pzi_impala": [
+   "pzi-impala.webp"
+  ],
+  "pzi_termite": [
+   "pzi-termite.webp"
+  ],
+  "pzi_acacia": [
+   "pzi-acacia.webp"
+  ],
+  "dxi_white_scat": [
+   "dxi-white-scat.webp"
+  ],
+  "dxi_two_toe_prints": [
+   "dxi-two-toe-prints.webp"
+  ],
+  "dxi_dust_bath": [
+   "dxi-dust-bath.webp"
+  ],
+  "dxi_wallow": [
+   "dxi-wallow.webp"
+  ],
+  "dxi_spread_dung": [
+   "dxi-spread-dung.webp"
+  ],
+  "dxi_browse_line": [
+   "dxi-browse-line.webp"
+  ],
+  "dxi_round_prints": [
+   "dxi-round-prints.webp"
+  ],
+  "dxi_dung_ball": [
+   "dxi-dung-ball.webp"
+  ],
+  "w_plane": [
+   "w-plane.webp"
+  ],
+  "ghud_far": [
+   "ghud-far.webp"
+  ],
+  "ghud_near": [
+   "ghud-near.webp"
   ]
  },
  "weights": {
@@ -2024,11 +2105,11 @@
    "isle-p14.webp"
   ],
   "walk": "isle-walk.png",
-  "sea": "#7292b4",
+  "sea": "#2476ac",
   "w": 1536,
   "h": 1024,
   "groundN": "isle-ground-n.webp",
-  "seaN": "#1f2e60",
+  "seaN": "#182c5c",
   "propsN": [
    "isle-pn0.webp",
    "isle-pn1.webp",
@@ -2053,15 +2134,86 @@
    "isle-cl2.webp",
    "isle-cl3.webp"
   ],
-  "nbs": {
-   "alpine": "isle-nb-alpine.webp",
-   "taiga": "isle-nb-taiga.webp",
-   "desert": "isle-nb-desert.webp",
-   "savanna": "isle-nb-savanna.webp",
-   "rainforest": "isle-nb-rainforest.webp",
-   "wetland": "isle-nb-wetland.webp"
+  "arch": {
+   "sea": "arch-sea.webp",
+   "seaN": "arch-sea-n.webp",
+   "banks": [
+    {
+     "f": "arch-c0.webp",
+     "n": "arch-c0-n.webp",
+     "x": -114.8,
+     "y": -742.6,
+     "w": 677.8,
+     "h": 409.3
+    },
+    {
+     "f": "arch-c1.webp",
+     "n": "arch-c1-n.webp",
+     "x": 1105.6,
+     "y": -346.3,
+     "w": 613.0,
+     "h": 411.1
+    },
+    {
+     "f": "arch-c2.webp",
+     "n": "arch-c2-n.webp",
+     "x": 720.4,
+     "y": -868.5,
+     "w": 974.1,
+     "h": 513.0
+    },
+    {
+     "f": "arch-c3.webp",
+     "n": "arch-c3-n.webp",
+     "x": -120.4,
+     "y": -750.0,
+     "w": 683.3,
+     "h": 424.1
+    },
+    {
+     "f": "arch-c4.webp",
+     "n": "arch-c4-n.webp",
+     "x": 400.0,
+     "y": -1335.2,
+     "w": 735.2,
+     "h": 468.5
+    },
+    {
+     "f": "arch-c5.webp",
+     "n": "arch-c5-n.webp",
+     "x": -133.3,
+     "y": -1187.0,
+     "w": 542.6,
+     "h": 409.3
+    },
+    {
+     "f": "arch-c6.webp",
+     "n": "arch-c6-n.webp",
+     "x": 1135.2,
+     "y": -1211.1,
+     "w": 570.4,
+     "h": 368.5
+    }
+   ],
+   "home": {
+    "f": "arch-home.webp",
+    "n": "arch-home-n.webp",
+    "x": -7.4,
+    "y": 77.8,
+    "w": 1563.0,
+    "h": 913.0
+   },
+   "far": {
+    "savanna": {
+     "f": "arch-f-savanna.webp",
+     "n": "arch-f-savanna-n.webp",
+     "x": -37.6,
+     "y": 38.0,
+     "w": 1575.8,
+     "h": 1030.4
+    }
+   }
   },
-  "arch": "isle-arch.webp",
   "peds": [
    "isle-ped0.webp",
    "isle-ped1.webp",
@@ -2073,7 +2225,7 @@
   "savanna": {
    "w": 1536,
    "h": 1024,
-   "sea": "#799ec5",
+   "sea": "#2476ac",
    "props": [
     "isle-sv-p0.webp",
     "isle-sv-p1.webp",
@@ -2081,7 +2233,8 @@
     "isle-sv-p3.webp",
     "isle-sv-p4.webp",
     "isle-sv-p5.webp",
-    "isle-sv-p6.webp"
+    "isle-sv-p6.webp",
+    "isle-sv-p7.webp"
    ],
    "propsN": [
     "isle-sv-pn0.webp",
@@ -2090,12 +2243,15 @@
     "isle-sv-pn3.webp",
     "isle-sv-pn4.webp",
     "isle-sv-pn5.webp",
-    "isle-sv-pn6.webp"
+    "isle-sv-pn6.webp",
+    "isle-sv-pn7.webp"
    ],
    "ground": "isle-sv-ground.webp",
-   "seaN": "#1b2c5d",
+   "seaN": "#182c5c",
    "groundN": "isle-sv-ground-n.webp",
-   "walk": "isle-sv-walk.png"
+   "walk": "isle-sv-walk.png",
+   "groundS": "isle-sv-ground-s.webp",
+   "groundSN": "isle-sv-ground-sn.webp"
   }
  },
  "world": {

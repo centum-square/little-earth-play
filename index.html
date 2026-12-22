@@ -942,6 +942,8 @@
   #s1.gworld .wview { position:absolute; inset:0; overflow:hidden; }
   #s1.gworld .wlay { position:absolute; left:0; top:0; will-change:transform; }
   #s1.gworld .wmap { display:block; width:100%; height:100%; pointer-events:none; -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); }
+  #s1.gworld .wroute { position:absolute; left:0; top:0; pointer-events:none; z-index:2; } #s1.gworld .wplane { position:absolute; left:0; top:0; width:46px; pointer-events:none; z-index:3; filter:drop-shadow(0 7px 3px rgba(40,25,15,.35)); } /* 지도 위 경비행기(12-22) */
+  #s1.gworld .wcard.leave { transform:translateY(150%); transition:transform .3s ease-in; } .wcover { position:absolute; inset:0; z-index:60; }
   #s1.gworld .wpin { position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; padding:0; border:0; background:var(--ui6-wround) center/contain no-repeat; display:grid; place-items:center; filter:drop-shadow(0 2px 3px rgba(60,32,24,.3)); cursor:pointer; transition:transform .15s; }
   #s1.gworld .wview.night .wlock img { filter:brightness(.72) saturate(.85) drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-06 밤 지도: 낮 그림인 구름이 튀지 않게 */
   #s1.gworld .wview.night .wpin { filter:drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-08 사용자 A안: 지역 버튼은 누르는 UI라 밤에도 낮 색(카드 · 탭 · 자물쇠 배지처럼), 그림자만 밤 색 */
@@ -951,7 +953,19 @@
   #s1.gworld .wlock img { width:100%; height:100%; object-fit:contain; pointer-events:none; filter:drop-shadow(0 2px 3px rgba(60,32,24,.25)); }
   #s1.gworld .wlock::after { content:''; position:absolute; right:2px; bottom:0; width:22px; height:22px; border-radius:50%; background:#fff6ea var(--ui6-hublock) center/13px auto no-repeat; box-shadow:0 1px 3px rgba(60,32,24,.4); pointer-events:none; } /* 4차 #16 A안: 잠긴 지역 = 구름 + 구석 자물쇠 배지(관리동 잠금 그림) */
   #s1.gworld .wcard { position:absolute; left:12px; right:12px; bottom:calc(var(--navH) + 8px); z-index:5; box-sizing:border-box; color:var(--g-ink); font-family:var(--fsk2); }
-  body:has(#s1.gworld.on) .toast.up { bottom:calc(var(--navH) + 189px); } /* 세계 지도: 토스트(아직 갈 수 없다)는 지역 카드(높이 약 169) 위 12px */
+  body:has(#s1.gworld.on) .toast.up { bottom:calc(var(--navH) + var(--wcardH, 169px) + 20px); } /* 세계 지도: 토스트(아직 갈 수 없다)는 지역 카드(높이 약 169) 위 12px */
+  /* 지역 카드 대표 동물 · 기믹 칩(12-22, D3 B안) */
+  #s1.gworld .wfacts { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:0 0 12px; }
+  #s1.gworld .wfaces { display:flex; gap:6px; } #s1.gworld .wfaces i { width:44px; height:44px; display:grid; place-items:center; border-radius:10px; background:#efe3cd; overflow:hidden; } #s1.gworld .wfaces img { width:38px; height:38px; object-fit:contain; image-rendering:auto; } #s1.gworld .wfaces img.sil { filter:brightness(0) invert(17%) sepia(33%) saturate(1500%) hue-rotate(345deg) opacity(.8); }
+  #s1.gworld .wtags { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; } #s1.gworld .wtag { display:inline-flex; align-items:center; gap:4px; height:26px; padding:0 10px; border-radius:13px; background:#efe3cd; font:400 13px/1 var(--fsk2); color:var(--g-ink); white-space:nowrap; } #s1.gworld .wtag img { width:16px; height:16px; object-fit:contain; }
+  #s1.gworld .wcard .btn.short { filter:grayscale(.75) opacity(.75); }
+  #s1.gworld .wlock { transition:transform .15s; } #s1.gworld .wlock.on { transform:scale(1.25); }
+  /* 지역 열림: 구름이 양옆으로 갈라지고 배지가 나옴 */
+  #s1.gworld .wlock.open::after { display:none; } #s1.gworld .wlock.open > img { position:absolute; inset:0; animation:wclL 1.1s ease-in forwards; -webkit-mask-image:linear-gradient(90deg,#000 34%,transparent 62%); mask-image:linear-gradient(90deg,#000 34%,transparent 62%); } #s1.gworld .wlock.open > img.r { animation-name:wclR; -webkit-mask-image:linear-gradient(270deg,#000 34%,transparent 62%); mask-image:linear-gradient(270deg,#000 34%,transparent 62%); }
+  #s1.gworld .wlock .wpin.pop { left:50%; top:50%; animation:wpop .45s .5s cubic-bezier(.3,1.6,.5,1) both; }
+  @keyframes wclL { to { transform:translateX(-46px); opacity:0; } } @keyframes wclR { to { transform:translateX(46px); opacity:0; } } @keyframes wpop { from { transform:scale(0); } to { transform:scale(1); } }
+  /* 도감 지역 고르기(12-22) */
+  #s7 .dexrg { display:flex; gap:6px; margin:4px 0 8px; } #s7 .dexrg button { min-height:44px; padding:0 14px; border:0; border-radius:22px; background:#efd9b0; color:var(--g-ink2, #6b4a30); font:400 14px/1 var(--fsk2, inherit); } #s7 .dexrg button.on { background:#5a301a; color:#fff3e2; }
   #s1.gworld .wcard h3 { margin:0; font:400 20px/1.25 var(--fsk2); color:var(--g-ink); }
   #s1.gworld .wcard p { margin:4px 0 12px; font:400 15px/1.5 var(--fsk2); color:var(--g-ink2); word-break:keep-all; }
   #s1.gworld .wcard .btn { position:relative; width:100%; height:var(--g-btn-l); margin:0; padding:0; border-style:solid !important; border-width:0 25px !important; border-image:var(--ui6-bmain) 0 50 fill / 0 25px stretch !important; border-radius:0 !important; background:none !important; box-shadow:none !important; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font:400 16px/1 var(--fsk2); color:#fff3e2; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); }
@@ -978,6 +992,7 @@
   html.skx #hud .ghud .gl, html.skx #hud .ghud .gc { padding:0 12px; gap:5px; border-radius:20px; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); }
   html.skx .donate.gdon { display:flex; align-items:center; gap:6px; height:40px; box-sizing:border-box; padding:0 16px; border:0; border-image:none; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); } html.skx .donate.gdon img { width:20px; height:20px; object-fit:contain; } /* 11-29: 메일 72×54가 찌그러지지 않게(위 줄 메일과 같은 그림) */ /* 후원 받기 G(11-27 D2) = 위 한 줄 Lv · 코인과 같은 갈색 이름표 + 메일 아이콘, 높이 40 · 탭과 12px(11-14) */
   .donate .gg { display:inline-block; position:relative; width:46px; height:8px; margin-left:4px; vertical-align:middle; border-radius:4px; background:rgba(255,243,226,.25); overflow:hidden; } .donate .gg i { position:absolute; left:0; top:0; bottom:0; width:0; border-radius:4px; background:#f2b46a; }
+  .isleBtn { position:absolute; z-index:4; height:40px; box-sizing:border-box; padding:0 14px; border:0; border-radius:20px !important; background:#5a301a; color:#fff3e2; font:400 15px/1 var(--fsk2); white-space:nowrap; box-shadow:0 2px 4px rgba(30,16,8,.3); pointer-events:auto; } .isleBtn.back { left:12px; top:calc(env(safe-area-inset-top) + 62px); } .isleBtn.far { right:12px; bottom:calc(var(--navH) + 8px); } html.skx .isleBtn.ico { width:40px; padding:0; border-radius:0 !important; background:var(--ui6-tile) center/contain no-repeat; box-shadow:none; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); display:flex; align-items:center; justify-content:center; } html.skx .isleBtn.ico:active { transform:translateY(1px); } .isleBtn.ico img { width:24px; height:24px; object-fit:contain; } /* 12-22 섬 나가기 = 후원 받기와 같은 갈색 이름표 · 화면 거리 = 표시할 친구(gisle)와 같은 칸 */
   html.skx .donate.gdon.full { background:#d1704c; } .donate.full .gg { display:none; } /* 12-08 사용자 B+C안: 게이지 = 쌓인 시간, 하루치 가득 = 테라코타(탐험 목표 원판과 같은 #d1704c) · 게이지 뺌(사용자: 색으로 충분), 리틀어스 탭 점과 같이 켜짐 */
   html.skx #hud .ghud .gc { height:36px; align-self:center; } /* 11-29: 타일 버튼은 크림 테 2.3px 안 갈색 몸통이 35.4px라 40px 통갈색 코인이 더 높아 보였음 → 36px, 세로 가운데 */
   html.skx #hud .ghud .gl { padding:0; border:13px solid transparent; border-image:var(--ui6-tile) 34 fill / 13px stretch; border-radius:0; background:none; box-shadow:none; filter:drop-shadow(0 3px 4px rgba(60,32,24,.3)); } /* 11-29 B안: 눌리는 버튼은 메일 · 가방과 같은 타일 테두리(코인만 알약) */
@@ -1082,7 +1097,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-C0SGFw8Z.js"></script>
+  <script type="module" crossorigin src="./assets/index-CQ5JWoo6.js"></script>
 </head>
 <body>
 <div id="app">
