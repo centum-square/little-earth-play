@@ -767,6 +767,15 @@
   "dxi_fence_hair": [
    "dxi-fence-hair.webp"
   ],
+  "dxi_dig_holes": [
+   "dxi-dig-holes.webp"
+  ],
+  "dxi_toad_spawn": [
+   "dxi-toad-spawn.webp"
+  ],
+  "dxi_tadpoles": [
+   "dxi-tadpoles.webp"
+  ],
   "ghud_mail": [
    "ghud-mail.webp"
   ],
@@ -1047,14 +1056,26 @@
   "f_cut_plane": [
    "f-cut-plane.webp"
   ],
-  "dxi_dig_holes": [
-   "dxi-dig-holes.webp"
+  "pz_bg_savanna_t1": [
+   "pz-bg-savanna-t1.webp"
   ],
-  "dxi_toad_spawn": [
-   "dxi-toad-spawn.webp"
+  "pz_bg_savanna_t3": [
+   "pz-bg-savanna-t3.webp"
   ],
-  "dxi_tadpoles": [
-   "dxi-tadpoles.webp"
+  "pz_path_savanna": [
+   "pz-path-savanna.webp"
+  ],
+  "pz_path_savanna_n": [
+   "pz-path-savanna-n.webp"
+  ],
+  "cut_jeep": [
+   "cut-jeep.webp"
+  ],
+  "cut_jeep2": [
+   "cut-jeep2.webp"
+  ],
+  "f_cut_jeep": [
+   "f-cut-jeep.webp"
   ]
  },
  "weights": {
@@ -1739,6 +1760,247 @@
     "back1": "animal-armadillo-back1.webp",
     "back2": "animal-armadillo-back2.webp"
    }
+  ],
+  "giraffe": [
+   "animal-giraffe.webp",
+   1.35,
+   {
+    "sit": "animal-giraffe-sit.webp",
+    "sleep": "animal-giraffe-sleep.webp",
+    "pet": "animal-giraffe-pet.webp",
+    "startle": "animal-giraffe-startle.webp",
+    "walk1": "animal-giraffe-walk1.webp",
+    "walk2": "animal-giraffe-walk2.webp",
+    "act1": "animal-giraffe-act1.webp",
+    "front1": "animal-giraffe-front1.webp",
+    "front2": "animal-giraffe-front2.webp",
+    "back1": "animal-giraffe-back1.webp",
+    "back2": "animal-giraffe-back2.webp"
+   }
+  ],
+  "meerkat": [
+   "animal-meerkat.webp",
+   0.66,
+   {
+    "sit": "animal-meerkat-sit.webp",
+    "sleep": "animal-meerkat-sleep.webp",
+    "pet": "animal-meerkat-pet.webp",
+    "startle": "animal-meerkat-startle.webp",
+    "walk1": "animal-meerkat-walk1.webp",
+    "walk2": "animal-meerkat-walk2.webp",
+    "act1": "animal-meerkat-act1.webp",
+    "front1": "animal-meerkat-front1.webp",
+    "front2": "animal-meerkat-front2.webp",
+    "back1": "animal-meerkat-back1.webp",
+    "back2": "animal-meerkat-back2.webp"
+   }
+  ],
+  "plains_zebra": [
+   "animal-plains_zebra.webp",
+   1.1,
+   {
+    "sit": "animal-plains_zebra-sit.webp",
+    "sleep": "animal-plains_zebra-sleep.webp",
+    "pet": "animal-plains_zebra-pet.webp",
+    "startle": "animal-plains_zebra-startle.webp",
+    "walk1": "animal-plains_zebra-walk1.webp",
+    "walk2": "animal-plains_zebra-walk2.webp",
+    "act1": "animal-plains_zebra-act1.webp",
+    "front1": "animal-plains_zebra-front1.webp",
+    "front2": "animal-plains_zebra-front2.webp",
+    "back1": "animal-plains_zebra-back1.webp",
+    "back2": "animal-plains_zebra-back2.webp"
+   }
+  ],
+  "thomsons_gazelle": [
+   "animal-thomsons_gazelle.webp",
+   0.76,
+   {
+    "sit": "animal-thomsons_gazelle-sit.webp",
+    "sleep": "animal-thomsons_gazelle-sleep.webp",
+    "pet": "animal-thomsons_gazelle-pet.webp",
+    "startle": "animal-thomsons_gazelle-startle.webp",
+    "walk1": "animal-thomsons_gazelle-walk1.webp",
+    "walk2": "animal-thomsons_gazelle-walk2.webp",
+    "act1": "animal-thomsons_gazelle-act1.webp",
+    "front1": "animal-thomsons_gazelle-front1.webp",
+    "front2": "animal-thomsons_gazelle-front2.webp",
+    "back1": "animal-thomsons_gazelle-back1.webp",
+    "back2": "animal-thomsons_gazelle-back2.webp"
+   }
+  ],
+  "warthog": [
+   "animal-warthog.webp",
+   0.9,
+   {
+    "sit": "animal-warthog-sit.webp",
+    "sleep": "animal-warthog-sleep.webp",
+    "pet": "animal-warthog-pet.webp",
+    "startle": "animal-warthog-startle.webp",
+    "walk1": "animal-warthog-walk1.webp",
+    "walk2": "animal-warthog-walk2.webp",
+    "act1": "animal-warthog-act1.webp",
+    "front1": "animal-warthog-front1.webp",
+    "front2": "animal-warthog-front2.webp",
+    "back1": "animal-warthog-back1.webp",
+    "back2": "animal-warthog-back2.webp"
+   }
+  ],
+  "african_elephant": [
+   "animal-african_elephant.webp",
+   1.35,
+   {
+    "sit": "animal-african_elephant-sit.webp",
+    "sleep": "animal-african_elephant-sleep.webp",
+    "pet": "animal-african_elephant-pet.webp",
+    "startle": "animal-african_elephant-startle.webp",
+    "walk1": "animal-african_elephant-walk1.webp",
+    "walk2": "animal-african_elephant-walk2.webp",
+    "act1": "animal-african_elephant-act1.webp",
+    "act2": "animal-african_elephant-act2.webp",
+    "front1": "animal-african_elephant-front1.webp",
+    "front2": "animal-african_elephant-front2.webp",
+    "back1": "animal-african_elephant-back1.webp",
+    "back2": "animal-african_elephant-back2.webp"
+   }
+  ],
+  "bat_eared_fox": [
+   "animal-bat_eared_fox.webp",
+   0.76,
+   {
+    "sit": "animal-bat_eared_fox-sit.webp",
+    "sleep": "animal-bat_eared_fox-sleep.webp",
+    "pet": "animal-bat_eared_fox-pet.webp",
+    "startle": "animal-bat_eared_fox-startle.webp",
+    "walk1": "animal-bat_eared_fox-walk1.webp",
+    "walk2": "animal-bat_eared_fox-walk2.webp",
+    "act1": "animal-bat_eared_fox-act1.webp",
+    "front1": "animal-bat_eared_fox-front1.webp",
+    "front2": "animal-bat_eared_fox-front2.webp",
+    "back1": "animal-bat_eared_fox-back1.webp",
+    "back2": "animal-bat_eared_fox-back2.webp"
+   }
+  ],
+  "cheetah": [
+   "animal-cheetah.webp",
+   0.9,
+   {
+    "sit": "animal-cheetah-sit.webp",
+    "sleep": "animal-cheetah-sleep.webp",
+    "pet": "animal-cheetah-pet.webp",
+    "startle": "animal-cheetah-startle.webp",
+    "walk1": "animal-cheetah-walk1.webp",
+    "walk2": "animal-cheetah-walk2.webp",
+    "act1": "animal-cheetah-act1.webp",
+    "act2": "animal-cheetah-act2.webp",
+    "front1": "animal-cheetah-front1.webp",
+    "front2": "animal-cheetah-front2.webp",
+    "back1": "animal-cheetah-back1.webp",
+    "back2": "animal-cheetah-back2.webp"
+   }
+  ],
+  "hippo": [
+   "animal-hippo.webp",
+   1.35,
+   {
+    "sit": "animal-hippo-sit.webp",
+    "sleep": "animal-hippo-sleep.webp",
+    "pet": "animal-hippo-pet.webp",
+    "startle": "animal-hippo-startle.webp",
+    "walk1": "animal-hippo-walk1.webp",
+    "walk2": "animal-hippo-walk2.webp",
+    "act1": "animal-hippo-act1.webp",
+    "front1": "animal-hippo-front1.webp",
+    "front2": "animal-hippo-front2.webp",
+    "back1": "animal-hippo-back1.webp",
+    "back2": "animal-hippo-back2.webp"
+   }
+  ],
+  "lion": [
+   "animal-lion.webp",
+   1.1,
+   {
+    "sit": "animal-lion-sit.webp",
+    "sleep": "animal-lion-sleep.webp",
+    "pet": "animal-lion-pet.webp",
+    "startle": "animal-lion-startle.webp",
+    "walk1": "animal-lion-walk1.webp",
+    "walk2": "animal-lion-walk2.webp",
+    "act1": "animal-lion-act1.webp",
+    "front1": "animal-lion-front1.webp",
+    "front2": "animal-lion-front2.webp",
+    "back1": "animal-lion-back1.webp",
+    "back2": "animal-lion-back2.webp"
+   }
+  ],
+  "ostrich": [
+   "animal-ostrich.webp",
+   1.1,
+   {
+    "sit": "animal-ostrich-sit.webp",
+    "sleep": "animal-ostrich-sleep.webp",
+    "pet": "animal-ostrich-pet.webp",
+    "startle": "animal-ostrich-startle.webp",
+    "walk1": "animal-ostrich-walk1.webp",
+    "walk2": "animal-ostrich-walk2.webp",
+    "act1": "animal-ostrich-act1.webp",
+    "front1": "animal-ostrich-front1.webp",
+    "front2": "animal-ostrich-front2.webp",
+    "back1": "animal-ostrich-back1.webp",
+    "back2": "animal-ostrich-back2.webp"
+   }
+  ],
+  "spotted_hyena": [
+   "animal-spotted_hyena.webp",
+   0.9,
+   {
+    "sit": "animal-spotted_hyena-sit.webp",
+    "sleep": "animal-spotted_hyena-sleep.webp",
+    "pet": "animal-spotted_hyena-pet.webp",
+    "startle": "animal-spotted_hyena-startle.webp",
+    "walk1": "animal-spotted_hyena-walk1.webp",
+    "walk2": "animal-spotted_hyena-walk2.webp",
+    "act1": "animal-spotted_hyena-act1.webp",
+    "front1": "animal-spotted_hyena-front1.webp",
+    "front2": "animal-spotted_hyena-front2.webp",
+    "back1": "animal-spotted_hyena-back1.webp",
+    "back2": "animal-spotted_hyena-back2.webp"
+   }
+  ],
+  "white_rhino": [
+   "animal-white_rhino.webp",
+   1.35,
+   {
+    "sit": "animal-white_rhino-sit.webp",
+    "sleep": "animal-white_rhino-sleep.webp",
+    "pet": "animal-white_rhino-pet.webp",
+    "startle": "animal-white_rhino-startle.webp",
+    "walk1": "animal-white_rhino-walk1.webp",
+    "walk2": "animal-white_rhino-walk2.webp",
+    "act1": "animal-white_rhino-act1.webp",
+    "act2": "animal-white_rhino-act2.webp",
+    "front1": "animal-white_rhino-front1.webp",
+    "front2": "animal-white_rhino-front2.webp",
+    "back1": "animal-white_rhino-back1.webp",
+    "back2": "animal-white_rhino-back2.webp"
+   }
+  ],
+  "lioness": [
+   "animal-lioness.webp",
+   1.1,
+   {
+    "sit": "animal-lioness-sit.webp",
+    "sleep": "animal-lioness-sleep.webp",
+    "pet": "animal-lioness-pet.webp",
+    "startle": "animal-lioness-startle.webp",
+    "walk1": "animal-lioness-walk1.webp",
+    "walk2": "animal-lioness-walk2.webp",
+    "act1": "animal-lioness-act1.webp",
+    "front1": "animal-lioness-front1.webp",
+    "front2": "animal-lioness-front2.webp",
+    "back1": "animal-lioness-back1.webp",
+    "back2": "animal-lioness-back2.webp"
+   }
   ]
  },
  "hero": "hero-right.webp",
@@ -1806,6 +2068,35 @@
    "isle-ped2.webp",
    "isle-ped3.webp"
   ]
+ },
+ "isles": {
+  "savanna": {
+   "w": 1536,
+   "h": 1024,
+   "sea": "#799ec5",
+   "props": [
+    "isle-sv-p0.webp",
+    "isle-sv-p1.webp",
+    "isle-sv-p2.webp",
+    "isle-sv-p3.webp",
+    "isle-sv-p4.webp",
+    "isle-sv-p5.webp",
+    "isle-sv-p6.webp"
+   ],
+   "propsN": [
+    "isle-sv-pn0.webp",
+    "isle-sv-pn1.webp",
+    "isle-sv-pn2.webp",
+    "isle-sv-pn3.webp",
+    "isle-sv-pn4.webp",
+    "isle-sv-pn5.webp",
+    "isle-sv-pn6.webp"
+   ],
+   "ground": "isle-sv-ground.webp",
+   "seaN": "#1b2c5d",
+   "groundN": "isle-sv-ground-n.webp",
+   "walk": "isle-sv-walk.png"
+  }
  },
  "world": {
   "ar": 1.4783,
@@ -2009,6 +2300,211 @@
     "meetbush-0-n.webp",
     "meetbush-1-n.webp"
    ]
+  }
+ },
+ "kits": {
+  "savanna": {
+   "ground": {
+    "grass": "sv-g-grass.webp",
+    "path": "sv-g-path.webp",
+    "flower": "sv-g-flower.webp",
+    "water": "sv-g-water.webp"
+   },
+   "sprites": {
+    "tree": [
+     "sv-tree-0.webp",
+     "sv-tree-1.webp"
+    ],
+    "pine": [
+     "sv-pine-0.webp",
+     "sv-pine-1.webp",
+     "sv-pine-2.webp"
+    ],
+    "boulder": [
+     "sv-boulder-0.webp",
+     "sv-boulder-1.webp"
+    ],
+    "mound": [
+     "sv-mound-0.webp",
+     "sv-mound-1.webp",
+     "sv-mound-2.webp",
+     "sv-mound-3.webp",
+     "sv-mound-4.webp"
+    ],
+    "bush": [
+     "sv-bush-0.webp"
+    ],
+    "tuft": [
+     "sv-tuft-0.webp"
+    ],
+    "flower": [
+     "sv-flower-0.webp"
+    ],
+    "pebble": [
+     "sv-pebble-0.webp"
+    ],
+    "rock": [
+     "sv-rock-0.webp"
+    ],
+    "small": [
+     "sv-small-0.webp",
+     "sv-small-1.webp"
+    ],
+    "stump": [
+     "sv-stump-0.webp"
+    ],
+    "reed": [
+     "sv-reed-0.webp"
+    ],
+    "meetbush": [
+     "sv-meetbush-0.webp"
+    ],
+    "pond": [
+     "sv-pond-0.webp",
+     "sv-pond-1.webp"
+    ],
+    "hide_waterhole": [
+     "sv-hide-waterhole-0.webp"
+    ],
+    "hide_burrows": [
+     "sv-hide-burrows-0.webp"
+    ],
+    "hidebase_burrows": [
+     "sv-hidebase-burrows.webp"
+    ],
+    "hideleaf_burrows": [
+     "sv-hideleaf-burrows.webp"
+    ],
+    "hide_grassland": [
+     "sv-hide-grassland-0.webp"
+    ],
+    "hide_kopje": [
+     "sv-hide-kopje-0.webp"
+    ],
+    "hidebase_kopje": [
+     "sv-hidebase-kopje.webp"
+    ],
+    "hideleaf_kopje": [
+     "sv-hideleaf-kopje.webp"
+    ],
+    "hide_acacia": [
+     "sv-hide-acacia-0.webp"
+    ],
+    "hidebase_acacia": [
+     "sv-hidebase-acacia.webp"
+    ],
+    "hideleaf_acacia": [
+     "sv-hideleaf-acacia.webp"
+    ]
+   },
+   "weights": {
+    "tree": [
+     2,
+     2
+    ],
+    "mound": [
+     2,
+     2,
+     1,
+     1,
+     1
+    ]
+   },
+   "night": {
+    "ground": {
+     "grass": "sv-g-grass-n.webp",
+     "path": "sv-g-path-n.webp",
+     "flower": "sv-g-flower-n.webp",
+     "water": "sv-g-water-n.webp"
+    },
+    "sprites": {
+     "tree": [
+      "sv-tree-0-n.webp",
+      "sv-tree-1-n.webp"
+     ],
+     "pine": [
+      "sv-pine-0-n.webp",
+      "sv-pine-1-n.webp",
+      "sv-pine-2-n.webp"
+     ],
+     "boulder": [
+      "sv-boulder-0-n.webp",
+      "sv-boulder-1-n.webp"
+     ],
+     "mound": [
+      "sv-mound-0-n.webp",
+      "sv-mound-1-n.webp",
+      "sv-mound-2-n.webp",
+      "sv-mound-3-n.webp",
+      "sv-mound-4-n.webp"
+     ],
+     "bush": [
+      "sv-bush-0-n.webp"
+     ],
+     "tuft": [
+      "sv-tuft-0-n.webp"
+     ],
+     "flower": [
+      "sv-flower-0-n.webp"
+     ],
+     "pebble": [
+      "sv-pebble-0-n.webp"
+     ],
+     "rock": [
+      "sv-rock-0-n.webp"
+     ],
+     "small": [
+      "sv-small-0-n.webp",
+      "sv-small-1-n.webp"
+     ],
+     "stump": [
+      "sv-stump-0-n.webp"
+     ],
+     "reed": [
+      "sv-reed-0-n.webp"
+     ],
+     "meetbush": [
+      "sv-meetbush-0-n.webp"
+     ],
+     "pond": [
+      "sv-pond-0-n.webp",
+      "sv-pond-1-n.webp"
+     ],
+     "hide_waterhole": [
+      "sv-hide-waterhole-0-n.webp"
+     ],
+     "hide_burrows": [
+      "sv-hide-burrows-0-n.webp"
+     ],
+     "hidebase_burrows": [
+      "sv-hidebase-burrows-n.webp"
+     ],
+     "hideleaf_burrows": [
+      "sv-hideleaf-burrows-n.webp"
+     ],
+     "hide_grassland": [
+      "sv-hide-grassland-0-n.webp"
+     ],
+     "hide_kopje": [
+      "sv-hide-kopje-0-n.webp"
+     ],
+     "hidebase_kopje": [
+      "sv-hidebase-kopje-n.webp"
+     ],
+     "hideleaf_kopje": [
+      "sv-hideleaf-kopje-n.webp"
+     ],
+     "hide_acacia": [
+      "sv-hide-acacia-0-n.webp"
+     ],
+     "hidebase_acacia": [
+      "sv-hidebase-acacia-n.webp"
+     ],
+     "hideleaf_acacia": [
+      "sv-hideleaf-acacia-n.webp"
+     ]
+    }
+   }
   }
  }
 }
