@@ -2105,7 +2105,7 @@
    "isle-p14.webp"
   ],
   "walk": "isle-walk.png",
-  "sea": "#2476ac",
+  "sea": "#7495ba",
   "w": 1536,
   "h": 1024,
   "groundN": "isle-ground-n.webp",
@@ -2229,7 +2229,7 @@
   "savanna": {
    "w": 1536,
    "h": 1024,
-   "sea": "#2476ac",
+   "sea": "#7495ba",
    "props": [
     "isle-sv-p0.webp",
     "isle-sv-p1.webp",
