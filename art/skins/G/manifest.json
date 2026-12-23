@@ -2195,6 +2195,10 @@
      "h": 368.5
     }
    ],
+   "bridge": {
+    "f": "arch-bridge.webp",
+    "n": "arch-bridge-n.webp"
+   },
    "home": {
     "f": "arch-home.webp",
     "n": "arch-home-n.webp",
@@ -2660,7 +2664,12 @@
       "sv-hideleaf-acacia-n.webp"
      ]
     }
-   }
+   },
+   "edge": [
+    "rgb(134,84,40)",
+    0.8,
+    0.05
+   ]
   }
  }
 }
