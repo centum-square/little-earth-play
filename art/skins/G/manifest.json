@@ -2671,5 +2671,59 @@
     0.05
    ]
   }
+ },
+ "photos": {
+  "plains_zebra": [
+   "photo-plains_zebra-0.webp",
+   "photo-plains_zebra-1.webp"
+  ],
+  "amur_tiger": [
+   "photo-amur_tiger-0.webp",
+   "photo-amur_tiger-1.webp"
+  ],
+  "red_deer": [
+   "photo-red_deer-0.webp",
+   "photo-red_deer-1.webp"
+  ],
+  "lion": [
+   "photo-lion-0.webp",
+   "photo-lion-1.webp"
+  ],
+  "black_bear": [
+   "photo-black_bear-0.webp",
+   "photo-black_bear-1.webp"
+  ],
+  "ostrich": [
+   "photo-ostrich-0.webp",
+   "photo-ostrich-1.webp"
+  ],
+  "marsican_bear": [
+   "photo-marsican_bear-0.webp",
+   "photo-marsican_bear-1.webp"
+  ],
+  "lioness": [
+   "photo-lioness-0.webp",
+   "photo-lioness-1.webp"
+  ],
+  "giant_panda": [
+   "photo-giant_panda-0.webp",
+   "photo-giant_panda-1.webp"
+  ],
+  "white_rhino": [
+   "photo-white_rhino-0.webp",
+   "photo-white_rhino-1.webp"
+  ],
+  "hippo": [
+   "photo-hippo-0.webp",
+   "photo-hippo-1.webp"
+  ],
+  "giraffe": [
+   "photo-giraffe-0.webp",
+   "photo-giraffe-1.webp"
+  ],
+  "african_elephant": [
+   "photo-african_elephant-0.webp",
+   "photo-african_elephant-1.webp"
+  ]
  }
 }

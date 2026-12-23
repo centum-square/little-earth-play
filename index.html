@@ -618,6 +618,7 @@
   html.skx :is(#s3,#s4) .exmeet .pph { position:absolute; left:6%; right:6%; top:10%; height:61%; border-radius:2px; overflow:hidden; background:#6f8a45 center/cover no-repeat; display:flex; align-items:flex-end; justify-content:center; padding-bottom:8%; }
   html.skx :is(#s3,#s4) .exmeet .pph > img, html.skx :is(#s3,#s4) .exmeet .pph > .spr { max-width:86%; max-height:74%; width:auto; height:auto; transition:filter .5s; filter:drop-shadow(0 2px 2px rgba(40,24,10,.3)); }
   html.skx :is(#s3,#s4) .exmeet .pph.sil > img, html.skx :is(#s3,#s4) .exmeet .pph.sil > .spr { filter:brightness(0) opacity(.55); }
+  html.skx :is(#s3,#s4) .exmeet .pph > img.part, html.skx #s6 .pph > img.part { position:absolute; inset:0; width:100%; height:100%; max-width:none; max-height:none; object-fit:cover; } /* 큰 동물 = 몸 일부 확대 사진, 칸 전체(12-23) */
   html.skx .pph.meadow { background-size:cover !important; background-position:50% 30% !important; } /* 폴라로이드 사진 = 퍼즐 노을 풀밭(지평선 · 해가 위쪽에, 11-20) */
   html.skx .cap img.rlf { width:15px; height:15px; vertical-align:-2px; } /* 희귀도 잎 그림 */
   html.skx #sheetBox .dxname .meta img.rlf { width:15px; height:15px; vertical-align:-2px; } /* 도감 상세 희귀도 잎(11-21) */
@@ -959,9 +960,10 @@
   #s1.gworld .wcard { position:absolute; left:12px; right:12px; bottom:calc(var(--navH) + 8px); z-index:5; box-sizing:border-box; color:var(--g-ink); font-family:var(--fsk2); }
   body:has(#s1.gworld.on) .toast.up { bottom:calc(var(--navH) + var(--wcardH, 169px) + 20px); } /* 세계 지도: 토스트(아직 갈 수 없다)는 지역 카드(높이 약 169) 위 12px */
   /* 지역 카드 대표 동물 · 기믹 칩(12-22, D3 B안) */
-  #s1.gworld .wtop { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:26px; }
+  #s1.gworld .wtop { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:30px; }
   #s1.gworld .wfaces { display:flex; justify-content:space-between; gap:6px; margin:0 0 12px; } #s1.gworld .wfaces i { flex:0 1 44px; min-width:0; height:44px; display:grid; place-items:center; border-radius:10px; background:#efe3cd; overflow:hidden; } #s1.gworld .wfaces img { width:38px; height:38px; object-fit:contain; image-rendering:auto; } #s1.gworld .wfaces img.sil { filter:brightness(0) invert(17%) sepia(33%) saturate(1500%) hue-rotate(345deg) opacity(.8); }
-  #s1.gworld .wtags { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; } #s1.gworld .wtag { display:inline-flex; align-items:center; gap:4px; height:26px; padding:0 10px; border-radius:13px; background:#efe3cd; font:400 13px/1 var(--fsk2); color:var(--g-ink); white-space:nowrap; } #s1.gworld .wtag img { width:16px; height:16px; object-fit:contain; }
+  #s1.gworld .wtags { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; } #s1.gworld .wtag { display:inline-flex; align-items:center; gap:5px; height:30px; padding:0 10px 0 7px; border-radius:15px; background:#efe3cd; font:400 13px/1 var(--fsk2); color:var(--g-ink); white-space:nowrap; } #s1.gworld .wtag img { width:24px; height:24px; object-fit:contain; } #s1.gworld .wtag img.paw { width:18px; height:18px; filter:brightness(.42) sepia(.6) saturate(1.6); } /* 12-23: 친구 = 발바닥(크림 그림을 짙은 갈색으로) · 기믹 = 퍼즐 판 그림 24px */
+  #s1.gworld .wcard .btn.go:has(.cnt) { flex-direction:row; } #s1.gworld .btn .cnt { display:inline-flex; align-items:center; gap:2px; height:20px; margin-left:6px; padding:0 7px 0 4px; border-radius:10px; background:#4a2a1a; color:var(--skcream); font-style:normal; font-size:13px; line-height:1; white-space:nowrap; } #s1.gworld .btn .cnt img.gem { width:14px; height:14px; margin:0; } /* 오늘의 보너스 = 결과 화면과 같은 선물 배지(12-23) */
   #s1.gworld .wcard .btn.short { filter:grayscale(.75) opacity(.75); }
   #s1.gworld .wlock { transition:transform .15s; } #s1.gworld .wlock.on { transform:scale(1.25); }
   /* 지역 열림: 구름이 양옆으로 갈라지고 배지가 나옴 */
@@ -1101,7 +1103,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-iSZw0jPF.js"></script>
+  <script type="module" crossorigin src="./assets/index-DtblYzqN.js"></script>
 </head>
 <body>
 <div id="app">
