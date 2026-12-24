@@ -2197,7 +2197,9 @@
    ],
    "bridge": {
     "f": "arch-bridge.webp",
-    "n": "arch-bridge-n.webp"
+    "n": "arch-bridge-n.webp",
+    "ff": "arch-bridge-far.webp",
+    "fn": "arch-bridge-far-n.webp"
    },
    "far": {
     "savanna": {
