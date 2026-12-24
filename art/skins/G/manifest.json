@@ -2199,23 +2199,23 @@
     "f": "arch-bridge.webp",
     "n": "arch-bridge-n.webp"
    },
-   "home": {
-    "f": "arch-home.webp",
-    "n": "arch-home-n.webp",
-    "x": -7.4,
-    "y": 77.8,
-    "w": 1563.0,
-    "h": 913.0
-   },
    "far": {
     "savanna": {
      "f": "arch-f-savanna.webp",
      "n": "arch-f-savanna-n.webp",
-     "x": -37.6,
-     "y": 41.3,
-     "w": 1575.8,
-     "h": 1026.9
+     "x": 8.0,
+     "y": 90.0,
+     "w": 1520.0,
+     "h": 904.0
     }
+   },
+   "home": {
+    "f": "arch-home.webp",
+    "n": "arch-home-n.webp",
+    "x": 25.2,
+    "y": 88.8,
+    "w": 1484.4,
+    "h": 879.6
    }
   },
   "peds": [
@@ -2255,7 +2255,139 @@
    "groundN": "isle-sv-ground-n.webp",
    "walk": "isle-sv-walk.png",
    "groundS": "isle-sv-ground-s.webp",
-   "groundSN": "isle-sv-ground-sn.webp"
+   "groundSN": "isle-sv-ground-sn.webp",
+   "plants": {
+    "f": "isle-sv-plants.webp",
+    "n": "isle-sv-plants-n.webp",
+    "frames": {
+     "aloe": [
+      2,
+      2,
+      132,
+      113
+     ],
+     "aloe1": [
+      138,
+      2,
+      100,
+      96
+     ],
+     "bush": [
+      242,
+      2,
+      100,
+      68
+     ],
+     "fan": [
+      346,
+      2,
+      116,
+      71
+     ],
+     "fl": [
+      2,
+      119,
+      120,
+      55
+     ],
+     "fs": [
+      126,
+      119,
+      96,
+      57
+     ],
+     "fw": [
+      226,
+      119,
+      128,
+      63
+     ],
+     "fy": [
+      358,
+      119,
+      124,
+      60
+     ],
+     "lily": [
+      2,
+      186,
+      124,
+      72
+     ],
+     "mat1": [
+      130,
+      186,
+      104,
+      53
+     ],
+     "mat2": [
+      238,
+      186,
+      144,
+      53
+     ],
+     "reed": [
+      386,
+      186,
+      108,
+      118
+     ],
+     "reed2": [
+      2,
+      308,
+      92,
+      87
+     ],
+     "ros": [
+      98,
+      308,
+      100,
+      60
+     ],
+     "sage": [
+      202,
+      308,
+      92,
+      53
+     ],
+     "t1": [
+      298,
+      308,
+      80,
+      46
+     ],
+     "t2": [
+      382,
+      308,
+      100,
+      51
+     ],
+     "t3": [
+      2,
+      399,
+      56,
+      38
+     ],
+     "t4": [
+      62,
+      399,
+      104,
+      51
+     ],
+     "tall": [
+      170,
+      399,
+      84,
+      89
+     ],
+     "thorn": [
+      258,
+      399,
+      108,
+      55
+     ]
+    }
+   }
   }
  },
  "world": {
@@ -2491,15 +2623,6 @@
      "sv-mound-3.webp",
      "sv-mound-4.webp"
     ],
-    "bush": [
-     "sv-bush-0.webp"
-    ],
-    "tuft": [
-     "sv-tuft-0.webp"
-    ],
-    "flower": [
-     "sv-flower-0.webp"
-    ],
     "pebble": [
      "sv-pebble-0.webp"
     ],
@@ -2512,9 +2635,6 @@
     ],
     "stump": [
      "sv-stump-0.webp"
-    ],
-    "reed": [
-     "sv-reed-0.webp"
     ],
     "meetbush": [
      "sv-meetbush-0.webp"
@@ -2555,9 +2675,49 @@
     ],
     "hideleaf_acacia": [
      "sv-hideleaf-acacia.webp"
+    ],
+    "tuft": [
+     "sv-tuft-0.webp",
+     "sv-tuft-1.webp",
+     "sv-tuft-2.webp",
+     "sv-tuft-3.webp",
+     "sv-tuft-4.webp"
+    ],
+    "flower": [
+     "sv-flower-0.webp",
+     "sv-flower-1.webp",
+     "sv-flower-2.webp",
+     "sv-flower-3.webp"
+    ],
+    "reed": [
+     "sv-reed-0.webp",
+     "sv-reed-1.webp"
+    ],
+    "bush": [
+     "sv-bush-0.webp",
+     "sv-bush-1.webp",
+     "sv-bush-2.webp"
     ]
    },
    "weights": {
+    "tuft": [
+     3,
+     3,
+     4,
+     1.5,
+     1.5
+    ],
+    "flower": [
+     1.5,
+     2,
+     2,
+     3
+    ],
+    "bush": [
+     1,
+     1,
+     1
+    ],
     "tree": [
      2,
      2
@@ -2598,15 +2758,6 @@
       "sv-mound-3-n.webp",
       "sv-mound-4-n.webp"
      ],
-     "bush": [
-      "sv-bush-0-n.webp"
-     ],
-     "tuft": [
-      "sv-tuft-0-n.webp"
-     ],
-     "flower": [
-      "sv-flower-0-n.webp"
-     ],
      "pebble": [
       "sv-pebble-0-n.webp"
      ],
@@ -2619,9 +2770,6 @@
      ],
      "stump": [
       "sv-stump-0-n.webp"
-     ],
-     "reed": [
-      "sv-reed-0-n.webp"
      ],
      "meetbush": [
       "sv-meetbush-0-n.webp"
@@ -2662,13 +2810,36 @@
      ],
      "hideleaf_acacia": [
       "sv-hideleaf-acacia-n.webp"
+     ],
+     "tuft": [
+      "sv-tuft-0-n.webp",
+      "sv-tuft-1-n.webp",
+      "sv-tuft-2-n.webp",
+      "sv-tuft-3-n.webp",
+      "sv-tuft-4-n.webp"
+     ],
+     "flower": [
+      "sv-flower-0-n.webp",
+      "sv-flower-1-n.webp",
+      "sv-flower-2-n.webp",
+      "sv-flower-3-n.webp"
+     ],
+     "reed": [
+      "sv-reed-0-n.webp",
+      "sv-reed-1-n.webp"
+     ],
+     "bush": [
+      "sv-bush-0-n.webp",
+      "sv-bush-1-n.webp",
+      "sv-bush-2-n.webp"
      ]
     }
    },
    "edge": [
-    "rgb(134,84,40)",
-    0.8,
-    0.05
+    "rgb(196,142,74)",
+    0.45,
+    0.03,
+    0.16
    ]
   }
  },
