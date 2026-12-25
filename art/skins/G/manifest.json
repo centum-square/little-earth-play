@@ -2082,6 +2082,197 @@
     "back1": "animal-lioness-back1.webp",
     "back2": "animal-lioness-back2.webp"
    }
+  ],
+  "aardvark": [
+   "animal-aardvark.webp",
+   0.9,
+   {
+    "sit": "animal-aardvark-sit.webp",
+    "sleep": "animal-aardvark-sleep.webp",
+    "pet": "animal-aardvark-pet.webp",
+    "startle": "animal-aardvark-startle.webp",
+    "walk1": "animal-aardvark-walk1.webp",
+    "walk2": "animal-aardvark-walk2.webp",
+    "act1": "animal-aardvark-act1.webp",
+    "front1": "animal-aardvark-front1.webp",
+    "front2": "animal-aardvark-front2.webp",
+    "back1": "animal-aardvark-back1.webp",
+    "back2": "animal-aardvark-back2.webp"
+   }
+  ],
+  "african_leopard": [
+   "animal-african_leopard.webp",
+   0.9,
+   {
+    "sit": "animal-african_leopard-sit.webp",
+    "sleep": "animal-african_leopard-sleep.webp",
+    "pet": "animal-african_leopard-pet.webp",
+    "startle": "animal-african_leopard-startle.webp",
+    "walk1": "animal-african_leopard-walk1.webp",
+    "walk2": "animal-african_leopard-walk2.webp",
+    "act1": "animal-african_leopard-act1.webp",
+    "act2": "animal-african_leopard-act2.webp",
+    "front1": "animal-african_leopard-front1.webp",
+    "front2": "animal-african_leopard-front2.webp",
+    "back1": "animal-african_leopard-back1.webp",
+    "back2": "animal-african_leopard-back2.webp"
+   }
+  ],
+  "african_wild_dog": [
+   "animal-african_wild_dog.webp",
+   0.9,
+   {
+    "sit": "animal-african_wild_dog-sit.webp",
+    "sleep": "animal-african_wild_dog-sleep.webp",
+    "pet": "animal-african_wild_dog-pet.webp",
+    "startle": "animal-african_wild_dog-startle.webp",
+    "walk1": "animal-african_wild_dog-walk1.webp",
+    "walk2": "animal-african_wild_dog-walk2.webp",
+    "act1": "animal-african_wild_dog-act1.webp",
+    "act2": "animal-african_wild_dog-act2.webp",
+    "front1": "animal-african_wild_dog-front1.webp",
+    "front2": "animal-african_wild_dog-front2.webp",
+    "back1": "animal-african_wild_dog-back1.webp",
+    "back2": "animal-african_wild_dog-back2.webp"
+   }
+  ],
+  "giant_anteater": [
+   "animal-giant_anteater.webp",
+   0.76,
+   {
+    "sit": "animal-giant_anteater-sit.webp",
+    "sleep": "animal-giant_anteater-sleep.webp",
+    "pet": "animal-giant_anteater-pet.webp",
+    "startle": "animal-giant_anteater-startle.webp",
+    "walk1": "animal-giant_anteater-walk1.webp",
+    "walk2": "animal-giant_anteater-walk2.webp",
+    "act1": "animal-giant_anteater-act1.webp",
+    "act2": "animal-giant_anteater-act2.webp",
+    "front1": "animal-giant_anteater-front1.webp",
+    "front2": "animal-giant_anteater-front2.webp",
+    "back1": "animal-giant_anteater-back1.webp",
+    "back2": "animal-giant_anteater-back2.webp"
+   }
+  ],
+  "ground_pangolin": [
+   "animal-ground_pangolin.webp",
+   0.66,
+   {
+    "sit": "animal-ground_pangolin-sit.webp",
+    "sleep": "animal-ground_pangolin-sleep.webp",
+    "pet": "animal-ground_pangolin-pet.webp",
+    "startle": "animal-ground_pangolin-startle.webp",
+    "walk1": "animal-ground_pangolin-walk1.webp",
+    "walk2": "animal-ground_pangolin-walk2.webp",
+    "act1": "animal-ground_pangolin-act1.webp",
+    "act2": "animal-ground_pangolin-act2.webp",
+    "front1": "animal-ground_pangolin-front1.webp",
+    "front2": "animal-ground_pangolin-front2.webp",
+    "back1": "animal-ground_pangolin-back1.webp",
+    "back2": "animal-ground_pangolin-back2.webp"
+   }
+  ],
+  "honey_badger": [
+   "animal-honey_badger.webp",
+   0.66,
+   {
+    "sit": "animal-honey_badger-sit.webp",
+    "sleep": "animal-honey_badger-sleep.webp",
+    "pet": "animal-honey_badger-pet.webp",
+    "startle": "animal-honey_badger-startle.webp",
+    "walk1": "animal-honey_badger-walk1.webp",
+    "walk2": "animal-honey_badger-walk2.webp",
+    "act1": "animal-honey_badger-act1.webp",
+    "front1": "animal-honey_badger-front1.webp",
+    "front2": "animal-honey_badger-front2.webp",
+    "back1": "animal-honey_badger-back1.webp",
+    "back2": "animal-honey_badger-back2.webp"
+   }
+  ],
+  "leopard_tortoise": [
+   "animal-leopard_tortoise.webp",
+   0.66,
+   {
+    "sit": "animal-leopard_tortoise-sit.webp",
+    "sleep": "animal-leopard_tortoise-sleep.webp",
+    "pet": "animal-leopard_tortoise-pet.webp",
+    "startle": "animal-leopard_tortoise-startle.webp",
+    "walk1": "animal-leopard_tortoise-walk1.webp",
+    "walk2": "animal-leopard_tortoise-walk2.webp",
+    "act1": "animal-leopard_tortoise-act1.webp",
+    "front1": "animal-leopard_tortoise-front1.webp",
+    "front2": "animal-leopard_tortoise-front2.webp",
+    "back1": "animal-leopard_tortoise-back1.webp",
+    "back2": "animal-leopard_tortoise-back2.webp"
+   }
+  ],
+  "maned_wolf": [
+   "animal-maned_wolf.webp",
+   1.1,
+   {
+    "sit": "animal-maned_wolf-sit.webp",
+    "sleep": "animal-maned_wolf-sleep.webp",
+    "pet": "animal-maned_wolf-pet.webp",
+    "startle": "animal-maned_wolf-startle.webp",
+    "walk1": "animal-maned_wolf-walk1.webp",
+    "walk2": "animal-maned_wolf-walk2.webp",
+    "act1": "animal-maned_wolf-act1.webp",
+    "front1": "animal-maned_wolf-front1.webp",
+    "front2": "animal-maned_wolf-front2.webp",
+    "back1": "animal-maned_wolf-back1.webp",
+    "back2": "animal-maned_wolf-back2.webp"
+   }
+  ],
+  "prairie_dog": [
+   "animal-prairie_dog.webp",
+   0.66,
+   {
+    "sit": "animal-prairie_dog-sit.webp",
+    "sleep": "animal-prairie_dog-sleep.webp",
+    "pet": "animal-prairie_dog-pet.webp",
+    "startle": "animal-prairie_dog-startle.webp",
+    "walk1": "animal-prairie_dog-walk1.webp",
+    "walk2": "animal-prairie_dog-walk2.webp",
+    "act1": "animal-prairie_dog-act1.webp",
+    "front1": "animal-prairie_dog-front1.webp",
+    "front2": "animal-prairie_dog-front2.webp",
+    "back1": "animal-prairie_dog-back1.webp",
+    "back2": "animal-prairie_dog-back2.webp"
+   }
+  ],
+  "rock_hyrax": [
+   "animal-rock_hyrax.webp",
+   0.66,
+   {
+    "sit": "animal-rock_hyrax-sit.webp",
+    "sleep": "animal-rock_hyrax-sleep.webp",
+    "pet": "animal-rock_hyrax-pet.webp",
+    "startle": "animal-rock_hyrax-startle.webp",
+    "walk1": "animal-rock_hyrax-walk1.webp",
+    "walk2": "animal-rock_hyrax-walk2.webp",
+    "act1": "animal-rock_hyrax-act1.webp",
+    "front1": "animal-rock_hyrax-front1.webp",
+    "front2": "animal-rock_hyrax-front2.webp",
+    "back1": "animal-rock_hyrax-back1.webp",
+    "back2": "animal-rock_hyrax-back2.webp"
+   }
+  ],
+  "serval": [
+   "animal-serval.webp",
+   0.9,
+   {
+    "sit": "animal-serval-sit.webp",
+    "sleep": "animal-serval-sleep.webp",
+    "pet": "animal-serval-pet.webp",
+    "startle": "animal-serval-startle.webp",
+    "walk1": "animal-serval-walk1.webp",
+    "walk2": "animal-serval-walk2.webp",
+    "act1": "animal-serval-act1.webp",
+    "front1": "animal-serval-front1.webp",
+    "front2": "animal-serval-front2.webp",
+    "back1": "animal-serval-back1.webp",
+    "back2": "animal-serval-back2.webp"
+   }
   ]
  },
  "hero": "hero-right.webp",
