@@ -441,7 +441,7 @@
   .xm-animal.idle { animation:xmIdle .9s steps(2) infinite; } @keyframes xmIdle { 0% { transform:translate(-50%,-100%); } 100% { transform:translate(-50%,-104%) scale(1.03,.97); } }
   .xm-leaf { z-index:3; transform-origin:50% 100%; } /* G 숨는 자리 잎 층(11-21 C안): 동물(2)은 잎 뒤에서 나옴 */
   .xm-animal.flip { transform:translate(-50%,-100%) scaleX(-1); } .xm-animal.flip.idle { animation-name:xmIdleF; } @keyframes xmIdleF { 0% { transform:translate(-50%,-100%) scale(-1,1); } 100% { transform:translate(-50%,-104%) scale(-1.03,.97); } } /* 두 칸의 함수 목록을 같게(12-24: scaleX를 따로 두면 목록이 달라 내려앉은 뒤 그림자가 사라짐) */ /* 머리 = 튀어나오는 방향 */
-  .xm-eye { position:absolute; z-index:2; border-radius:50%; background:#fff6d8; box-shadow:0 0 2px #fff6d8; opacity:0; pointer-events:none; }
+  .xm-eye { position:absolute; z-index:2; border-radius:50%; background:#fff6d8; box-shadow:0 0 2px #fff6d8; opacity:0; pointer-events:none; } .xm-eye.front { z-index:3; }
   .xm-fleck { position:absolute; z-index:4; border-radius:0 100% 0 100%; background:#c9b63e; border:.6px solid #6b5418; opacity:0; pointer-events:none; }
   .xm-ashadow { position:absolute; z-index:1; border-radius:50%; background:rgba(10,25,12,.38); transform:translate(-50%,-50%); opacity:0; transition:opacity .2s; }
   .xmap.wait .xm-hero, .xmap.wait .buddy { visibility:hidden !important; } .xmap.wait .xm-hero * { visibility:hidden !important; }
@@ -603,7 +603,8 @@
   html.skx #s3 .exui .trail.pola .note, html.skx #s3 .exui .trail.pola .bait { display:none; }
   /* 11-29 폴리싱 3차 P4 흔적 카드 A: 사진 칸 = 지도 조각 대신 옅은 풀밭 종이(가운데 밝게) + 흔적 가운데. 지도 조각은 덜 그려진 곳이 잘려 들어갔음. 사진 칸을 글 자리만큼 줄여 드러나던 판의 회색 칸 아래쪽(56~71%)은 판 종이색으로 덮음 */
   html.skx #s3 .exui .trail.pola::before { content:''; position:absolute; left:6%; right:6%; top:60%; height:12%; background:#fae6c5; }
-  html.skx #s3 .exui .trail.pola .pph { background:radial-gradient(ellipse at 50% 55%, rgba(255,249,236,.92) 0 32%, rgba(255,249,236,.62) 75%), url(art/skins/G/g-grass.webp) center/140px !important; box-shadow:inset 0 0 0 1px rgba(90,48,26,.12); align-items:center; padding-bottom:0; }
+  html.skx #s3 .exui .trail.pola .pph { background:radial-gradient(ellipse at 50% 55%, rgba(255,249,236,.92) 0 30%, rgba(255,249,236,.3) 62%, rgba(var(--tcol,150,160,80),.45) 100%), var(--tbg,url(art/skins/G/g-grass.webp)) center/140px !important; box-shadow:inset 0 0 0 1px rgba(90,48,26,.12); align-items:center; padding-bottom:0; }
+  #s3[data-climate=savanna] { --tcol:224,160,74; --tbg:url(art/skins/G/sv-g-grass.webp); } #s3[data-climate=tundra] { --tcol:150,178,214; --tbg:url(art/skins/G/td-g-snow.webp); } /* 12-26 사용자 D안: 흔적 카드 바탕 = 그 지역 바닥 그림 + 가장자리 지역 색. 새 지역은 여기 한 줄 */
   html.skx #s3 .exui .trail.pola.picked { filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 3px 5px rgba(60,32,24,.3)); transform:none; } /* 12-06 C안: 사각 테 대신 폴라로이드 외곽선 따라 노을 테(망원경 고르는 중과 같은 방식) */ html.skx #s3 .exui .trail.pola.pick :is(.pph, .nm, .ht, .pbs) { z-index:1; } html.skx #s3 .exui .trail.pola.pick::after { content:''; position:absolute; inset:0; background:#fbe0b4; -webkit-mask:var(--ui6-polaroid) center/100% 100% no-repeat; mask:var(--ui6-polaroid) center/100% 100% no-repeat; mix-blend-mode:multiply; pointer-events:none; } /* 🔭 고르는 중(4차 #22, 11-30 1 호박): 점선 대신 폴라로이드 종이 틀만 호박색(곱하기라 종이 결 유지, 사진 · 글은 그대로) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
@@ -957,7 +958,7 @@
   #s1.gworld .wpin.on { transform:scale(1.25); } #s1.gworld .wpin.on::after { content:''; position:absolute; inset:-6px; border-radius:50%; border:3px solid #d1704c; box-shadow:0 0 0 2px #fff6ea; }
   #s1.gworld .wlock { position:absolute; width:64px; height:44px; margin:-22px 0 0 -32px; padding:0; border:0; background:none; cursor:pointer; }
   #s1.gworld .wlock img { width:100%; height:100%; object-fit:contain; pointer-events:none; filter:drop-shadow(0 2px 3px rgba(60,32,24,.25)); }
-  #s1.gworld .wlock::after { content:''; position:absolute; right:2px; bottom:0; width:22px; height:22px; border-radius:50%; background:#fff6ea var(--ui6-hublock) center/13px auto no-repeat; box-shadow:0 1px 3px rgba(60,32,24,.4); pointer-events:none; } /* 4차 #16 A안: 잠긴 지역 = 구름 + 구석 자물쇠 배지(관리동 잠금 그림) */
+  #s1.gworld .wlock::after { content:''; position:absolute; right:2px; bottom:0; width:22px; height:22px; border-radius:50%; background:#fff6ea var(--ui6-hublock) center/13px auto no-repeat; box-shadow:0 1px 3px rgba(60,32,24,.4); pointer-events:none; } /* 4차 #16 A안: 잠긴 지역 = 구름 + 구석 자물쇠 배지(관리동 잠금 그림) */ #s1.gworld .wlock.soon::after { display:none; } /* 12-26 사용자: 준비 중인 지역은 구름만, 자물쇠는 열 수 있는 곳에만 */
   #s1.gworld .wcard { position:absolute; left:12px; right:12px; bottom:calc(var(--navH) + 8px); z-index:5; box-sizing:border-box; color:var(--g-ink); font-family:var(--fsk2); }
   body:has(#s1.gworld.on) .toast.up { bottom:calc(var(--navH) + var(--wcardH, 169px) + 20px); } /* 세계 지도: 토스트(아직 갈 수 없다)는 지역 카드(높이 약 169) 위 12px */
   /* 지역 카드 대표 동물 · 기믹 칩(12-22, D3 B안) */
@@ -983,6 +984,7 @@
   html.skx .sheet.gprep:has(#goExplore) { max-height:calc(100dvh - 48px); display:flex; flex-direction:column; overflow:visible; } html.skx .sheet.gprep .pbody { flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; margin:0 -20px 0 -4px; padding:0 20px 4px 4px; } /* 12-04: 안쪽 스크롤은 길어지는 탐험 준비 창만. 파트너 · 석상 고르기는 동물 칸이 스스로 스크롤하니 판은 그대로 둬야 위로 5px 나온 닫기 버튼이 안 잘림 */ html.skx .sheet.gprep #goExplore { position:sticky; bottom:0; z-index:3; } /* 11-30: 간식 · 도구를 고를수록 길어져 화면 밖으로 나가던 것 → 안쪽 스크롤, 출발 버튼은 바닥에 붙음 */
   .sheet.gprep .pscene { position:relative; height:118px; margin:10px 0 2px; border-radius:14px; background:#a7a35a center 62%/cover no-repeat; box-sizing:border-box; box-shadow:inset 0 0 0 2px rgba(90,48,26,.15); overflow:hidden; }
   .sheet.gprep .pscene .phero { position:absolute; bottom:10px; z-index:50; transform:translateX(-50%); height:96px; /* 12-16 자리는 app.ts PREP_SPOT(가운데 %), 발 = 바닥 위 10px */ filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); pointer-events:none; }
+  .sgrid.pgrid:has(.emptyp) { gap:8px; margin:8px 0 0; padding:4px 0 0; } .emptyp { display:block; height:62px; box-sizing:border-box; background:rgba(90,48,26,.05); border:2px dashed rgba(90,48,26,.3); border-radius:14px; } .pcond { margin:14px 0 0; text-align:center; font:400 15px/1.5 var(--fsk2); color:var(--g-ink); word-break:keep-all; text-wrap:balance; } /* 12-26 파트너 고를 동물이 없을 때 */
   .sheet.gprep .pslot { position:absolute; transform:translateX(-50%); padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:pointer; } /* 12-16 위아래로 흩어 세움(left · bottom · z-index = app.ts PREP_SPOT) */
   .sheet.gprep .pslot img { filter:drop-shadow(0 3px 2px rgba(40,24,10,.35)); }
   .sheet.gprep .pslot.empty span, .sheet.gprep .pslot.lock span { width:60px; height:60px; border-radius:50%; border:2px dashed rgba(255,243,226,.95); background:rgba(90,48,26,.18); display:grid; place-items:center; font:400 13px/1.1 var(--fsk2); color:#fff3e2; text-shadow:0 1px 2px rgba(40,24,10,.7); }
@@ -1104,7 +1106,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BvZkbEfV.js"></script>
+  <script type="module" crossorigin src="./assets/index-CxL3fmUG.js"></script>
 </head>
 <body>
 <div id="app">
