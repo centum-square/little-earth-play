@@ -1167,6 +1167,9 @@
   "w_plane": [
    "w-plane.webp"
   ],
+  "w_jeep": [
+   "w-jeep.webp"
+  ],
   "ghud_far": [
    "ghud-far.webp"
   ],
@@ -2698,10 +2701,48 @@
     {
      "f": "arch-c0.webp",
      "n": "arch-c0-n.webp",
-     "x": -114.8,
-     "y": -742.6,
+     "x": 320.1,
+     "y": -376.6,
      "w": 677.8,
-     "h": 409.3
+     "h": 409.3,
+     "ly": [
+      {
+       "f": "arch-o00.webp",
+       "n": "arch-o00-n.webp",
+       "x": 328.6,
+       "y": -341.3,
+       "w": 344.5,
+       "h": 299.4,
+       "d": -1
+      },
+      {
+       "f": "arch-o01.webp",
+       "n": "arch-o01-n.webp",
+       "x": 548.9,
+       "y": -373.5,
+       "w": 433.8,
+       "h": 362.6,
+       "d": 1
+      },
+      {
+       "f": "arch-o02.webp",
+       "n": "arch-o02-n.webp",
+       "x": 420.1,
+       "y": -276.9,
+       "w": 371.7,
+       "h": 204.5,
+       "d": -1
+      },
+      {
+       "f": "arch-o03.webp",
+       "n": "arch-o03-n.webp",
+       "x": 511.6,
+       "y": -313.1,
+       "w": 412.3,
+       "h": 211.2,
+       "d": 1
+      }
+     ]
     },
     {
      "f": "arch-c1.webp",
@@ -2709,7 +2750,45 @@
      "x": 1105.6,
      "y": -346.3,
      "w": 613.0,
-     "h": 411.1
+     "h": 411.1,
+     "ly": [
+      {
+       "f": "arch-o10.webp",
+       "n": "arch-o10-n.webp",
+       "x": 1113.8,
+       "y": -309.8,
+       "w": 423.5,
+       "h": 321.8,
+       "d": -1
+      },
+      {
+       "f": "arch-o11.webp",
+       "n": "arch-o11-n.webp",
+       "x": 1391.7,
+       "y": -337.4,
+       "w": 307.5,
+       "h": 313.7,
+       "d": 1
+      },
+      {
+       "f": "arch-o12.webp",
+       "n": "arch-o12-n.webp",
+       "x": 1199.6,
+       "y": -219.9,
+       "w": 421.9,
+       "h": 198.7,
+       "d": 1
+      },
+      {
+       "f": "arch-o13.webp",
+       "n": "arch-o13-n.webp",
+       "x": 1190.9,
+       "y": -252.1,
+       "w": 319.8,
+       "h": 191.1,
+       "d": -1
+      }
+     ]
     },
     {
      "f": "arch-c2.webp",
@@ -2783,6 +2862,28 @@
     "y": 88.8,
     "w": 1484.4,
     "h": 879.6
+   },
+   "links": {
+    "savanna|tundra": {
+     "f": "arch-link-st.webp",
+     "n": "arch-link-st-n.webp",
+     "ff": "arch-link-st-far.webp",
+     "fn": "arch-link-st-far-n.webp",
+     "x": 934.7,
+     "y": -159.4,
+     "w": 240.5,
+     "h": 63.6
+    },
+    "tundra|savanna": {
+     "f": "arch-link-ts.webp",
+     "n": "arch-link-ts-n.webp",
+     "ff": "arch-link-ts-far.webp",
+     "fn": "arch-link-ts-far-n.webp",
+     "x": 934.7,
+     "y": -159.4,
+     "w": 240.5,
+     "h": 63.6
+    }
    }
   },
   "peds": [
@@ -3004,12 +3105,12 @@
   "sea": "#7a9bbb",
   "pos": {
    "tundra": [
-    0.382,
-    0.148
+    0.585,
+    0.106
    ],
    "taiga": [
-    0.368,
-    0.224
+    0.3,
+    0.225
    ],
    "temperate_forest": [
     0.426,
