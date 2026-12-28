@@ -605,7 +605,7 @@
   /* 11-29 폴리싱 3차 P4 흔적 카드 A: 사진 칸 = 지도 조각 대신 옅은 풀밭 종이(가운데 밝게) + 흔적 가운데. 지도 조각은 덜 그려진 곳이 잘려 들어갔음. 사진 칸을 글 자리만큼 줄여 드러나던 판의 회색 칸 아래쪽(56~71%)은 판 종이색으로 덮음 */
   html.skx #s3 .exui .trail.pola::before { content:''; position:absolute; left:6%; right:6%; top:60%; height:12%; background:#fae6c5; }
   html.skx #s3 .exui .trail.pola .pph { background:radial-gradient(ellipse at 50% 55%, rgba(255,249,236,.92) 0 30%, rgba(255,249,236,.3) 62%, rgba(var(--tcol,150,160,80),.45) 100%), var(--tbg,url(art/skins/G/g-grass.webp)) center/140px !important; box-shadow:inset 0 0 0 1px rgba(90,48,26,.12); align-items:center; padding-bottom:0; }
-  #s3[data-climate=savanna] { --tcol:224,160,74; --tbg:url(art/skins/G/sv-g-grass.webp); } #s3[data-climate=tundra] { --tcol:150,178,214; --tbg:url(art/skins/G/td-g-snow.webp); } /* 12-26 사용자 D안: 흔적 카드 바탕 = 그 지역 바닥 그림 + 가장자리 지역 색. 새 지역은 여기 한 줄 */
+  #s3[data-climate=savanna] { --tcol:224,160,74; --tbg:url(art/skins/G/sv-g-grass.webp); } #s3[data-climate=tundra] { --tcol:150,178,214; --tbg:url(art/skins/G/td-g-snow.webp); } #s3[data-climate=rainforest] { --tcol:150,160,84; --tbg:url(art/skins/G/rf-g-grass.webp); } /* 12-26 사용자 D안: 흔적 카드 바탕 = 그 지역 바닥 그림 + 가장자리 지역 색. 새 지역은 여기 한 줄 */
   html.skx #s3 .exui .trail.pola.picked { filter:drop-shadow(0 0 0 #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 0 1.5px #d1704c) drop-shadow(0 3px 5px rgba(60,32,24,.3)); transform:none; } /* 12-06 C안: 사각 테 대신 폴라로이드 외곽선 따라 노을 테(망원경 고르는 중과 같은 방식) */ html.skx #s3 .exui .trail.pola.pick :is(.pph, .nm, .ht, .pbs) { z-index:1; } html.skx #s3 .exui .trail.pola.pick::after { content:''; position:absolute; inset:0; background:#fbe0b4; -webkit-mask:var(--ui6-polaroid) center/100% 100% no-repeat; mask:var(--ui6-polaroid) center/100% 100% no-repeat; mix-blend-mode:multiply; pointer-events:none; } /* 🔭 고르는 중(4차 #22, 11-30 1 호박): 점선 대신 폴라로이드 종이 틀만 호박색(곱하기라 종이 결 유지, 사진 · 글은 그대로) */
   html.skx #s3 .exui .scopeTile { position:relative; width:50px; height:50px; margin-top:4px; padding:0; border:0; background:var(--ui6-tile) center/contain no-repeat; filter:drop-shadow(0 3px 5px rgba(60,32,24,.3)); cursor:pointer; }
   html.skx #s3 .exui .scopeTile::before { content:''; position:absolute; inset:5px; background:var(--ui6-spy) center/40px auto no-repeat; transform:rotate(-12deg); }
@@ -950,7 +950,7 @@
   #s1.gworld .wview { position:absolute; inset:0; overflow:hidden; }
   #s1.gworld .wlay { position:absolute; left:0; top:0; will-change:transform; }
   #s1.gworld .wmap { display:block; width:100%; height:100%; pointer-events:none; -webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent); }
-  #s1.gworld .wroute { position:absolute; left:0; top:0; pointer-events:none; z-index:2; } #s1.gworld .wplane { position:absolute; left:0; top:0; width:46px; pointer-events:none; z-index:3; filter:drop-shadow(0 7px 3px rgba(40,25,15,.35)); } /* 지도 위 경비행기(12-22) */ #s1.gworld .wplane.jeep { width:44px; filter:drop-shadow(0 2px 1px rgba(40,25,15,.4)); } /* 지프는 땅에 붙어 그림자가 가까움(12-26) */
+  #s1.gworld .wroute { position:absolute; left:0; top:0; pointer-events:none; z-index:2; } #s1.gworld .wplane { position:absolute; left:0; top:0; width:46px; pointer-events:none; z-index:3; filter:drop-shadow(0 7px 3px rgba(40,25,15,.35)); } /* 지도 위 경비행기(12-22) */ #s1.gworld .wplane.jeep { width:44px; filter:drop-shadow(0 2px 1px rgba(40,25,15,.4)); } /* 지프는 땅에 붙어 그림자가 가까움(12-26) */ #s1.gworld .wplane.boat { width:44px; filter:drop-shadow(0 1px 1px rgba(28,44,66,.45)); } /* 배는 물에 붙음(12-27) */
   #s1.gworld .wcard.leave { transform:translateY(150%); transition:transform .3s ease-in; } .wcover { position:absolute; inset:0; z-index:60; }
   #s1.gworld .wpin { position:absolute; width:38px; height:38px; margin:-19px 0 0 -19px; padding:0; border:0; background:var(--ui6-wround) center/contain no-repeat; display:grid; place-items:center; filter:drop-shadow(0 2px 3px rgba(60,32,24,.3)); cursor:pointer; transition:transform .15s; }
   #s1.gworld .wview.night .wlock img { filter:brightness(.72) saturate(.85) drop-shadow(0 2px 3px rgba(10,14,40,.35)); } /* 12-06 밤 지도: 낮 그림인 구름이 튀지 않게 */
@@ -1107,7 +1107,7 @@
   .pfx .pfc { display:flex; flex-direction:column; align-items:center; gap:6px; color:var(--g-ink, #4a2e1c); } .pfx .pfa { width:96px; height:96px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f1e2c6; box-shadow:0 0 0 3px #fff8ec, 0 4px 12px rgba(60,36,18,.25); font-size:56px; } .pfx .pfa img { width:100%; height:100%; object-fit:cover; }
   .pfx .pfc b { margin-top:8px; font:400 22px/1.2 var(--fsk2); } .pfx .pfc small { font:400 14px var(--fsk2); color:var(--g-ink2, #8a6a50); }
 </style>
-  <script type="module" crossorigin src="./assets/index-BeQgOY-h.js"></script>
+  <script type="module" crossorigin src="./assets/index-QEv3Tcha.js"></script>
 </head>
 <body>
 <div id="app">
