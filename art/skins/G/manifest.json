@@ -1307,6 +1307,15 @@
   ],
   "f_cut_river": [
    "f-cut-river.webp"
+  ],
+  "dxi_fx_scope": [
+   "dxi-fx-scope.webp"
+  ],
+  "dxi_fx_path": [
+   "dxi-fx-path.webp"
+  ],
+  "dxi_sparkle": [
+   "dxi-sparkle.webp"
   ]
  },
  "weights": {
