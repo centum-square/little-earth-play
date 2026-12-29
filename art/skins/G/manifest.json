@@ -3754,7 +3754,13 @@
   "intro-6-1-f": "cut-intro-6-1-f.webp",
   "intro-3-1-f": "cut-intro-3-1-f.webp",
   "intro-4-1-f": "cut-intro-4-1-f.webp",
-  "intro-4-2-f": "cut-intro-4-2-f.webp"
+  "intro-4-2-f": "cut-intro-4-2-f.webp",
+  "shop-coin1": "shop-coin1.webp",
+  "shop-coin2": "shop-coin2.webp",
+  "shop-coin3": "shop-coin3.webp",
+  "shop-ad-push": "shop-ad-push.webp",
+  "shop-ad-burst": "shop-ad-burst.webp",
+  "shop-postcard": "shop-postcard.webp"
  },
  "font": "Jua",
  "night": {
@@ -4828,77 +4834,405 @@
   }
  },
  "photos": {
-  "plains_zebra": [
-   "photo-plains_zebra-0.webp",
-   "photo-plains_zebra-1.webp"
+  "short_beaked_echidna": [
+   "photo-short_beaked_echidna-0.webp",
+   "photo-short_beaked_echidna-1.webp"
   ],
-  "amur_tiger": [
-   "photo-amur_tiger-0.webp",
-   "photo-amur_tiger-1.webp"
+  "brown_kiwi": [
+   "photo-brown_kiwi-0.webp",
+   "photo-brown_kiwi-1.webp"
   ],
-  "red_deer": [
-   "photo-red_deer-0.webp",
-   "photo-red_deer-1.webp"
+  "water_deer": [
+   "photo-water_deer-0.webp",
+   "photo-water_deer-1.webp"
   ],
-  "lion": [
-   "photo-lion-0.webp",
-   "photo-lion-1.webp"
+  "euro_hedgehog": [
+   "photo-euro_hedgehog-0.webp",
+   "photo-euro_hedgehog-1.webp"
   ],
-  "black_bear": [
-   "photo-black_bear-0.webp",
-   "photo-black_bear-1.webp"
+  "euro_rabbit": [
+   "photo-euro_rabbit-0.webp",
+   "photo-euro_rabbit-1.webp"
   ],
-  "ostrich": [
-   "photo-ostrich-0.webp",
-   "photo-ostrich-1.webp"
+  "raccoon_dog": [
+   "photo-raccoon_dog-0.webp",
+   "photo-raccoon_dog-1.webp"
   ],
-  "marsican_bear": [
-   "photo-marsican_bear-0.webp",
-   "photo-marsican_bear-1.webp"
+  "fire_salamander": [
+   "photo-fire_salamander-0.webp",
+   "photo-fire_salamander-1.webp"
   ],
-  "lioness": [
-   "photo-lioness-0.webp",
-   "photo-lioness-1.webp"
+  "roe_deer": [
+   "photo-roe_deer-0.webp",
+   "photo-roe_deer-1.webp"
+  ],
+  "chipmunk": [
+   "photo-chipmunk-0.webp",
+   "photo-chipmunk-1.webp"
+  ],
+  "marten": [
+   "photo-marten-0.webp",
+   "photo-marten-1.webp"
   ],
   "giant_panda": [
    "photo-giant_panda-0.webp",
    "photo-giant_panda-1.webp"
   ],
-  "white_rhino": [
-   "photo-white_rhino-0.webp",
-   "photo-white_rhino-1.webp"
+  "common_toad": [
+   "photo-common_toad-0.webp",
+   "photo-common_toad-1.webp"
   ],
-  "hippo": [
-   "photo-hippo-0.webp",
-   "photo-hippo-1.webp"
+  "red_panda": [
+   "photo-red_panda-0.webp",
+   "photo-red_panda-1.webp"
+  ],
+  "marsican_bear": [
+   "photo-marsican_bear-0.webp",
+   "photo-marsican_bear-1.webp"
+  ],
+  "red_deer": [
+   "photo-red_deer-0.webp",
+   "photo-red_deer-1.webp"
+  ],
+  "black_bear": [
+   "photo-black_bear-0.webp",
+   "photo-black_bear-1.webp"
+  ],
+  "star_nosed_mole": [
+   "photo-star_nosed_mole-0.webp",
+   "photo-star_nosed_mole-1.webp"
+  ],
+  "red_fox": [
+   "photo-red_fox-0.webp",
+   "photo-red_fox-1.webp"
+  ],
+  "leopard_cat": [
+   "photo-leopard_cat-0.webp",
+   "photo-leopard_cat-1.webp"
+  ],
+  "least_weasel": [
+   "photo-least_weasel-0.webp",
+   "photo-least_weasel-1.webp"
+  ],
+  "otter": [
+   "photo-otter-0.webp",
+   "photo-otter-1.webp"
+  ],
+  "european_hare": [
+   "photo-european_hare-0.webp",
+   "photo-european_hare-1.webp"
+  ],
+  "lynx": [
+   "photo-lynx-0.webp",
+   "photo-lynx-1.webp"
+  ],
+  "amur_tiger": [
+   "photo-amur_tiger-0.webp",
+   "photo-amur_tiger-1.webp"
+  ],
+  "armadillo": [
+   "photo-armadillo-0.webp",
+   "photo-armadillo-1.webp"
+  ],
+  "amur_leopard": [
+   "photo-amur_leopard-0.webp",
+   "photo-amur_leopard-1.webp"
+  ],
+  "euro_badger": [
+   "photo-euro_badger-0.webp",
+   "photo-euro_badger-1.webp"
+  ],
+  "common_wombat": [
+   "photo-common_wombat-0.webp",
+   "photo-common_wombat-1.webp"
+  ],
+  "striped_skunk": [
+   "photo-striped_skunk-0.webp",
+   "photo-striped_skunk-1.webp"
+  ],
+  "tree_frog": [
+   "photo-tree_frog-0.webp",
+   "photo-tree_frog-1.webp"
+  ],
+  "red_squirrel": [
+   "photo-red_squirrel-0.webp",
+   "photo-red_squirrel-1.webp"
+  ],
+  "kakapo": [
+   "photo-kakapo-0.webp",
+   "photo-kakapo-1.webp"
+  ],
+  "koala": [
+   "photo-koala-0.webp",
+   "photo-koala-1.webp"
+  ],
+  "quokka": [
+   "photo-quokka-0.webp",
+   "photo-quokka-1.webp"
+  ],
+  "tasmanian_devil": [
+   "photo-tasmanian_devil-0.webp",
+   "photo-tasmanian_devil-1.webp"
+  ],
+  "pudu": [
+   "photo-pudu-0.webp",
+   "photo-pudu-1.webp"
+  ],
+  "flying_squirrel": [
+   "photo-flying_squirrel-0.webp",
+   "photo-flying_squirrel-1.webp"
+  ],
+  "volcano_rabbit": [
+   "photo-volcano_rabbit-0.webp",
+   "photo-volcano_rabbit-1.webp"
+  ],
+  "gray_wolf": [
+   "photo-gray_wolf-0.webp",
+   "photo-gray_wolf-1.webp"
+  ],
+  "maned_wolf": [
+   "photo-maned_wolf-0.webp",
+   "photo-maned_wolf-1.webp"
+  ],
+  "african_leopard": [
+   "photo-african_leopard-0.webp",
+   "photo-african_leopard-1.webp"
   ],
   "giraffe": [
    "photo-giraffe-0.webp",
    "photo-giraffe-1.webp"
   ],
+  "honey_badger": [
+   "photo-honey_badger-0.webp",
+   "photo-honey_badger-1.webp"
+  ],
+  "aardvark": [
+   "photo-aardvark-0.webp",
+   "photo-aardvark-1.webp"
+  ],
+  "meerkat": [
+   "photo-meerkat-0.webp",
+   "photo-meerkat-1.webp"
+  ],
+  "rock_hyrax": [
+   "photo-rock_hyrax-0.webp",
+   "photo-rock_hyrax-1.webp"
+  ],
+  "vervet_monkey": [
+   "photo-vervet_monkey-0.webp",
+   "photo-vervet_monkey-1.webp"
+  ],
+  "plains_zebra": [
+   "photo-plains_zebra-0.webp",
+   "photo-plains_zebra-1.webp"
+  ],
+  "ground_pangolin": [
+   "photo-ground_pangolin-0.webp",
+   "photo-ground_pangolin-1.webp"
+  ],
+  "serval": [
+   "photo-serval-0.webp",
+   "photo-serval-1.webp"
+  ],
+  "lion": [
+   "photo-lion-0.webp",
+   "photo-lion-1.webp"
+  ],
+  "african_wild_dog": [
+   "photo-african_wild_dog-0.webp",
+   "photo-african_wild_dog-1.webp"
+  ],
   "african_elephant": [
    "photo-african_elephant-0.webp",
    "photo-african_elephant-1.webp"
   ],
-  "polar_bear": [
-   "photo-polar_bear-0.webp",
-   "photo-polar_bear-1.webp"
+  "lioness": [
+   "photo-lioness-0.webp",
+   "photo-lioness-1.webp"
   ],
-  "muskox": [
-   "photo-muskox-0.webp",
-   "photo-muskox-1.webp"
+  "olive_baboon": [
+   "photo-olive_baboon-0.webp",
+   "photo-olive_baboon-1.webp"
   ],
-  "walrus": [
-   "photo-walrus-0.webp",
-   "photo-walrus-1.webp"
+  "spotted_hyena": [
+   "photo-spotted_hyena-0.webp",
+   "photo-spotted_hyena-1.webp"
+  ],
+  "cheetah": [
+   "photo-cheetah-0.webp",
+   "photo-cheetah-1.webp"
+  ],
+  "giant_anteater": [
+   "photo-giant_anteater-0.webp",
+   "photo-giant_anteater-1.webp"
+  ],
+  "bat_eared_fox": [
+   "photo-bat_eared_fox-0.webp",
+   "photo-bat_eared_fox-1.webp"
+  ],
+  "ostrich": [
+   "photo-ostrich-0.webp",
+   "photo-ostrich-1.webp"
+  ],
+  "thomsons_gazelle": [
+   "photo-thomsons_gazelle-0.webp",
+   "photo-thomsons_gazelle-1.webp"
+  ],
+  "leopard_tortoise": [
+   "photo-leopard_tortoise-0.webp",
+   "photo-leopard_tortoise-1.webp"
+  ],
+  "prairie_dog": [
+   "photo-prairie_dog-0.webp",
+   "photo-prairie_dog-1.webp"
+  ],
+  "hippo": [
+   "photo-hippo-0.webp",
+   "photo-hippo-1.webp"
+  ],
+  "warthog": [
+   "photo-warthog-0.webp",
+   "photo-warthog-1.webp"
+  ],
+  "white_rhino": [
+   "photo-white_rhino-0.webp",
+   "photo-white_rhino-1.webp"
+  ],
+  "antarctic_fur_seal": [
+   "photo-antarctic_fur_seal-0.webp",
+   "photo-antarctic_fur_seal-1.webp"
   ],
   "southern_elephant_seal": [
    "photo-southern_elephant_seal-0.webp",
    "photo-southern_elephant_seal-1.webp"
   ],
+  "dall_sheep": [
+   "photo-dall_sheep-0.webp",
+   "photo-dall_sheep-1.webp"
+  ],
+  "walrus": [
+   "photo-walrus-0.webp",
+   "photo-walrus-1.webp"
+  ],
+  "rockhopper_penguin": [
+   "photo-rockhopper_penguin-0.webp",
+   "photo-rockhopper_penguin-1.webp"
+  ],
+  "polar_bear": [
+   "photo-polar_bear-0.webp",
+   "photo-polar_bear-1.webp"
+  ],
+  "arctic_fox": [
+   "photo-arctic_fox-0.webp",
+   "photo-arctic_fox-1.webp"
+  ],
+  "arctic_hare": [
+   "photo-arctic_hare-0.webp",
+   "photo-arctic_hare-1.webp"
+  ],
+  "stoat": [
+   "photo-stoat-0.webp",
+   "photo-stoat-1.webp"
+  ],
+  "muskox": [
+   "photo-muskox-0.webp",
+   "photo-muskox-1.webp"
+  ],
   "reindeer": [
    "photo-reindeer-0.webp",
    "photo-reindeer-1.webp"
+  ],
+  "adelie_penguin": [
+   "photo-adelie_penguin-0.webp",
+   "photo-adelie_penguin-1.webp"
+  ],
+  "wolverine": [
+   "photo-wolverine-0.webp",
+   "photo-wolverine-1.webp"
+  ],
+  "gentoo_penguin": [
+   "photo-gentoo_penguin-0.webp",
+   "photo-gentoo_penguin-1.webp"
+  ],
+  "harp_seal": [
+   "photo-harp_seal-0.webp",
+   "photo-harp_seal-1.webp"
+  ],
+  "emperor_penguin": [
+   "photo-emperor_penguin-0.webp",
+   "photo-emperor_penguin-1.webp"
+  ],
+  "coati": [
+   "photo-coati-0.webp",
+   "photo-coati-1.webp"
+  ],
+  "sloth": [
+   "photo-sloth-0.webp",
+   "photo-sloth-1.webp"
+  ],
+  "tree_kangaroo": [
+   "photo-tree_kangaroo-0.webp",
+   "photo-tree_kangaroo-1.webp"
+  ],
+  "cassowary": [
+   "photo-cassowary-0.webp",
+   "photo-cassowary-1.webp"
+  ],
+  "sun_bear": [
+   "photo-sun_bear-0.webp",
+   "photo-sun_bear-1.webp"
+  ],
+  "malayan_tapir": [
+   "photo-malayan_tapir-0.webp",
+   "photo-malayan_tapir-1.webp"
+  ],
+  "binturong": [
+   "photo-binturong-0.webp",
+   "photo-binturong-1.webp"
+  ],
+  "red_eyed_frog": [
+   "photo-red_eyed_frog-0.webp",
+   "photo-red_eyed_frog-1.webp"
+  ],
+  "sifaka": [
+   "photo-sifaka-0.webp",
+   "photo-sifaka-1.webp"
+  ],
+  "aye_aye": [
+   "photo-aye_aye-0.webp",
+   "photo-aye_aye-1.webp"
+  ],
+  "orangutan": [
+   "photo-orangutan-0.webp",
+   "photo-orangutan-1.webp"
+  ],
+  "okapi": [
+   "photo-okapi-0.webp",
+   "photo-okapi-1.webp"
+  ],
+  "jaguar": [
+   "photo-jaguar-0.webp",
+   "photo-jaguar-1.webp"
+  ],
+  "streaked_tenrec": [
+   "photo-streaked_tenrec-0.webp",
+   "photo-streaked_tenrec-1.webp"
+  ],
+  "kinkajou": [
+   "photo-kinkajou-0.webp",
+   "photo-kinkajou-1.webp"
+  ],
+  "panther_chameleon": [
+   "photo-panther_chameleon-0.webp",
+   "photo-panther_chameleon-1.webp"
+  ],
+  "fossa": [
+   "photo-fossa-0.webp",
+   "photo-fossa-1.webp"
+  ],
+  "pygmy_hippo": [
+   "photo-pygmy_hippo-0.webp",
+   "photo-pygmy_hippo-1.webp"
   ]
  }
 }
