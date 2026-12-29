@@ -3075,7 +3075,8 @@
    "isle-p11.webp",
    "isle-p12.webp",
    "isle-p13.webp",
-   "isle-p14.webp"
+   "isle-p14.webp",
+   "isle-p15.webp"
   ],
   "walk": "isle-walk.png",
   "sea": "#7495ba",
@@ -3098,7 +3099,8 @@
    "isle-pn11.webp",
    "isle-pn12.webp",
    "isle-pn13.webp",
-   "isle-pn14.webp"
+   "isle-pn14.webp",
+   "isle-pn15.webp"
   ],
   "hubGlow": "isle-hubglow.webp",
   "clouds": [
@@ -3760,7 +3762,25 @@
   "shop-coin3": "shop-coin3.webp",
   "shop-ad-push": "shop-ad-push.webp",
   "shop-ad-burst": "shop-ad-burst.webp",
-  "shop-postcard": "shop-postcard.webp"
+  "shop-postcard": "shop-postcard.webp",
+  "shop-stamp-acacia": "shop-stamp-acacia.webp",
+  "shop-stamp-compass": "shop-stamp-compass.webp",
+  "shop-stamp-giraffe": "shop-stamp-giraffe.webp",
+  "shop-stamp-hat": "shop-stamp-hat.webp",
+  "shop-stamp-isle": "shop-stamp-isle.webp",
+  "shop-stamp-panda": "shop-stamp-panda.webp",
+  "shop-stamp-polarbear": "shop-stamp-polarbear.webp",
+  "shop-stamp-redpanda": "shop-stamp-redpanda.webp",
+  "shop-stamp-sprout": "shop-stamp-sprout.webp",
+  "shop-stamp-waterfall": "shop-stamp-waterfall.webp",
+  "shop-wall-bg": "shop-wall-bg.webp",
+  "shop-wall-slate-l": "shop-wall-slate-l.webp",
+  "shop-wall-slate-m": "shop-wall-slate-m.webp",
+  "shop-wall-slate-s": "shop-wall-slate-s.webp",
+  "shop-donate-grow": "shop-donate-grow.webp",
+  "shop-donate-hug": "shop-donate-hug.webp",
+  "shop-donate-mail": "shop-donate-mail.webp",
+  "shop-donate-peek": "shop-donate-peek.webp"
  },
  "font": "Jua",
  "night": {
