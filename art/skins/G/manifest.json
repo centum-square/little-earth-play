@@ -1316,6 +1316,18 @@
   ],
   "dxi_sparkle": [
    "dxi-sparkle.webp"
+  ],
+  "wsea_t": [
+   "w-sea-t.webp"
+  ],
+  "wsea_t_n": [
+   "w-sea-t-n.webp"
+  ],
+  "wsea_b": [
+   "w-sea-b.webp"
+  ],
+  "wsea_b_n": [
+   "w-sea-b-n.webp"
   ]
  },
  "weights": {
